@@ -75,12 +75,12 @@
    "where": "not said"
   },
   "doubts": [
-   "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-15/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-15); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+   "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-15/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
    "numbers-fit: 45 of the grid's 54 clue numbers start OCR lines in the areas named (83%, at least 40%); 45 of the 56 numbers read are start squares of the grid (80%, at least 90%)"
   ],
   "link_confirmed": {
-   "by": "Claude (Tribune Dec 1925 run, an agent)",
-   "at": "2026-12-14T20:11:19Z"
+   "by": "Claude for the owner",
+   "at": "2026-12-14T20:25:35Z"
   },
   "pairing": {
    "version": "pair/2",
@@ -154,6 +154,12 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T23:58:10Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "says": "label brought to the latest decision: link confirmed by Claude for the owner 2026-12-14 (was: Claude (Tribune Dec 1925 run, an agent) 2026-12-14)"
   }
  ],
  "decision": {
