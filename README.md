@@ -60,6 +60,17 @@ silently. Things the harvest will meet: Sunday pages with two crosswords and man
 puzzles on one page; the daily's solution printed under the next day's puzzle; the Radio
 Magazine puzzles.
 
+**2026-12-14: first look.** A sample of 13 issues went through the harvest with xword-ocr
+1.1.0, and two daily puzzles through two blind readings. The draft rules are in `rules/`
+(`harvest.json`, `issues.tsv`, `run.json`). They are not final: the publication id `nyht` is
+provisional, and the 14 New York Tribune Sundays need one issue-key pattern in
+heraldtribune-scans before the harvest reaches them. The grid finder found the grids on every
+sample page. The blacks need `grid.shaded_blocks` on: the paper prints its blocks as
+starbursts, hatching or stippling. The cost: false blocks on some grids, in every era,
+from heavy numerals and merged grids; most solid-black grids are unaffected. Some grids have irregular outlines, and some Sunday pages
+print two grids side by side, which the finder merges into one. The Bell Syndicate puzzles
+label each clue by two square numbers ("1-12"), as the New York World's did.
+
 ## Images
 
 Page images don't go in this repo. They live in the private twin `heraldtribune-scans`: they
