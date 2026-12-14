@@ -46,6 +46,20 @@
     "b64"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:herald-tribune-1925-12-05",
+   "scan": "herald-tribune-1925-12-05",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    4262,
+    2010,
+    4848,
+    2598
+   ],
+   "area_from": "pinned in rules/pins.tsv",
+   "how": "said which key this is (a pin) by Claude (the Tribune Dec 1925 run), at the PM's request after the blitz reviewer's review of heraldtribune #2: 2026-12-14: 12-04's key is the 13x13 'Solution of Yesterday's Puzzle' on 12-05 (right column, above Situations Wanted); the grid finder boxed only its left half (13x6), and the blacks-only fit took 12-08's key (12-07's puzzle has the same pattern). Box checked by eye on the page"
   }
  ],
  "located_by": {
@@ -61,27 +75,9 @@
    "where": "not said"
   },
   "doubts": [],
-  "solution_candidates": [
-   {
-    "issue": "1925-12-08",
-    "scan": "herald-tribune-1925-12-08",
-    "leaf": 0,
-    "box": [
-     4271,
-     2643,
-     4826,
-     3197
-    ],
-    "by": "grid finder",
-    "mismatches": 5,
-    "relation": "later issue",
-    "pointer": false,
-    "title_match": true
-   }
-  ],
   "pairing": {
    "version": "pair/2",
-   "decision": "choose",
+   "decision": "pinned",
    "pairing_json": "issues/1925-12-04/pairing.json"
   }
  },
@@ -134,6 +130,31 @@
   },
   {
    "at": "2026-12-14T20:21:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T22:49:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution pinned after the waiting step: herald-tribune-1925-12-05 leaf 0 [4262, 2010, 4848, 2598] (was none: 1 candidate(s) left for the readers to choose); the readings, decision and xd stand, and trace runs again"
+  },
+  {
+   "at": "2026-12-14T22:50:17Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 64, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T22:50:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-14T22:50:18Z",
    "step": "decide",
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
@@ -324,8 +345,8 @@
    "readings/2.xd": "sha256:0880078d4fd7a138e33d5dfcea4bca16b74be74e292adbbd7890b78eb3c8d5ee",
    "readings/2.doubts.tsv": "sha256:d5ea1f90ced0469401f0b104e36d418a4a19c274b25cf0d7abb0c57e569f103e",
    "compare.json": "sha256:a616bbae2e12783c621db781aa5377f3ea5d54add8d366cf92450cbe15e4c19c",
-   "trace.json": "sha256:c631e5a4552e33f6d9cdf5f2d50a605afadde83e1c685768defb2f20cd451e6c",
-   "checks.json": "sha256:7310f526bd02173ce0334051fe4985d13f9fd24273764eb46f2abf03110b35c5",
+   "trace.json": "sha256:89f04fdded4a00a0c39d17936129d8394f5f057c7bd515fe0e328119ed1c5db1",
+   "checks.json": "sha256:510e66cd74b777fc245af1ea8bd0c2ebcd17a68cdf1faf75ce43c4f8a387a914",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
   }

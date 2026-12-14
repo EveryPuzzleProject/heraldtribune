@@ -139,6 +139,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-14T22:50:19Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T22:50:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -148,7 +161,7 @@
   "held": [],
   "waits": [
    "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-   "cell:r4c12: the readings differ (not adjudicated)",
+   "cell:r4c12: the readings differ (the solution square's box is loose)",
    "clue:A50: reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
   "solved_not_read": [
@@ -288,7 +301,7 @@
    },
    {
     "value": "cell:r4c12",
-    "why": "the readings differ (not adjudicated)",
+    "why": "the readings differ (the solution square's box is loose)",
     "kind": "differ"
    },
    {
@@ -385,9 +398,9 @@
    "readings/1.doubts.tsv": "sha256:80c317c0facb189057709c8640e458a8e9ae4ce5405f4ef03842a023ff2688dc",
    "readings/2.xd": "sha256:a993deeb7f6b4cbd3e9907776360a2da7589363af70ebab59cba456670c4c60a",
    "readings/2.doubts.tsv": "sha256:965500b18849e5cd3ace5f87f62e95cfa4496100250dc91351b05013911a9061",
-   "compare.json": "sha256:db2633fae6c8d20ed983515e8134cdeb854f3002a4167fd2c79fd87f08e49c52",
+   "compare.json": "sha256:b5c8e94807239709638e00cc90c2068849616b4fd44fd4711c7fa9c2075a2dfc",
    "trace.json": "sha256:e2b4d3ffc24c02ad624f63d744bbd5c22fb11d015f7c7408cc8ffb9096e24fb2",
-   "checks.json": "sha256:5f2c82c6d45ae5784262134402bac3890126756a9bb4d11793bf135bbe702e96",
+   "checks.json": "sha256:b7a609d043eb97a5a46892427279a6031c9b84d19476b6e31616c0d14cc03029",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
   }

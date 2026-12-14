@@ -2,9 +2,9 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1925-12-04",
- "made": "2026-12-14T20:26:03Z",
+ "made": "2026-12-14T22:49:20Z",
  "tool": "blitz 0.1.0",
- "pins": "none",
+ "pins": "sha256:5c09b178928874d564271c76c48a761fdc8056e6df7332fca2cecf1698bdcc3c",
  "puzzles": [
   {
    "pid": "nyht1925-12-04",
@@ -23,69 +23,26 @@
     "1925-12-10",
     "1925-12-11"
    ],
-   "candidates": [
-    {
-     "issue": "1925-12-08",
-     "page": "s0-L000",
-     "scan": "herald-tribune-1925-12-08",
-     "source": "scan",
-     "leaf": 0,
-     "folio": null,
-     "box": [
-      4271,
-      2643,
-      4826,
-      3197
-     ],
-     "by": "grid finder",
-     "key": "s0-L000-g2",
-     "copy_of": "s0-L000-g2",
-     "window_at": null,
-     "mismatches": 5,
-     "title": "Solution of Yesterday's Puzzle",
-     "answers": {
-      "quote": "Solution of Yesterday's",
-      "title": "Daily Cross-Word Puzzle"
-     },
-     "relation": "later issue",
-     "era": 0,
-     "distance": 4,
-     "pointer": false,
-     "title_match": true,
-     "rank": [
-      0,
-      4,
-      1,
-      0,
-      5
-     ]
-    }
-   ],
-   "decision": "paired",
    "paired": {
-    "issue": "1925-12-08",
-    "source": "scan",
-    "scan": "herald-tribune-1925-12-08",
+    "issue": "1925-12-05",
+    "source": "ia",
+    "scan": "herald-tribune-1925-12-05",
     "leaf": 0,
-    "page": "s0-L000",
     "box": [
-     4271,
-     2643,
-     4826,
-     3197
+     4262,
+     2010,
+     4848,
+     2598
     ],
-    "by": "grid finder",
-    "key": "s0-L000-g2",
-    "mismatches": 5,
-    "relation": "later issue",
-    "pointer": false,
-    "title_match": true
-   }
+    "how": "said which key this is (a pin) by Claude (the Tribune Dec 1925 run), at the PM's request after the blitz reviewer's review of heraldtribune #2: 2026-12-14: 12-04's key is the 13x13 'Solution of Yesterday's Puzzle' on 12-05 (right column, above Situations Wanted); the grid finder boxed only its left half (13x6), and the blacks-only fit took 12-08's key (12-07's puzzle has the same pattern). Box checked by eye on the page",
+    "pinned": true
+   },
+   "decision": "pinned"
   }
  ],
  "counts": {
-  "paired": 1,
-  "pinned": 0,
+  "paired": 0,
+  "pinned": 1,
   "unsolved": 0,
   "choose": 0,
   "none": 0
@@ -108,6 +65,6 @@
   "1925-12-10/pages.json": "sha256:7c55ed7542343a36a545f80c97984fcaea75bf5b85d63039644c06f5eeb0b01c",
   "1925-12-11/pages.json": "sha256:95ddc2ea205c4991c161e34ca665aaf0b6eb203c6143e20d7439556b574ec747",
   "rules/harvest.json": "sha256:4837fb952fb5216c3634154334979405ebf64d9a17bfcf9db2c2d3df45df8a5e",
-  "rules/pins.tsv": "none"
+  "rules/pins.tsv": "sha256:5c09b178928874d564271c76c48a761fdc8056e6df7332fca2cecf1698bdcc3c"
  }
 }

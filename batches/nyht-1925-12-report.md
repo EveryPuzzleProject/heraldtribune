@@ -30,14 +30,14 @@ or `counted`.
 | nyht1925-12-01 | waiting | 12-02, fits | the Feature decision only |
 | nyht1925-12-02 | held | none | no key fits (nearest: 12-05's key, read 13x6, 9 off) |
 | nyht1925-12-03 | held | none | no key fits (nearest: 12-05's key, read 13x6, 12 off) |
-| nyht1925-12-04 | waiting, **unsolved** | **wrong** (12-08's key) | readers found the key answers another puzzle; its own key is on 12-05 |
-| nyht1925-12-05 | waiting, **unsolved** | **wrong** (13x13) | 11x11 puzzle; its key on 12-07 was missed |
+| nyht1925-12-04 | waiting, **unsolved** | **pinned** to 12-05's key (rules/pins.tsv); read on 12-08's, the wrong one | the readers found the key answered another puzzle and left the grid empty; the readings stand until it is read again |
+| nyht1925-12-05 | waiting, **unsolved** | **wrong** (13x13); its key, on 12-07, is in rules/pins.tsv but **the pin did not reach it** | 11x11 puzzle; see kind 3, below |
 | nyht1925-12-07 | waiting | 12-08, fits | Feature; A26 "Brittania" misprint call |
 | nyht1925-12-08 | held | none | 16x16; no key fits (nearest: 12-08's own 13x13 answer grid, 38 off) |
 | nyht1925-12-09 | held | none | 15x15; no key fits (nearest: 12-15's key, read 13x12, 35 off) |
 | nyht1925-12-10 | held | none | 15x15; no key fits (nearest: 12-15's key, read 13x12, 35 off) |
 | nyht1925-12-11 | held | none | 15x15; no key fits (nearest: 12-15's key, read 13x12, 34 off) |
-| nyht1925-12-12 | waiting, **unsolved** | **wrong** (Sunday 12-13's solutions box) | its key on 12-14 (Monday) was missed |
+| nyht1925-12-12 | waiting, **unsolved** | **wrong** (Sunday 12-13's solutions box); its key, on Monday 12-14, is in rules/pins.tsv but **the pin did not reach it** | see kind 3, below |
 | nyht1925-12-14 | waiting | 12-15, fits | Feature; D8 has no recorded box (trace) |
 | nyht1925-12-15 | waiting | 12-16, fits | the Feature decision only |
 | nyht1925-12-16 | held | none | no key fits (nearest: 12-16's own answer grid, read 13x8, 25 off) |
@@ -48,9 +48,12 @@ or `counted`.
 | nyht1925-12-22 | waiting | 12-23, fits | the Feature decision only |
 | nyht1925-12-23 | waiting | 12-24, fits | the Feature decision only |
 | nyht1925-12-24 | waiting | 12-25, fits | Feature; r4c12 E/F (blot in the key); A50 "refusal.." |
-| nyht1925-12-25 | held | none | 15x15; no key fits; window runs into January 1926 (not saved) |
-| nyht1925-12-26 | held | none | no key fits (nearest 12-31, 26 off); window runs into January 1926 |
-| nyht1925-12-28 to 12-31 | held | none | their keys print in January 1926, which heraldtribune-scans doesn't have |
+| nyht1925-12-25 | held | none | 15x15; its key prints on 12-26, in the scans; no key fits (nearest: 12-31's, 63 off) |
+| nyht1925-12-26 | held | none | its key prints on Monday 12-28, in the scans; no key fits (nearest: 12-31's, 26 off, limit 21) |
+| nyht1925-12-28 | held | none | its key prints on 12-29, in the scans; no key fits (nearest: 12-31's, 39 off) |
+| nyht1925-12-29 | held | none | its key prints on 12-30, in the scans; no key fits (nearest: 12-31's, 25 off) |
+| nyht1925-12-30 | waiting | 12-31, fits (10 off) | the Feature decision only |
+| nyht1925-12-31 | held | none | 14x14; its key prints in January 1926, which heraldtribune-scans doesn't have |
 
 ## Failure kinds, by stage
 
@@ -71,15 +74,27 @@ or `counted`.
 2. **Harvest, grid finder: the small filled key grid is missed or cut short.** 16 of 27 daily pages have no
    "Solution of Yesterday's Puzzle" grid listed (the mappers logged each as "grid missed"). Several others are boxed
    in part (13x6, 13x8, 13x12 of a 13x13 or 15x15). The pattern fit still found 8 keys with no grid listed (`fit:`
-   keys). For 8 puzzles whose key is printed in the scans, it found none.
+   keys). For 12 puzzles whose key is printed in the scans, it found none (12-02, 03, 08, 09, 10, 11, 16, 21, 25, 26, 28, 29).
 3. **Pair: daily black patterns repeat, so a blacks-only fit takes another puzzle's key.** 12-04 and 12-07 share a
    pattern, and 12-04 was offered 12-08's key (12-07's). After the count was re-run it was paired to that key
    outright, where before the choice was left open. 12-12 was paired to Sunday 12-13's solutions box (21
    mismatches, at the limit). 12-05 (11x11) was offered a 13x13 key. All six readers saw the key was wrong and left
    the grid unsolved. **These three now settle as `unsolved` and wait only on the header**, so the owner's yes on the
-   Feature would leave them ready with no answers, although their keys are printed. They should be held (pin the
-   right key, rules/pins.tsv, or fix the finder) before any ship.
-4. **Scans end on 1925-12-31.** Five puzzles (12-25 to 12-31) have keys in January 1926, which isn't saved.
+   Feature would leave them ready with no answers, although their keys are printed.
+   - **Pins (after review):** each right key was found and its box checked by eye on the page, then written to
+     rules/pins.tsv: 12-04 → 12-05's 13x13 "Solution of Yesterday's Puzzle" (the finder had boxed its left half
+     only), 12-05 → Monday 12-07's 11x11 "Solution of Saturday's Puzzle", 12-12 → Monday 12-14's 13x13.
+   - **12-04's pin took:** its solution page is now 12-05's key, and trace, checks and decide ran again. Its
+     readings stand, though, and they are empty, so it still settles unsolved until it is read again on the right
+     key. A pin alone doesn't keep it from shipping unsolved.
+   - **12-05's and 12-12's pins did not reach their folders.** Re-counting them for the confirmed links gave their
+     count.json records `kept` ("a folder already worked on"). Pair skips those records, carries the old pairing
+     forward and never applies the pin. 12-04's count.json was not rewritten, so its pin went through. This is a
+     blitz gap in pair, outside this lane. Until it is fixed, or the two are held some other way, they could still
+     ship unsolved on the Feature decision.
+4. **Scans end on 1925-12-31.** Only 12-31's key prints in January 1926, which isn't saved. (An earlier version of
+   this report put 12-25 to 12-30 here too. A daily's key is the next issue's "Solution of Yesterday's Puzzle", so
+   theirs are in the scans: 12-30 is paired, and the other four are grid-finder misses, kind 2.)
 5. **Read: one real printing quirk.** 12-17's grid numbering skips 31. Both readers followed the print and listed a
    shape doubt, so it holds for a person.
 6. **Settle: the standing heading.** Every reader wrote "Daily Cross-Word Puzzle" as Feature with no Title (the
