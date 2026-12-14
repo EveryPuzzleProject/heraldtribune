@@ -159,6 +159,43 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T23:00:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1"
+  },
+  {
+   "at": "2026-12-14T23:00:57Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-14T23:00:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "237 values agreed, 0 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-14T23:01:07Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 64, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T23:01:08Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T23:01:09Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -167,9 +204,7 @@
   "grade": null,
   "held": [],
   "waits": [
-   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-   "clue:A7: reading 2 proposes 'Venom' be corrected to 'Venom.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
-   "clue:D9: reading 2 proposes 'out' be corrected to 'out.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
   ],
   "solved_not_read": [],
   "settled_by_model": [],
@@ -177,71 +212,40 @@
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
-  "misprints_waiting": [
-   {
-    "value": "clue:A7",
-    "printed": "Venom",
-    "meant": "Venom.",
-    "by": "reading 2",
-    "why": "no final period visible; misprint?",
-    "class": "a period",
-    "applies": false,
-    "unconfirmed": false
-   },
-   {
-    "value": "clue:D9",
-    "printed": "out",
-    "meant": "out.",
-    "by": "reading 2",
-    "why": "no final period visible; misprint?",
-    "class": "a period",
-    "applies": false,
-    "unconfirmed": false
-   }
-  ],
+  "misprints_waiting": [],
   "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
    {
     "value": "clue:A7",
-    "reading": 1,
+    "reading": 3,
     "where": "A7",
     "wrote": "Venom",
     "confidence": "likely",
     "how": "sight",
     "alternative": "Venom.",
-    "why": "no period visible after the clue; could be a dropped or faint period"
+    "why": "no period visible after clue; faint print"
    },
    {
     "value": "clue:D9",
-    "reading": 1,
+    "reading": 3,
     "where": "D9",
     "wrote": "Not out",
     "confidence": "likely",
     "how": "sight",
     "alternative": "Not out.",
-    "why": "no period visible after the clue; could be a dropped or faint period"
+    "why": "no period visible after clue; faint print"
    },
    {
-    "value": "clue:A7",
-    "reading": 2,
-    "where": "A7",
-    "wrote": "Venom",
+    "value": "header:Feature",
+    "reading": 3,
+    "where": "Feature",
+    "wrote": "Daily Cross-Word Puzzle",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "Venom.",
-    "why": "no final period visible; misprint?"
-   },
-   {
-    "value": "clue:D9",
-    "reading": 2,
-    "where": "D9",
-    "wrote": "Not out",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Not out.",
-    "why": "no final period visible; misprint?"
+    "alternative": "(none; or as Title)",
+    "why": "page heading may be a feature name rather than a title"
    }
   ],
   "waits_on": [
@@ -249,16 +253,6 @@
     "value": "header:Title",
     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
     "kind": "rule"
-   },
-   {
-    "value": "clue:A7",
-    "why": "reading 2 proposes 'Venom' be corrected to 'Venom.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
-    "kind": "correction"
-   },
-   {
-    "value": "clue:D9",
-    "why": "reading 2 proposes 'out' be corrected to 'out.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
-    "kind": "correction"
    }
   ],
   "numbers": {
@@ -338,17 +332,21 @@
    "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
    "decided": null
   },
-  "transcription": "sha256:51b6ddfee6baa4df38cd5a4e4019f5ef107cb2dd292f67506f7de4a24618f045",
+  "transcription": "sha256:1562106a88fa19d1128b2ea873cf356e3f2aeb75643f66651b18aed98a26003f",
   "inputs": {
-   "readings/1.xd": "sha256:0880078d4fd7a138e33d5dfcea4bca16b74be74e292adbbd7890b78eb3c8d5ee",
-   "readings/1.doubts.tsv": "sha256:00490b3e73be126d3329dbc4e271b7a8647b391af7482e9921c3b3c873e47ab3",
-   "readings/2.xd": "sha256:0880078d4fd7a138e33d5dfcea4bca16b74be74e292adbbd7890b78eb3c8d5ee",
-   "readings/2.doubts.tsv": "sha256:d5ea1f90ced0469401f0b104e36d418a4a19c274b25cf0d7abb0c57e569f103e",
-   "compare.json": "sha256:a616bbae2e12783c621db781aa5377f3ea5d54add8d366cf92450cbe15e4c19c",
-   "trace.json": "sha256:89f04fdded4a00a0c39d17936129d8394f5f057c7bd515fe0e328119ed1c5db1",
-   "checks.json": "sha256:510e66cd74b777fc245af1ea8bd0c2ebcd17a68cdf1faf75ce43c4f8a387a914",
+   "readings/3.xd": "sha256:543d0c6fba53d8399f990d83d0a01bda0ead44283699ad5107b398097db2a1a0",
+   "readings/3.doubts.tsv": "sha256:e0d700a14be6af046682b6cbcb38f496f438f578d8a5a79388002ed1ce7541ee",
+   "readings/4.xd": "sha256:543d0c6fba53d8399f990d83d0a01bda0ead44283699ad5107b398097db2a1a0",
+   "readings/4.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "compare.json": "sha256:6e0043fb95d0d2fb210a13f984b7511d2fdb4144c43abf1e2009e24df46fc51e",
+   "trace.json": "sha256:ec8d32937312cdef6274d43229111d19d28953fb15cbcd01ddc2d1b3fc785589",
+   "checks.json": "sha256:208d0eceb05b02215ad35f1d92c32e4913c9f442c1f9c8cfb936341825c35cd4",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
   }
- }
+ },
+ "voting": [
+  3,
+  4
+ ]
 }

@@ -30,7 +30,7 @@ or `counted`.
 | nyht1925-12-01 | waiting | 12-02, fits | the Feature decision only |
 | nyht1925-12-02 | held | none | no key fits (nearest: 12-05's key, read 13x6, 9 off) |
 | nyht1925-12-03 | held | none | no key fits (nearest: 12-05's key, read 13x6, 12 off) |
-| nyht1925-12-04 | waiting, **unsolved** | **pinned** to 12-05's key (rules/pins.tsv); read on 12-08's, the wrong one | the readers found the key answered another puzzle and left the grid empty; the readings stand until it is read again |
+| nyht1925-12-04 | waiting | **pinned** to 12-05's key (rules/pins.tsv) | read again on the pinned key (readings 3 and 4 replace 1 and 2): 237 of 237 values agree, grid filled; the Feature decision only |
 | nyht1925-12-05 | waiting, **unsolved** | **wrong** (13x13); its key, on 12-07, is in rules/pins.tsv but **the pin did not reach it** | 11x11 puzzle; see kind 3, below |
 | nyht1925-12-07 | waiting | 12-08, fits | Feature; A26 "Brittania" misprint call |
 | nyht1925-12-08 | held | none | 16x16; no key fits (nearest: 12-08's own 13x13 answer grid, 38 off) |
@@ -85,8 +85,12 @@ or `counted`.
      rules/pins.tsv: 12-04 → 12-05's 13x13 "Solution of Yesterday's Puzzle" (the finder had boxed its left half
      only), 12-05 → Monday 12-07's 11x11 "Solution of Saturday's Puzzle", 12-12 → Monday 12-14's 13x13.
    - **12-04's pin took:** its solution page is now 12-05's key, and trace, checks and decide ran again. Its
-     readings stand, though, and they are empty, so it still settles unsolved until it is read again on the right
-     key. A pin alone doesn't keep it from shipping unsolved.
+     readings stood, though, and they were empty: a pin alone doesn't keep a puzzle from shipping unsolved. It was then
+     read again on the pinned key, by two Opus subagents (readings 3 and 4, replacing 1 and 2; 2026-12-14). The two
+     agree on all 237 values, the grid is filled, and it now waits only on the Feature decision. (The drive re-reads
+     only `located` puzzles, so these two were prepared and collected with `blitz puzzle read` / `collect
+     --supersedes`, then compare, trace, checks and decide.) The two reads used 95,102 and 98,556 tokens, by the
+     subagents' own counts; the transcript measure the drive uses wasn't run for them.
    - **12-05's and 12-12's pins did not reach their folders.** Re-counting them for the confirmed links gave their
      count.json records `kept` ("a folder already worked on"). Pair skips those records, carries the old pairing
      forward and never applies the pin. 12-04's count.json was not rewritten, so its pin went through. This is a
