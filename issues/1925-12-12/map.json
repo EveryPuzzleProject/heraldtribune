@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-12",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:39Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 298965,
+ "seconds": 16.8,
+ "usage": {
+  "input": 8,
+  "output": 1331,
+  "cache_read": 253649,
+  "cache_write": 43977
+ },
+ "dollars": 0.2973,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a57987dab0f1ed76c.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:b8436084315411f1ba3f20ed69736379dcb7a65bfcb0a46f68a95e7369a0bb84"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.2579,
+   "source": "sha256:6ed4f780665e2d26ba1ec3ece7a5b847642869a185326a04d6136cd6b32fc2cf"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b31",
+      "b35"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Charles Kuhls. Across clues start in b31 (which also holds Help Wanted ads); b35 carries the rest of the Across and Down columns. Irregular outline with stippled blacks.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "68 of 579 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.828,
+     "share_valid": 0.8,
+     "says": "48 of the grid's 58 clue numbers start OCR lines in the areas named (83%, at least 40%); 48 of the 60 numbers read are start squares of the grid (80%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Answer grid 'Solution of Yesterday's Puzzle' printed below the clues, top right (about x 4300-4900, y 2350-3080), is not in the grid list."
+  }
+ ],
+ "notes": "Classified page with the weekday Daily Cross-Word Puzzle and yesterday's solution grid.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

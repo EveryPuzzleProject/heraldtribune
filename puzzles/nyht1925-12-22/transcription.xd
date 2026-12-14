@@ -1,0 +1,108 @@
+Feature: Daily Cross-Word Puzzle
+Author: Morris Landstein
+Byline: By Morris Landstein
+
+
+SAVOR#RAP#CAMAS
+INANE#EMU#AGILE
+RULES#VIM#MELON
+ERE#OPERATE#END
+NATURAL##ARISES
+###STY#JAPAN###
+MENU#EDEN#STRAY
+AVER#EARTH#ROBE
+PEEPS#WISE#ABET
+###ELAND#RAN###
+FERRET##PORTALS
+AVE#NEPTUNE#LIT
+RABID#OIL#OPINE
+EDUCE#ORE#LIBER
+DETER#LED#ANISE
+
+
+A1. Smell. ~ SAVOR
+A6. Sharp blow. ~ RAP
+A9. Wild hyacinth. ~ CAMAS
+A14. Empty. ~ INANE
+A15. Bird that made Australia famous. ~ EMU
+A16. Nimble. ~ AGILE
+A17. Governs. ~ RULES
+A18. Vigor. ~ VIM
+A19. Gourd. ~ MELON
+A20. Before. ~ ERE
+A21. Put in action. ~ OPERATE
+A24. Finish. ~ END
+A25. Normal. ~ NATURAL
+A27. Gets up. ~ ARISES
+A29. Pig pen. ~ STY
+A30. Asiatic country. ~ JAPAN
+A32. Bill of fare. ~ MENU
+A35. Paradise. ~ EDEN
+A37. Wander. ~ STRAY
+A41. Affirm. ~ AVER
+A42. Ground. ~ EARTH
+A44. Garment. ~ ROBE
+A45. Furtive looks. ~ PEEPS
+A47. Erudite. ~ WISE
+A48. Encourage. ~ ABET
+A49. Elk. ~ ELAND
+A51. Hurried. ~ RAN
+A53. Discover by persevering search. ~ FERRET
+A56. Entrances. ~ PORTALS
+A60. Hail! ~ AVE
+A61. God of the Sea. ~ NEPTUNE
+A64. Aglow. ~ LIT
+A65. Fanatical. ~ RABID
+A67. Lubricate. ~ OIL
+A68. Give an opinion. ~ OPINE
+A70. Evoke. ~ EDUCE
+A71. Metal. ~ ORE
+A72. Book of public records. ~ LIBER
+A73. Prevent. ~ DETER
+A74. Guided. ~ LED
+A75. Aromatic seed. ~ ANISE
+
+D1. Foghorn. ~ SIREN
+D2. Order of amphibians. ~ ANURA
+D3. Servant. ~ VALET
+D4. Numeral. ~ ONE
+D5. Recourse. ~ RESORT
+D6. Indulge freely. ~ REVEL
+D7. High Turkish official. ~ AMIR
+D8. California lion. ~ PUMA
+D9. Photographic machines. ~ CAMERAS
+D10. Time of life. ~ AGE
+D11. Measures of distance. ~ MILES
+D12. Solitary. ~ ALONE
+D13. Dispatches. ~ SENDS
+D22. Person to whom money is paid. ~ PAYEE
+D23. Strike gently. ~ TAP
+D26. Assumer. ~ USURPER
+D28. Entering in. ~ INTRANT
+D30. Turkish javelin. ~ JERID
+D31. Insects. ~ ANTS
+D32. Plan. ~ MAP
+D33. Evening before a festival. ~ EVE
+D34. Born. ~ NEE
+D36. Begin to grow light. ~ DAWN
+D38. Pilfer. ~ ROB
+D39. Lincoln nickname. ~ ABE
+D40. Notwithstanding. ~ YET
+D43. Bird. ~ HERON
+D46. Thin. ~ SLENDER
+D50. Consumed. ~ ATE
+D52. Depressed spot. ~ AREOLA
+D53. Turned out. ~ FARED
+D54. Escape. ~ EVADE
+D55. Refute. ~ REBUT
+D56. Whimpered. ~ PULED
+D57. Excuse. ~ ALIBI
+D58. Marks. ~ LINES
+D59. Cubic measure. ~ STERE
+D62. Deep place in a stream. ~ POOL
+D63. Weary. ~ TIRE
+D66. Frozen water. ~ ICE
+D69. Fasten. ~ PIN
+
+
+Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)

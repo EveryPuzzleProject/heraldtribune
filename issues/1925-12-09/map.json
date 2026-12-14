@@ -1,0 +1,94 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-09",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:37Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 299416,
+ "seconds": 21.7,
+ "usage": {
+  "input": 8,
+  "output": 1746,
+  "cache_read": 253394,
+  "cache_write": 44268
+ },
+ "dollars": 0.307,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5bcc2d1abb8c3413.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:1d79ac870d76691ba32e2824ab86ea7ad2be987cc6e0d98df9108076e4121b25"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25898,
+   "source": "sha256:f8b064decc58285beaccf97e318f641b8221a9aa9dd5df59f78b62e52ba0d67a"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b21",
+      "b26",
+      "b28"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline Charles F. Holtyson. Across clues start at the bottom of b21 (a tall block that also holds the Help Wanted Male column) with the second column in b26; Down clues in b21, second column split between b27 (clue lines not recognized by OCR) and the top of b28 (which then runs into Situations Wanted Male). No pointer to this puzzle's solution on the page; it would be the next day's 'Solution of Yesterday's Puzzle'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "79 of 634 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.917,
+     "share_valid": 0.887,
+     "says": "55 of the grid's 60 clue numbers start OCR lines in the areas named (92%, at least 40%); 55 of the 62 numbers read are start squares of the grid (89%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Filled answer grid under 'Solution of Yesterday's Puzzle' below the clues, right column (about x 4250-4830, y 3000-3560); it answers the 1925-12-08 puzzle and is not in the grid list."
+  }
+ ],
+ "notes": "Classified page 43 with one Daily Cross-Word Puzzle and yesterday's solution grid.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:71d1d2c526e2671729565e121818ca004f92edbc0315dd61703cac6e2884bcb2",
+  "s2-leaf0000": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+ },
+ "tokens": 1108117,
+ "seconds": 114.0,
+ "made": "2026-12-14T20:21:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c8da881ee4aff8abe0c6bcc66c6876a57c0c8fb34679f1eb9f029e255957b9a6",
+ "doubts": "sha256:a27b919d61444b897717c7b8a9bf04acbc2308f6b927030f8175bd6b4257fee7",
+ "notes": "GRID: 15x15 (counted on the puzzle grid, leaf0000, New York Herald Tribune, Tuesday, December 22, 1925, p. 35).\n\n- Header box: \"Daily Cross-Word Puzzle\" (written as Feature). No puzzle title printed. Byline \"By Morris Landstein\".\n- Under the feature head, a subhead not transcribed as a header: \"Ruth von Phul / Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of / Nine Minutes\", and an editor's paragraph about R. E. Thayer's \"Words Without Music\" (Sunday, December 13).\n- Solution used: \"Solution of Yesterday's Puzzle\" on s2-leaf0000 (Wednesday, December 23, 1925, p. 31), the grid outlined in s2-leaf0000_where.jpg. Confirmed it is this puzzle: its black-square pattern matches the puzzle grid exactly and its entries fit the clues (1A SAVOR / Smell, 6A RAP / Sharp blow, 9A CAMAS / Wild hyacinth).\n- The \"Solution of Yesterday's Puzzle\" on leaf0000 belongs to a different puzzle and was not used.\n- No circled or shaded letter squares; no unclued words.\n- Line-break hyphens removed in \"fa-mous\" (A15) and \"am-phibians\" (D2). Clue 40D \"Notwithstand-ing\" also broken at the line end, joined.\n- Key square r13c11 (O of OPINE) has a stray tail; r13c12 (P) is broken. Both listed as doubts.\n\nSELF-CHECK: script over out.xd: 15x15 rectangle, 82 slots and 82 clues (41 across, 41 down), clue numbers match the grid numbering, every answer matches its slot length and letters; no missing or extra clues.\n",
+ "usage": {
+  "input": 26,
+  "output": 11415,
+  "cache_read": 1032445,
+  "cache_write": 64231
+ },
+ "dollars": 0.756,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a27627fd9feb582d2.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,162 @@
+{
+ "scan:herald-tribune-1925-12-23/0000": {
+  "image": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {},
+   "made": "2026-12-14T19:57:50+00:00",
+   "output": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T19:57:50+00:00",
+   "output": "sha256:10f8c24513854a30950b77085c8d19aa7f4654f60c174d435efc0e19006c56fc",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/11"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T19:58:19+00:00",
+   "output": "sha256:55fbbcb1efc0e6476f85d74560801b3367e06678256c98f4ae4ba7fdfb231ebe",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:herald-tribune-1925-12-23/0000#fit-160214de28815a27": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:7a0c252581b54e02b9371c18a974730e0a53cc4ded5615658fbb6363b39b6fda",
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T20:06:35+00:00",
+   "output": "sha256:9250d2ce61ce0b88332a50cb28a496c48b74abd10b89487689386b1982d2ab65",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-23/0000#fit-1e89b5148884f3b1": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:af3f095505b297e139857f00efe6ea2442d77c26f9a32ed6aa426421f56094be",
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T20:06:35+00:00",
+   "output": "sha256:01e81107c9b8fef99d6073456d40798b97846b7bc1a61cc8d377e6e7a56bdc04",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-23/0000#fit-66faed984e496e51": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:0cb4ab67a952b2d6a21ae7355b09c4c7f7364b5f78bef0459d4eff07d59a546a",
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T20:06:35+00:00",
+   "output": "sha256:bc73f41d4a07e81de86167f9ed626d04586fecd6155913279e030c2520af7368",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-23/0000#fit-9e08e59e7ccd9cb4": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:1ebfe47522ed4ea9be2480798e96a51205e580d711be5f434e3501c4f09774ac",
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T20:06:35+00:00",
+   "output": "sha256:b6ab7b485ebc4a32a371b76ac5a34cdb3f87c796e80819554df7f56d35b2a301",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-23/0000#fit-a077ed1884d4101a": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:8389e790a53d03d9f0460e09891e8034ab6b8c527c39d73f1489f253c5a0e0a0",
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T20:06:35+00:00",
+   "output": "sha256:f0fa16471dc922ad4880882747621b002a5e1a55d55f1d75ff84d2c610a33b99",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-23/0000#fit-dfc3b19fe8730170": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:caa06fe691351bb340a2d092a364931ec33697f97fd24ed91accc77afa402e81",
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T20:06:35+00:00",
+   "output": "sha256:5376ced53920555c010f5dce0feb8bd90f3e2284fd5787a4be91920e605998bf",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-23/0000#fit-e2a9b4976e31dd15": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:07c9688b3e7d2a818a5c07b85050b033aa93d5e872684a4b2cd6275b59bb04ef",
+    "image": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+   },
+   "made": "2026-12-14T20:06:35+00:00",
+   "output": "sha256:e7169b88032eb7558374810afb079eca03f81356e1598911ae2bb915aff791d7",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

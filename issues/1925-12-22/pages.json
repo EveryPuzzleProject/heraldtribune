@@ -1,0 +1,717 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-22",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-22",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:bb5e2baab1f8bef41796288079f82a0ae11e2f86a70158066c7e936960762beb",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-22",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    4993,
+    6230
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:71d1d2c526e2671729565e121818ca004f92edbc0315dd61703cac6e2884bcb2"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:e1f78c8ec7745b890cf0bc90d32361f5ed153a8f78fe00b62b7b9807c90850d1"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:66e320731469823106237610bda1413c8e0d9113f8d02e5a7dc93a30ccea0b4a"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3737,
+      821,
+      4904,
+      1980
+     ],
+     "quad": [
+      [
+       3752.1,
+       823.1
+      ],
+      [
+       4904.0,
+       821.2
+      ],
+      [
+       4885.6,
+       1979.9
+      ],
+      [
+       3736.6,
+       1979.8
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      ".....#...#.....",
+      ".....#...#.....",
+      ".....#...#.....",
+      "...#.......#...",
+      ".......##......",
+      "###...#.....###",
+      "....#....#....#",
+      "....#.....#....",
+      ".....#....#....",
+      "###.....#...###",
+      "......##.......",
+      "...#.......#...",
+      ".....#...#.....",
+      ".....#...#.....",
+      ".....#...#....."
+     ],
+     "pitch": 70.5,
+     "from": "layout"
+    }
+   ],
+   "lines": 1891,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      76,
+      183,
+      1291,
+      6082
+     ],
+     "clue_lines": 15,
+     "heading": null,
+     "numbers": [
+      2,
+      4,
+      14,
+      22,
+      40,
+      48,
+      80,
+      100,
+      148,
+      208,
+      230,
+      281,
+      866
+     ],
+     "first": "Real Estate for Rent",
+     "n": 424
+    },
+    {
+     "id": "b2",
+     "box": [
+      72,
+      5362,
+      647,
+      5768
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "end Sunday.",
+     "n": 36
+    },
+    {
+     "id": "b3",
+     "box": [
+      67,
+      5834,
+      646,
+      6160
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "-Desirallo",
+     "n": 17
+    },
+    {
+     "id": "b4",
+     "box": [
+      362,
+      5360,
+      640,
+      5389
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Inspection all day",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      1297,
+      205,
+      1800,
+      373
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Rooms for Rent",
+     "n": 4
+    },
+    {
+     "id": "b6",
+     "box": [
+      1261,
+      400,
+      1899,
+      6123
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      11,
+      61,
+      66
+     ],
+     "first": "Rooms with Board",
+     "n": 238
+    },
+    {
+     "id": "b7",
+     "box": [
+      1789,
+      304,
+      1896,
+      332
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "clean",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      1887,
+      305,
+      2509,
+      3801
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      0,
+      16,
+      30,
+      225
+     ],
+     "first": "d rubber, ex-",
+     "n": 135
+    },
+    {
+     "id": "b9",
+     "box": [
+      1887,
+      3808,
+      2483,
+      3978
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Autos to Hire",
+     "n": 6
+    },
+    {
+     "id": "b10",
+     "box": [
+      1874,
+      3998,
+      2485,
+      5496
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      2,
+      100
+     ],
+     "first": "Garages",
+     "n": 57
+    },
+    {
+     "id": "b11",
+     "box": [
+      1875,
+      5439,
+      1987,
+      5514
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TIME",
+     "n": 3
+    },
+    {
+     "id": "b12",
+     "box": [
+      1872,
+      5589,
+      2059,
+      5665
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BMALL",
+     "n": 2
+    },
+    {
+     "id": "b13",
+     "box": [
+      1872,
+      5693,
+      2468,
+      6138
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      362
+     ],
+     "first": "Want",
+     "n": 27
+    },
+    {
+     "id": "b14",
+     "box": [
+      2296,
+      117,
+      2545,
+      168
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RIBUNE,",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      2091,
+      205,
+      2322,
+      302
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Automobiles",
+     "n": 2
+    },
+    {
+     "id": "b16",
+     "box": [
+      1969,
+      5439,
+      2206,
+      5627
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "clocks,",
+     "n": 5
+    },
+    {
+     "id": "b17",
+     "box": [
+      2196,
+      5460,
+      2315,
+      5494
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "lockerw;",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      2138,
+      5552,
+      2347,
+      5593
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Instruments",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      2296,
+      5589,
+      2470,
+      5647
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "y, used, 8395",
+     "n": 2
+    },
+    {
+     "id": "b20",
+     "box": [
+      1904,
+      5734,
+      2025,
+      5786
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PAY",
+     "n": 2
+    },
+    {
+     "id": "b21",
+     "box": [
+      2504,
+      120,
+      3108,
+      3048
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      6,
+      18,
+      85,
+      675
+     ],
+     "first": "TUESDAY,",
+     "n": 86
+    },
+    {
+     "id": "b22",
+     "box": [
+      2475,
+      2041,
+      4310,
+      6159
+     ],
+     "clue_lines": 70,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      35,
+      37,
+      41,
+      42,
+      43,
+      44,
+      45,
+      47,
+      48,
+      53,
+      56,
+      60,
+      61,
+      64,
+      65,
+      67,
+      68,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      84,
+      208,
+      261,
+      313,
+      332,
+      627
+     ],
+     "first": "44 Garment.",
+     "n": 509
+    },
+    {
+     "id": "b23",
+     "box": [
+      2504,
+      3153,
+      3061,
+      3664
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OPPORTUNIT",
+     "n": 22
+    },
+    {
+     "id": "b24",
+     "box": [
+      2365,
+      4042,
+      2483,
+      4076
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ROYAL",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      2926,
+      115,
+      3665,
+      817
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DECEMBER 22, 1925",
+     "n": 23
+    },
+    {
+     "id": "b26",
+     "box": [
+      3117,
+      973,
+      3714,
+      1273
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FOR MEN WHO WANT",
+     "n": 7
+    },
+    {
+     "id": "b27",
+     "box": [
+      3115,
+      1333,
+      3712,
+      1869
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HOLLYWOOD,",
+     "n": 18
+    },
+    {
+     "id": "b28",
+     "box": [
+      3144,
+      1926,
+      3677,
+      2070
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      17
+     ],
+     "first": "HOMESEEKERS REALTY CO.,",
+     "n": 3
+    },
+    {
+     "id": "b29",
+     "box": [
+      3727,
+      244,
+      4936,
+      800
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 9
+    },
+    {
+     "id": "b30",
+     "box": [
+      3951,
+      2008,
+      4088,
+      2043
+     ],
+     "clue_lines": 0,
+     "heading": "ACROS",
+     "numbers": [],
+     "first": "ACROSS",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      3953,
+      2686,
+      4068,
+      2726
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN",
+     "numbers": [],
+     "first": "DOWN",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      4297,
+      2001,
+      4922,
+      6188
+     ],
+     "clue_lines": 22,
+     "heading": null,
+     "numbers": [
+      7,
+      33,
+      34,
+      36,
+      38,
+      39,
+      40,
+      46,
+      48,
+      50,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      62,
+      63,
+      66,
+      69,
+      212
+     ],
+     "first": "33 Evening before 52 Depressed spot",
+     "n": 178
+    },
+    {
+     "id": "b33",
+     "box": [
+      4826,
+      102,
+      4894,
+      158
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "35",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solutlon of Yesterday's",
+     "line": "Solutlon of Yesterday's Puzzle",
+     "box": [
+      4384,
+      2430,
+      4858,
+      2470
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

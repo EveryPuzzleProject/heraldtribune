@@ -1,0 +1,48 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-14T20:26:04Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:7b5ef5e8b22145fa48558dcbe90f40b4cd2dad6c3f61797f5dd11287e51aa771",
+  "readings/2.xd": "sha256:12b8d638942b4f30cc2d2e4d09c80b1c45b95e3f35a695c8e1789ef66222ea11"
+ },
+ "counts": {
+  "values": 309,
+  "agreed": 308,
+  "differ": 1,
+  "agreement": 0.9968,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 80,
+    "agreed": 79
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A56",
+   "kind": "clue",
+   "values": {
+    "1": "Point of compass .",
+    "2": "Point of compass."
+   },
+   "settled": null
+  }
+ ]
+}

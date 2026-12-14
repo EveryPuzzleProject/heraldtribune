@@ -1,0 +1,73 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-17",
+ "publication": "nyht",
+ "made": "2026-12-14T20:25:42Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:fffb49c1778711bfaac0b0ad3f7f23fd048fb176427efef24cbd0130837e6634",
+  "map.json": "sha256:12199928310b015f46bb44dd347fd1b4c9cd82829ff4b63e004db6c983c8de53",
+  "decisions.jsonl": "sha256:3c2442d1f5f41910e0df1baef80f97bc26e747226c03d9dabb11e0008f2ee666"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-17",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-17/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
+    "clues-text: 85 of 420 OCR lines start with a clue number",
+    "numbers-fit: 70 of the grid's 75 clue numbers start OCR lines in the areas named (93%, at least 40%); 70 of the 78 numbers read are start squares of the grid (89.7%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across and Down clues in three columns under the grid (b34 holds the first two, b36 the third). The page also prints 'Solution of Yesterday's Puzzle' for the previous day's puzzle; this puzzle's solution would be in the next issue.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "The filled answer grid under 'Solution of Yesterday's Puzzle' (right column, below the clues, about x 3720-4870, y 3290-3870) is not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

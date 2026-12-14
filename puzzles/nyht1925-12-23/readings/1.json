@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0",
+  "s2-leaf0000": "sha256:95e6be87dd1ecbb6b70690acd7bb973fcf984bc3d57386b757bc76b462d07756"
+ },
+ "tokens": 1293692,
+ "seconds": 86.4,
+ "made": "2026-12-14T20:13:23Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6b475bb3fbb27020c464b7fddbd410fddd75577bc47150aee71c3aa022067903",
+ "doubts": "sha256:6fb9dac9598684dc4287c9e2993189e640ed238e958cb725a8ef69d723732d0b",
+ "notes": "GRID: 15x15 (across by down), 41 across and 41 down clues.\n\n- Puzzle: NY Herald Tribune, Wed. Dec. 23, 1925, p. 31, \"Daily Cross-Word Puzzle\" box, \"By Lloyd M. Keesling\".\n  The box also prints a note that Ruth von Phul solved it in a \"bogey\" time of nine and one-half minutes, and an intro paragraph; neither is a header.\n- Key: s2-leaf0000 (Thu. Dec. 24, 1925, p. 25), \"Solution of Yesterday's Puzzle\" in the Daily Cross-Word Puzzle box (the outlined one). Its black-square pattern matches this grid exactly and its answers fit the clues (e.g. MUST, BRISK, FRET; 62 Across NEMO), so it is this puzzle's key.\n- The key's rightmost column is faintly printed; letters read after contrast enhancement (work/keyright.jpg). r9c15 D is the faintest.\n- Black squares are printed hatched; no circled or shaded letter squares.\n- No title other than the feature heading.\nSELF-CHECK: script (work/build.py) numbered the grid: 41 across / 41 down slots, numbers match the printed clue numbers exactly, every answer is taken from its slot so lengths match; clue counts equal slot counts.\n",
+ "usage": {
+  "input": 30,
+  "output": 8019,
+  "cache_read": 1218115,
+  "cache_write": 67528
+ },
+ "dollars": 0.7418,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a30d6a24347adbfa8.jsonl): every model call's usage, at list prices"
+}

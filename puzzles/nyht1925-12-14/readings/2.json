@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013",
+  "s2-leaf0000": "sha256:97b4e66fb00c49ed1274259807e80c751dd89de35257df30dc5668c0fe907bba"
+ },
+ "tokens": 1332444,
+ "seconds": 100.0,
+ "made": "2026-12-14T20:11:43Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8b597e0e110317423735413187dcadfd166b114aee578bbae603d931572b0cc1",
+ "doubts": "sha256:6af9b097917bcfbc8410b995e626dff8c7bcfccdfd0e79428444066a17468773",
+ "notes": "GRID: 13x13 (counted on the puzzle grid on leaf0000; the answer key is 13x13 with the same black squares).\n\nAnswer key: \"Solution of Yesterday's Puzzle\" on s2-leaf0000 (Tuesday, December 15, 1925), the grid outlined in s2-leaf0000_where.jpg. The puzzle is Monday, December 14, 1925; every black square of the key matches the puzzle grid and all answers fit the clues, so it is this puzzle's key. (The \"Solution of Saturday's Puzzle\" printed beside the puzzle on leaf0000 belongs to another puzzle and was not used.)\n\nHeaders: printed under the box \"Daily Cross-Word Puzzle\", with a note \"Ruth von Phul, Cross-Word Puzzle Champion, solved this Puzzle in a 'bogey' time of Five Minutes\", byline \"By H. G. Latham\", and an intro line: \"Mr. Latham's No. 33 across describes exactly what it is not at this time of the year.\" No puzzle title printed.\n\nSpecial squares: none. Unclued letters: r4c10 (S) and r10c4 (P) are single across letters, checked only by downs (D9 ORES, D24 LIMIT); no word without a clue.\n\nPunctuation: the first two clue columns (Across, and Down 1-28) mostly have no final period; Down 30-56 all end with a period. A23 and A57 show a faint raised dot, written as a period (doubts).\n\nSELF-CHECK: script over out.xd's grid: 34 across slots and 34 down slots, numbering matches printed numbers exactly (34 across clues, 34 down clues), every answer equals its slot's letters, all rows 13 wide.\n",
+ "usage": {
+  "input": 30,
+  "output": 8774,
+  "cache_read": 1252752,
+  "cache_write": 70888
+ },
+ "dollars": 0.7806,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-afb1bdbc84c5d85b1.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,777 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-11",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-11",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:8d07d2e8c46b25724b48ae3b4a8c9fe221a5e5af0db36676383303bcc6cd8ec1",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-11",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    5026,
+    6312
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:ac49c812c16c9e59d87d8b6a8bca6ef134781a00028342ae1a87ab7de7546fa4"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:c4119a7627142358df663556b4438ac6005bcaeabdee15c4e0f86397a7457902"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:e533c3078b620603a609710e91f70f90c5245bed725e1e4530df781bd5cf5681"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3743,
+      836,
+      4926,
+      2006
+     ],
+     "quad": [
+      [
+       3755.7,
+       835.6
+      ],
+      [
+       4926.1,
+       841.3
+      ],
+      [
+       4906.8,
+       2005.9
+      ],
+      [
+       3742.9,
+       1999.3
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      ".......#.......",
+      ".....#...#.....",
+      "....#.....#....",
+      "...#.......#...",
+      "..#...#.#...#..",
+      ".#.....#.....#.",
+      "....##....##...",
+      "#....#...#....#",
+      "....#.....#....",
+      ".#.....#.....#.",
+      "..#...#.#...#..",
+      "...#.......#...",
+      "....#.....#....",
+      ".....#...#.....",
+      ".......#......."
+     ],
+     "pitch": 75.9,
+     "from": "layout"
+    }
+   ],
+   "lines": 1900,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      110,
+      153,
+      694,
+      306
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Apartments for Rent",
+     "n": 3
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      273,
+      20,
+      359
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "n",
+     "n": 3
+    },
+    {
+     "id": "b3",
+     "box": [
+      71,
+      368,
+      689,
+      6204
+     ],
+     "clue_lines": 8,
+     "heading": null,
+     "numbers": [
+      7,
+      8,
+      14,
+      74,
+      116,
+      163,
+      182
+     ],
+     "first": "daie 468 Sunday.",
+     "n": 224
+    },
+    {
+     "id": "b4",
+     "box": [
+      0,
+      435,
+      20,
+      637
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "d",
+     "n": 6
+    },
+    {
+     "id": "b5",
+     "box": [
+      85,
+      5912,
+      190,
+      6049
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "T. 84",
+     "n": 2
+    },
+    {
+     "id": "b6",
+     "box": [
+      204,
+      6137,
+      308,
+      6169
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "vic.",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      616,
+      81,
+      1917,
+      6219
+     ],
+     "clue_lines": 8,
+     "heading": null,
+     "numbers": [
+      2,
+      3,
+      8,
+      10,
+      45,
+      143,
+      731
+     ],
+     "first": "NEW",
+     "n": 534
+    },
+    {
+     "id": "b8",
+     "box": [
+      560,
+      5080,
+      634,
+      5109
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "h",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      1730,
+      77,
+      1969,
+      132
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "YORK",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      1881,
+      179,
+      2525,
+      4735
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      0,
+      1,
+      25,
+      223
+     ],
+     "first": "Automobiles",
+     "n": 191
+    },
+    {
+     "id": "b11",
+     "box": [
+      1901,
+      2905,
+      2003,
+      2934
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "53d st.",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      1878,
+      4719,
+      2019,
+      4757
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BG98.",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      1869,
+      4783,
+      2475,
+      5456
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Want to Buy",
+     "n": 33
+    },
+    {
+     "id": "b14",
+     "box": [
+      1949,
+      84,
+      2207,
+      134
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HERALD",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      2311,
+      89,
+      2523,
+      136
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RIBUNE",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      2014,
+      5599,
+      2921,
+      6061
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      3
+     ],
+     "first": "Special Notice",
+     "n": 5
+    },
+    {
+     "id": "b17",
+     "box": [
+      2524,
+      94,
+      3129,
+      1469
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FRI",
+     "n": 39
+    },
+    {
+     "id": "b18",
+     "box": [
+      2689,
+      374,
+      3129,
+      416
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Hutchinson, 06 Bulwer place.",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      2725,
+      890,
+      2944,
+      979
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "general,",
+     "n": 2
+    },
+    {
+     "id": "b20",
+     "box": [
+      2516,
+      1522,
+      3120,
+      2099
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NURSES. un",
+     "n": 19
+    },
+    {
+     "id": "b21",
+     "box": [
+      2515,
+      2197,
+      3024,
+      3004
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 31
+    },
+    {
+     "id": "b22",
+     "box": [
+      2488,
+      3097,
+      3103,
+      4492
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      10
+     ],
+     "first": "STENOGRAPE",
+     "n": 44
+    },
+    {
+     "id": "b23",
+     "box": [
+      2380,
+      3571,
+      2492,
+      3620
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "months",
+     "n": 2
+    },
+    {
+     "id": "b24",
+     "box": [
+      2693,
+      4522,
+      2883,
+      4556
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Instruction",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      2476,
+      4561,
+      3081,
+      5436
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OPEN HOUSE",
+     "n": 40
+    },
+    {
+     "id": "b26",
+     "box": [
+      2898,
+      93,
+      3740,
+      971
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DECEMBER 11, 1925",
+     "n": 23
+    },
+    {
+     "id": "b27",
+     "box": [
+      3136,
+      1065,
+      3674,
+      1498
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      505
+     ],
+     "first": "FLORIDA REAL ESTATE—We seek",
+     "n": 25
+    },
+    {
+     "id": "b28",
+     "box": [
+      3117,
+      1580,
+      3728,
+      2853
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      85
+     ],
+     "first": "GARDENER-CARETAKER,\"thoroughly ex-",
+     "n": 45
+    },
+    {
+     "id": "b29",
+     "box": [
+      3102,
+      2839,
+      3713,
+      3998
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      11,
+      18
+     ],
+     "first": "A corporation having the repu-",
+     "n": 44
+    },
+    {
+     "id": "b30",
+     "box": [
+      3105,
+      4085,
+      3670,
+      4510
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      565
+     ],
+     "first": "SALESMEN.",
+     "n": 17
+    },
+    {
+     "id": "b31",
+     "box": [
+      2929,
+      4350,
+      3085,
+      4379
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Protestant,",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      3090,
+      4604,
+      3694,
+      4920
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      681
+     ],
+     "first": "SALESMEN",
+     "n": 14
+    },
+    {
+     "id": "b33",
+     "box": [
+      3088,
+      4968,
+      3662,
+      5132
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESMEN.",
+     "n": 6
+    },
+    {
+     "id": "b34",
+     "box": [
+      3075,
+      5199,
+      3685,
+      6172
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      15
+     ],
+     "first": "SALE8MEN-Can you, sell s200 Lots?",
+     "n": 66
+    },
+    {
+     "id": "b35",
+     "box": [
+      3743,
+      251,
+      4948,
+      828
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 11
+    },
+    {
+     "id": "b36",
+     "box": [
+      3960,
+      2024,
+      4096,
+      2060
+     ],
+     "clue_lines": 0,
+     "heading": "ACROS",
+     "numbers": [],
+     "first": "ACROSS",
+     "n": 1
+    },
+    {
+     "id": "b37",
+     "box": [
+      3685,
+      2025,
+      4921,
+      6205
+     ],
+     "clue_lines": 83,
+     "heading": "DOWN",
+     "numbers": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      32,
+      33,
+      35,
+      36,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      51,
+      52,
+      53,
+      54,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      81,
+      87,
+      138,
+      207,
+      281,
+      282,
+      366,
+      822
+     ],
+     "first": "22 Title of respect. 49 Dutch liquid",
+     "n": 388
+    },
+    {
+     "id": "b38",
+     "box": [
+      4851,
+      103,
+      4916,
+      153
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "39",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solution of Yesterday's",
+     "line": "Solution of Yesterday's Puzzle",
+     "box": [
+      4395,
+      2516,
+      4855,
+      2561
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

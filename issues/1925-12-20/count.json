@@ -1,0 +1,139 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-20",
+ "publication": "nyht",
+ "made": "2026-12-14T20:05:49Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:666d1320fdc5bc949a60cf86ff6569bdbc5c64d91cb68b31bc6de7c62ab83e0b",
+  "map.json": "sha256:317bd39a2e5806086c9700bb97b64b386407847e645f7d870a31581522a2f14c"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-20",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Three Puzzles by Julian Rice",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "18x28",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "This box holds two of Julian Rice's crosswords side by side: a large one on the left (Across 1-94 in b2 top, b5, b10, b11; Down 1-11 in b11, 12-88 in b17's left column) and a smaller one on the right (10 wide). The clues above are the left puzzle's. The right puzzle's Across 1-22 sit inside this grid's box with no OCR block; its Across 24-55 and Down 1-13 are in b17's right column; its Down clues past 13 seem to be missing from the page. b2 and b17 are each shared with another puzzle.",
+   "letter_grid": true
+  },
+  {
+   "pid": "nyht1925-12-20b",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Three Puzzles by Julian Rice",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x13",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Third of the three Julian Rice puzzles. Its Across and Down 1-8 are in the lower part of b2 (b2's upper part is the first puzzle's Across 1-27); Down 9-50 in b6, b12, b13, b14.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g3",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-20",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2170,
+    3667,
+    2667,
+    4287
+   ],
+   "rows": 13,
+   "cols": 11,
+   "filled": true,
+   "title": "Solution to Last Sunday's Puzzles",
+   "answers": {
+    "quote": "Solution to Last Sunday's Puzzles",
+    "title": ""
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L000-g4",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-20",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2198,
+    2300,
+    2534,
+    2918
+   ],
+   "rows": 13,
+   "cols": 7,
+   "filled": true,
+   "title": "Solution to Last Sunday's Puzzles",
+   "answers": {
+    "quote": "Solution to Last Sunday's Puzzles",
+    "title": ""
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Grid s0-L000-g1 spans two crosswords side by side: the second Julian Rice puzzle (10 wide, numbers to 55) at the top right is printed with its own grid but has no grid entry of its own."
+  },
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Answer grid for 'Mr. Thayer's Patternless Puzzle' at the right middle of the page (block b23) is not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 2,
+  "by_kind": {
+   "crossword": 2,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 2,
+  "letter_grid": 2,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 2,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 2,
+  "not_puzzles": 0,
+  "doubts": 2
+ }
+}

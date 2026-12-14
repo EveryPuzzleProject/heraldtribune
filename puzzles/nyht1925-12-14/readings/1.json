@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013",
+  "s2-leaf0000": "sha256:97b4e66fb00c49ed1274259807e80c751dd89de35257df30dc5668c0fe907bba"
+ },
+ "tokens": 1033657,
+ "seconds": 94.3,
+ "made": "2026-12-14T20:11:42Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a8f87ab1fac5544a9475a2e19af94ba83e65646803fa224c1759c7ae6dd93ae5",
+ "doubts": "sha256:53206fa72bf42bd2a6cd4d053d6c9d6c89bfb9cdf8c0a8c4a121d190af8311a9",
+ "notes": "GRID: 13x13 (counted on the puzzle grid on leaf0000: 13 columns, 13 rows; numbers 1-58).\n\nSolution used: \"Solution of Yesterday's Puzzle\" on s2-leaf0000 (Herald Tribune, Tuesday Dec. 15, 1925), the grid outlined in s2-leaf0000_where.jpg. It is this puzzle's key: its black-square pattern matches the Dec. 14 grid square for square, and its words fit this puzzle's clues (RESTED/Slept, ERODES/Wears away). The \"Solution of Saturday's Puzzle\" on leaf0000 belongs to a different puzzle and was not used.\n\nHeaders: printed under the standing head \"Daily Cross-Word Puzzle\" (taken as Feature); no separate puzzle title. Byline \"By H. G. Latham\". Above the byline: \"Ruth von Phul, Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of Five Minutes\". Below the byline: an editor's note saying Mr. Latham's No. 33 across \"describes exactly what it is not at this time of the year\" (33A Sultry = TORRID). These are not xd headers.\n\nNo circled or shaded letter squares. Every grid word has a printed clue.\nLayout: Across 1-31 in the first column, 32-58 in the second; Down 1-28 under them, Down 30-56 in two columns to the right above the Saturday solution. Down clues 30-56 end with periods, the others mostly do not; written as printed. In this typeface 3 looks like 8 (e.g. \"8 Distant worlds\" = 3 Down); numbers were matched to the grid. Specks after \"A letter\" (23A) and \"Clears away\" (57A) were read as noise.\n\nSELF-CHECK: script over out.xd: grid 13 rows x 13 cols, all rows equal; 34 across slots = 34 across clues, 34 down slots = 34 down clues; clue numbers match the grid numbering exactly; every answer is the slot's letters from the grid, so lengths match. All pass.\n",
+ "usage": {
+  "input": 24,
+  "output": 9073,
+  "cache_read": 957928,
+  "cache_write": 66632
+ },
+ "dollars": 0.7063,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a88b42f3f010fdee2.jsonl): every model call's usage, at list prices"
+}

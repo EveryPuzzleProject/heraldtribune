@@ -1,0 +1,70 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1925-12-04",
+ "made": "2026-12-14T22:49:20Z",
+ "tool": "blitz 0.1.0",
+ "pins": "sha256:5c09b178928874d564271c76c48a761fdc8056e6df7332fca2cecf1698bdcc3c",
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-04",
+   "title": "Daily Cross-Word Puzzle",
+   "size": "13x13",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-12-04",
+    "1925-12-05",
+    "1925-12-06",
+    "1925-12-07",
+    "1925-12-08",
+    "1925-12-09",
+    "1925-12-10",
+    "1925-12-11"
+   ],
+   "paired": {
+    "issue": "1925-12-05",
+    "source": "ia",
+    "scan": "herald-tribune-1925-12-05",
+    "leaf": 0,
+    "box": [
+     4262,
+     2010,
+     4848,
+     2598
+    ],
+    "how": "said which key this is (a pin) by Claude (the Tribune Dec 1925 run), at the PM's request after the blitz reviewer's review of heraldtribune #2: 2026-12-14: 12-04's key is the 13x13 'Solution of Yesterday's Puzzle' on 12-05 (right column, above Situations Wanted); the grid finder boxed only its left half (13x6), and the blacks-only fit took 12-08's key (12-07's puzzle has the same pattern). Box checked by eye on the page",
+    "pinned": true
+   },
+   "decision": "pinned"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 1,
+  "unsolved": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1925-12-04/count.json": "sha256:e35db6011892a2d4bd7ba29a271b6c0c7418e25b1dafe16640e049fcd150dfe5",
+  "1925-12-05/count.json": "sha256:c5b1c014b668b846c3cc9e42de03f003e0ed97ca58d99ccfe66cd52e82ed0759",
+  "1925-12-06/count.json": "sha256:f7b52dfed7518e0fb66a2686bcc41899e67eac38d70ef2668c18f94a6fc166e7",
+  "1925-12-07/count.json": "sha256:5526cb310c1f671581d0cb1cddef4f73d67fcfca2f808029feba813a6ccfde52",
+  "1925-12-08/count.json": "sha256:5a572922e92d4bdcc966184e5dadd4b056a67234db3f9b08806a577aea719d9a",
+  "1925-12-09/count.json": "sha256:9a79bb4fac5c43f109cc51c7ecf856159a5a6195d8dec8fcd1104ca7ed9518b7",
+  "1925-12-10/count.json": "sha256:e47ffd733deeb793286deb81667d6490fc730283b442b1927b58e728bdab43fd",
+  "1925-12-11/count.json": "sha256:082142637d23d8215cd43451f18694105a93631538a91e5f8d4d3b91208ee99d",
+  "1925-12-04/pages.json": "sha256:7966bb361106a2f729128a6b815b95d3b466e355e65dcd9ef2c6aac9c96d60dc",
+  "1925-12-05/pages.json": "sha256:f6befe3b6e08af1033184f0d5b6b2691dce3b937804b6805051fc63b3eb78a1f",
+  "1925-12-06/pages.json": "sha256:29b17a00b74b85bba7e08e33aa38a5bfd621b6a266c5e481fbfd7d52eb0df82a",
+  "1925-12-07/pages.json": "sha256:11656a8ed63bb026fb8ae43ce6c171cbb401f86a20c52fe524811b317f77af36",
+  "1925-12-08/pages.json": "sha256:1249a70f382e4c865d7a51b0a15e605e9f01ad2645300f8adc16c41dd3f0ae1d",
+  "1925-12-09/pages.json": "sha256:1d79ac870d76691ba32e2824ab86ea7ad2be987cc6e0d98df9108076e4121b25",
+  "1925-12-10/pages.json": "sha256:7c55ed7542343a36a545f80c97984fcaea75bf5b85d63039644c06f5eeb0b01c",
+  "1925-12-11/pages.json": "sha256:95ddc2ea205c4991c161e34ca665aaf0b6eb203c6143e20d7439556b574ec747",
+  "rules/harvest.json": "sha256:4837fb952fb5216c3634154334979405ebf64d9a17bfcf9db2c2d3df45df8a5e",
+  "rules/pins.tsv": "sha256:5c09b178928874d564271c76c48a761fdc8056e6df7332fca2cecf1698bdcc3c"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-14T20:22:09Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:f3397f17154139c27b5fa34f7806ae468e669a43726f3b12d99c47d913e225f5",
+  "readings/2.xd": "sha256:f3397f17154139c27b5fa34f7806ae468e669a43726f3b12d99c47d913e225f5"
+ },
+ "counts": {
+  "values": 231,
+  "agreed": 231,
+  "differ": 0,
+  "agreement": 1.0,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 169,
+    "agreed": 169
+   },
+   "clue": {
+    "values": 58,
+    "agreed": 58
+   }
+  }
+ },
+ "differ": []
+}

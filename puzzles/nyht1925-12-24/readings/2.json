@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:95e6be87dd1ecbb6b70690acd7bb973fcf984bc3d57386b757bc76b462d07756",
+  "s2-leaf0000": "sha256:3d325e283700d549e3983341c3137023753123149f0e5c7c7e9c66e6ee2a993f"
+ },
+ "tokens": 1421066,
+ "seconds": 139.7,
+ "made": "2026-12-14T20:19:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a993deeb7f6b4cbd3e9907776360a2da7589363af70ebab59cba456670c4c60a",
+ "doubts": "sha256:965500b18849e5cd3ace5f87f62e95cfa4496100250dc91351b05013911a9061",
+ "notes": "GRID: 14x14 (14 across by 14 down), 180-degree symmetric; no circled or shaded letter squares (the lattice blacks are cross-hatched; r7c14 and r8c1 print a lighter stipple but are black squares).\n\nPuzzle: Herald Tribune Thursday, Dec 24, 1925, p. 25, \"Daily Cross-Word Puzzle\", By C. G. Williamson. Also printed above it, not transcribed as headers: \"Ruth von Phul / Cross-Word Puzzle Champion, solved this Puzzle in a 'bogey' time of / Eight Minutes\" and a note \"Our second Christmas party will be held in this corner to-morrow. The tree has been decorated by Henry A. Margolis.\" The \"Solution of Yesterday's Puzzle\" on this page belongs to another puzzle and was ignored.\n\nKey: \"Solution of Yesterday's Puzzle\" on the Dec 25, 1925 page (s2-leaf0000), the box outlined in red. It is this puzzle's: 14x14, same black-square pattern, PLEDGE/TRAFFIC fit 1 Give as security / 6 Commerce, every slot length matches.\n\nKey reading: r4c12 has its lower half blotted by ink, so it looks like F (FAT); written E (EAT, FAME), listed as a doubt. Small specks over N at r6c7 and r9c10 are dirt, not accents.\n\nClue 50 Across is printed with two periods (\"fusal..\"); kept as printed, listed as misprint?.\nD33 \"Scotch scythe.\" answer SY, as the key prints it.\n\nAll clues printed; no unclued words. No [unreadable], no ?.\n\nSELF-CHECK: script work/check.py: 76 slots, 76 clues (38 across, 38 down), clue numbers match the grid numbering, every answer matches its slot's letters and length.\n",
+ "usage": {
+  "input": 32,
+  "output": 14035,
+  "cache_read": 1339856,
+  "cache_write": 67143
+ },
+ "dollars": 0.8845,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-adad81669fa5f9296.jsonl): every model call's usage, at list prices"
+}

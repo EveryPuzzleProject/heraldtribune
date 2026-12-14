@@ -1,0 +1,756 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-12",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-12",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:4ad7e9205ee8c8ce341cc73dbce3da591e34f13b2886bd11827cf9e41c033f28",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-12",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    4990,
+    6204
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:6ed4f780665e2d26ba1ec3ece7a5b847642869a185326a04d6136cd6b32fc2cf"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:4579981dabeff084d5b1e27ba294f8eb07f553cf1bc689fbde1341d3a8f1da54"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:9f9ac74681b33586bd7610b942e4aa1bea8b17ab46b6625485563e1b775ec75e"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3735,
+      790,
+      4904,
+      1955
+     ],
+     "quad": [
+      [
+       3744.7,
+       790.3
+      ],
+      [
+       4903.8,
+       798.1
+      ],
+      [
+       4891.3,
+       1955.3
+      ],
+      [
+       3734.8,
+       1947.7
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "......#......",
+      "......#......",
+      "...#.....#...",
+      "..#.......#..",
+      "....#...#....",
+      "......#......",
+      "##...###...##",
+      "......#......",
+      "....#...#....",
+      "..#.......#..",
+      "...#.....#...",
+      "......#......",
+      "......#......"
+     ],
+     "pitch": 84.1,
+     "from": "layout"
+    }
+   ],
+   "lines": 2021,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      67,
+      84,
+      1291,
+      6147
+     ],
+     "clue_lines": 15,
+     "heading": null,
+     "numbers": [
+      1,
+      4,
+      5,
+      7,
+      14,
+      15,
+      34,
+      100,
+      281,
+      287,
+      289,
+      366,
+      776
+     ],
+     "first": "Business Properties and Factories",
+     "n": 511
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      1359,
+      34,
+      1624
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "t-",
+     "n": 10
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      1724,
+      37,
+      1846
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": ":h",
+     "n": 5
+    },
+    {
+     "id": "b4",
+     "box": [
+      0,
+      2025,
+      32,
+      2097
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "si",
+     "n": 3
+    },
+    {
+     "id": "b5",
+     "box": [
+      0,
+      2283,
+      35,
+      2860
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1",
+     "n": 13
+    },
+    {
+     "id": "b6",
+     "box": [
+      0,
+      2959,
+      35,
+      3201
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "15",
+     "n": 5
+    },
+    {
+     "id": "b7",
+     "box": [
+      0,
+      3475,
+      39,
+      3909
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "i",
+     "n": 13
+    },
+    {
+     "id": "b8",
+     "box": [
+      0,
+      3986,
+      47,
+      4549
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "8",
+     "n": 14
+    },
+    {
+     "id": "b9",
+     "box": [
+      7,
+      4696,
+      45,
+      4755
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ai",
+     "n": 2
+    },
+    {
+     "id": "b10",
+     "box": [
+      7,
+      4827,
+      47,
+      5027
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "一",
+     "n": 5
+    },
+    {
+     "id": "b11",
+     "box": [
+      12,
+      5378,
+      47,
+      5535
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "一",
+     "n": 4
+    },
+    {
+     "id": "b12",
+     "box": [
+      0,
+      5626,
+      53,
+      5716
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "235",
+     "n": 2
+    },
+    {
+     "id": "b13",
+     "box": [
+      10,
+      5831,
+      51,
+      5917
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ty",
+     "n": 2
+    },
+    {
+     "id": "b14",
+     "box": [
+      15,
+      6037,
+      51,
+      6087
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "2º",
+     "n": 2
+    },
+    {
+     "id": "b15",
+     "box": [
+      1253,
+      15,
+      2199,
+      6130
+     ],
+     "clue_lines": 7,
+     "heading": null,
+     "numbers": [
+      2,
+      8,
+      10,
+      20,
+      45,
+      148,
+      802
+     ],
+     "first": "NEW YORK HERALD",
+     "n": 277
+    },
+    {
+     "id": "b16",
+     "box": [
+      1170,
+      5450,
+      1254,
+      5529
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "and",
+     "n": 3
+    },
+    {
+     "id": "b17",
+     "box": [
+      1869,
+      122,
+      2511,
+      5363
+     ],
+     "clue_lines": 13,
+     "heading": null,
+     "numbers": [
+      0,
+      1,
+      5,
+      41,
+      64,
+      75,
+      87,
+      185,
+      244,
+      247,
+      249
+     ],
+     "first": "Announcements",
+     "n": 233
+    },
+    {
+     "id": "b18",
+     "box": [
+      1889,
+      3105,
+      2233,
+      3211
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1625 Myrtle av., B'klyn.",
+     "n": 2
+    },
+    {
+     "id": "b19",
+     "box": [
+      2295,
+      27,
+      2563,
+      83
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RIBUNE,",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1914,
+      213,
+      2132,
+      241
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "$125 REWARD",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      2012,
+      5513,
+      2925,
+      5979
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      3
+     ],
+     "first": "Special Notice",
+     "n": 5
+    },
+    {
+     "id": "b22",
+     "box": [
+      2492,
+      32,
+      3626,
+      4159
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      100,
+      247,
+      923
+     ],
+     "first": "SATURDAY,DECEMBER 12, 1925",
+     "n": 183
+    },
+    {
+     "id": "b23",
+     "box": [
+      2676,
+      886,
+      2997,
+      922
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Brown's, 66. Third av.",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      2477,
+      4186,
+      3083,
+      5360
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Musical Instruments",
+     "n": 51
+    },
+    {
+     "id": "b25",
+     "box": [
+      2965,
+      245,
+      3114,
+      274
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Applegató",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      3129,
+      272,
+      3388,
+      307
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BILL ADJUSTER",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      3125,
+      694,
+      3228,
+      729
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "GIRLS",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      2874,
+      718,
+      3114,
+      755
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Oldsmobile Co..",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      3125,
+      762,
+      3713,
+      1172
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JAMES MCCREEIY AND CO.",
+     "n": 8
+    },
+    {
+     "id": "b30",
+     "box": [
+      2787,
+      1006,
+      2954,
+      1035
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "excelient",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      3081,
+      1234,
+      4318,
+      6110
+     ],
+     "clue_lines": 51,
+     "heading": "ACROS",
+     "numbers": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      43,
+      45,
+      48,
+      49,
+      51,
+      52,
+      55,
+      57,
+      58,
+      81,
+      82,
+      83,
+      84,
+      87,
+      207,
+      681,
+      852,
+      920
+     ],
+     "first": "HOUSEKEEPER, whit, plain cooking.",
+     "n": 394
+    },
+    {
+     "id": "b32",
+     "box": [
+      3092,
+      4976,
+      3658,
+      5140
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESMEN.",
+     "n": 6
+    },
+    {
+     "id": "b33",
+     "box": [
+      3211,
+      341,
+      3636,
+      552
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "LORD & TAYLOR",
+     "n": 7
+    },
+    {
+     "id": "b34",
+     "box": [
+      3728,
+      174,
+      4929,
+      768
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 10
+    },
+    {
+     "id": "b35",
+     "box": [
+      4291,
+      1976,
+      4909,
+      6086
+     ],
+     "clue_lines": 17,
+     "heading": null,
+     "numbers": [
+      0,
+      35,
+      36,
+      37,
+      38,
+      39,
+      42,
+      46,
+      47,
+      50,
+      52,
+      54,
+      56,
+      57,
+      84,
+      188,
+      281
+     ],
+     "first": "84 Confesses.",
+     "n": 185
+    },
+    {
+     "id": "b36",
+     "box": [
+      4222,
+      6165,
+      4256,
+      6194
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A",
+     "n": 1
+    },
+    {
+     "id": "b37",
+     "box": [
+      4822,
+      41,
+      4896,
+      103
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "25",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solution of Yesterday's",
+     "line": "Solution of Yesterday's Puzzle",
+     "box": [
+      4385,
+      2286,
+      4849,
+      2330
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

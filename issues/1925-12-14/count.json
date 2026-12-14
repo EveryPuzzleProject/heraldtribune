@@ -1,0 +1,68 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-14",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:51Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:6911e0d9aec9d5abd3925971783cac2a55ed049ac2163f8dbe77bb51652791ff",
+  "map.json": "sha256:5948726a9d0f6df9857e173848e0d71ee2e2ec1feb04a6ad815d737eff635992"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-14",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x13",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By H. G. Latham. Across and Down clues sit under the grid in three columns: first column (Across start and Down) is inside the wide block b10, which also holds classified ads; b19 is the second Across column; b20 holds the third column of clues plus the Saturday solution and ads below it. Solution presumably in the next issue's 'Solution of Yesterday's Puzzle'.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Filled answer grid headed 'Solution of Saturday's Puzzle' (answers the 1925-12-12 Daily Cross-Word Puzzle) printed under the clues at right, inside block b20; not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

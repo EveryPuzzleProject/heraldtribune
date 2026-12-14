@@ -1,0 +1,274 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-01",
+ "publication": "nyht",
+ "issue": "1925-12-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-01",
+   "scan": "herald-tribune-1925-12-01",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3676,
+    879,
+    4811,
+    2037
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:643230ada79a): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-01",
+   "scan": "herald-tribune-1925-12-01",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3657,
+    2051,
+    4801,
+    6160
+   ],
+   "area_from": "OCR text blocks b39, b42 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b39",
+    "b42"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-02",
+   "scan": "herald-tribune-1925-12-02",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    4305,
+    2247,
+    4859,
+    2802
+   ],
+   "area_from": "the grid finder (s0-L000-g2): 3 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue, same printed title; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:45321f291c1a45440a755f689bb35d2d434ce566b3b3beb85a8b006c54523548",
+  "map_json": "sha256:ca0d6b7a28cc2563f8304d0e6bca325accfd5b67bf06d11f5c0808133f161ccc",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1925-12-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: herald-tribune-1925-12-02 leaf 0"
+  },
+  {
+   "at": "2026-12-14T20:11:39Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T20:11:40Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T20:21:18Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "239 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T20:21:25Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 66, loose 0, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T20:21:25Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T20:21:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "Readin', 'ritin', 'rithmetic.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "'ritnmetic.",
+    "why": "broken h in rithmetic, poor type"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Daily Cross-Word Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "recurring banner; put as Feature, no own title printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+    "kind": "rule"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c12": 11,
+   "r1c13": 12,
+   "r2c1": 13,
+   "r2c8": 14,
+   "r3c1": 15,
+   "r3c4": 16,
+   "r3c8": 17,
+   "r3c12": 18,
+   "r4c1": 19,
+   "r4c3": 20,
+   "r4c5": 21,
+   "r4c7": 22,
+   "r4c11": 23,
+   "r5c1": 24,
+   "r5c4": 25,
+   "r5c6": 26,
+   "r5c10": 27,
+   "r6c1": 28,
+   "r6c5": 29,
+   "r6c9": 30,
+   "r7c4": 31,
+   "r8c1": 32,
+   "r8c2": 33,
+   "r8c3": 34,
+   "r8c9": 35,
+   "r8c11": 36,
+   "r8c12": 37,
+   "r8c13": 38,
+   "r9c1": 39,
+   "r9c6": 40,
+   "r9c8": 41,
+   "r9c10": 42,
+   "r10c1": 43,
+   "r10c5": 44,
+   "r10c9": 45,
+   "r10c11": 46,
+   "r11c1": 47,
+   "r11c4": 48,
+   "r11c8": 49,
+   "r11c10": 50,
+   "r11c12": 51,
+   "r12c1": 52,
+   "r12c3": 53,
+   "r12c8": 54,
+   "r12c11": 55,
+   "r13c1": 56,
+   "r13c8": 57
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline",
+    "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
+   }
+  ],
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Daily Cross-Word Puzzle",
+   "said": "Daily Cross-Word Puzzle",
+   "as": "Feature",
+   "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+   "decided": null
+  },
+  "transcription": "sha256:a122c97fe88b06e1f64aa2435fae2ba4058c686946588270c9c5d3941f5beac2",
+  "inputs": {
+   "readings/1.xd": "sha256:82de7d1b6401c3348e8a8359154286ab59a8fe3b08a24e96e20105f75ddb72aa",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:82de7d1b6401c3348e8a8359154286ab59a8fe3b08a24e96e20105f75ddb72aa",
+   "readings/2.doubts.tsv": "sha256:1e228f8ac14e24b86808e527fac000c3b289989d665ac8d44f30c7c79089df79",
+   "compare.json": "sha256:9e6e0796c6e48c1d644385e7d5a1cb05052b9e357f253818daea1186032ce023",
+   "trace.json": "sha256:c13d04ddcdf7cc16c9af9cbe710e46a4670457eaa7f743c4dcb3169a0cb4d932",
+   "checks.json": "sha256:8d1120a0753d82fc1dd82f3272fc036ed7b1bfa259040a00f44d4af3211c30f9",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+  }
+ }
+}

@@ -1,0 +1,579 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-23",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-23",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:30f10886c1ab0f9283b674c361bbc28a3c6502d8b8ee058e8c0ca0981fff5ff3",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-23",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    4984,
+    6255
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:55fbbcb1efc0e6476f85d74560801b3367e06678256c98f4ae4ba7fdfb231ebe"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:10f8c24513854a30950b77085c8d19aa7f4654f60c174d435efc0e19006c56fc"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3757,
+      788,
+      4922,
+      1951
+     ],
+     "quad": [
+      [
+       3763.9,
+       790.9
+      ],
+      [
+       4921.6,
+       787.6
+      ],
+      [
+       4905.3,
+       1950.6
+      ],
+      [
+       3756.8,
+       1950.0
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      "....#.....#....",
+      "....#.....#....",
+      "....#....#.....",
+      "........#......",
+      "##.....#....###",
+      "..#...#........",
+      "...#.....#.....",
+      "....#.....#....",
+      ".....#.....#...",
+      "........#...#..",
+      "###....#.....##",
+      "......#........",
+      ".....#....#....",
+      "....#.....##...",
+      "....#.....#...."
+     ],
+     "pitch": 75.2,
+     "from": "layout"
+    }
+   ],
+   "lines": 1875,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      103,
+      131,
+      1919,
+      6105
+     ],
+     "clue_lines": 13,
+     "heading": null,
+     "numbers": [
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      123,
+      143,
+      182,
+      231,
+      802,
+      821,
+      954
+     ],
+     "first": "NEW YORK HERALD",
+     "n": 449
+    },
+    {
+     "id": "b2",
+     "box": [
+      77,
+      3618,
+      681,
+      6124
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      251
+     ],
+     "first": "(ces  Srungteid. L. L",
+     "n": 86
+    },
+    {
+     "id": "b3",
+     "box": [
+      698,
+      71,
+      2689,
+      4581
+     ],
+     "clue_lines": 25,
+     "heading": null,
+     "numbers": [
+      0,
+      1,
+      2,
+      7,
+      12,
+      14,
+      31,
+      54,
+      60,
+      100,
+      123,
+      146,
+      180,
+      210,
+      239,
+      266,
+      443,
+      611,
+      700,
+      704
+     ],
+     "first": "NEW YORK HERALD TRIBUNE, WH",
+     "n": 328
+    },
+    {
+     "id": "b4",
+     "box": [
+      678,
+      5812,
+      1216,
+      6020
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "110TH ST., 610 WEST.",
+     "n": 8
+    },
+    {
+     "id": "b5",
+     "box": [
+      1964,
+      378,
+      2287,
+      407
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Hurt. A7 Faat 5irt at.",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      1906,
+      4185,
+      2222,
+      4214
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "plerre refurn to bank.",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      1882,
+      4595,
+      2501,
+      6102
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      0,
+      5
+     ],
+     "first": "uipped, 5 first",
+     "n": 67
+    },
+    {
+     "id": "b8",
+     "box": [
+      1902,
+      5148,
+      2154,
+      5182
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Murray Hill 3170.",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      2292,
+      75,
+      3746,
+      3779
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      5,
+      10,
+      18,
+      313,
+      405
+     ],
+     "first": "TRIBUNE, WEDNESDAY, DECEMBER 23, 1925",
+     "n": 242
+    },
+    {
+     "id": "b10",
+     "box": [
+      2516,
+      2914,
+      3118,
+      3722
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      100
+     ],
+     "first": "Garages",
+     "n": 28
+    },
+    {
+     "id": "b11",
+     "box": [
+      2511,
+      3732,
+      3111,
+      4256
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "D",
+     "n": 18
+    },
+    {
+     "id": "b12",
+     "box": [
+      2514,
+      4258,
+      2689,
+      4336
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SMALL gran",
+     "n": 3
+    },
+    {
+     "id": "b13",
+     "box": [
+      2494,
+      4360,
+      3713,
+      6102
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      2,
+      6,
+      85
+     ],
+     "first": "Want to Buy",
+     "n": 131
+    },
+    {
+     "id": "b14",
+     "box": [
+      2689,
+      834,
+      3017,
+      909
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NEW YORK. INC.",
+     "n": 2
+    },
+    {
+     "id": "b15",
+     "box": [
+      2913,
+      1357,
+      3123,
+      1386
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Columbus 7200.",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      2999,
+      2958,
+      3116,
+      2992
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ROYAL",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      3105,
+      3856,
+      3660,
+      5288
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      45
+     ],
+     "first": "SALESMEN",
+     "n": 59
+    },
+    {
+     "id": "b18",
+     "box": [
+      3754,
+      209,
+      4960,
+      735
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 8
+    },
+    {
+     "id": "b19",
+     "box": [
+      3739,
+      1959,
+      4348,
+      3163
+     ],
+     "clue_lines": 51,
+     "heading": "ACROS",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      32,
+      34,
+      36,
+      37,
+      39,
+      41,
+      44,
+      46,
+      47,
+      49,
+      51,
+      52,
+      53,
+      55,
+      58,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+     ],
+     "first": "ACROSS",
+     "n": 75
+    },
+    {
+     "id": "b20",
+     "box": [
+      3709,
+      3192,
+      4331,
+      6107
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      10,
+      41,
+      261
+     ],
+     "first": "Help Wanted Male",
+     "n": 129
+    },
+    {
+     "id": "b21",
+     "box": [
+      4328,
+      1957,
+      4934,
+      5247
+     ],
+     "clue_lines": 28,
+     "heading": null,
+     "numbers": [
+      2,
+      8,
+      22,
+      24,
+      25,
+      26,
+      28,
+      29,
+      30,
+      35,
+      38,
+      40,
+      43,
+      48,
+      50,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      62,
+      65,
+      81,
+      98,
+      212
+     ],
+     "first": "22 Emblem of the",
+     "n": 128
+    },
+    {
+     "id": "b22",
+     "box": [
+      4446,
+      5317,
+      4764,
+      5426
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Middle Line of Block",
+     "n": 2
+    },
+    {
+     "id": "b23",
+     "box": [
+      4324,
+      5483,
+      4925,
+      6120
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": ".n0",
+     "n": 45
+    }
+   ],
+   "pointers": []
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ }
+}

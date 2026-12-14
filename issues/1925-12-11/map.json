@@ -1,0 +1,92 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-11",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:39Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 298340,
+ "seconds": 13.6,
+ "usage": {
+  "input": 8,
+  "output": 1100,
+  "cache_read": 253521,
+  "cache_write": 43711
+ },
+ "dollars": 0.2913,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-afeebf8aebd09ac88.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:95ddc2ea205c4991c161e34ca665aaf0b6eb203c6143e20d7439556b574ec747"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25349,
+   "source": "sha256:ac49c812c16c9e59d87d8b6a8bca6ef134781a00028342ae1a87ab7de7546fa4"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b37"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across/Down clues sit at the top of b37, which also runs on into Situations Wanted and Legal Notices ads below. The 'Solution of Yesterday's Puzzle' grid on this page answers the previous day's puzzle, not this one.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "83 of 388 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.824,
+     "share_valid": 0.871,
+     "says": "61 of the grid's 74 clue numbers start OCR lines in the areas named (82%, at least 40%); 61 of the 70 numbers read are start squares of the grid (87%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Filled answer grid 'Solution of Yesterday's Puzzle' (the previous day's Daily Cross-Word Puzzle) printed in the right column below the clues, at about x 3750-4900, y 3820-4600; not in the grid list."
+  }
+ ],
+ "notes": "Classified page with the weekday Daily Cross-Word Puzzle and yesterday's solution.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

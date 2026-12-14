@@ -1,0 +1,714 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-28",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-28",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:61cca6f3e5e8f137bdc585da40a4966591289c91b1e4e7d88159133e4f47df73",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-28",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    5091,
+    6270
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:2d3c72a106e8dd3c4af663b043cb699b2816480a7d57408c701695c5dd2fabe1"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:8e7d0017095c24c81829bb97dcbb44e3cae60bdb66d392dd354937bfb2b4db9c"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:5aadf98a25cedc9d127e8e278cc500bb11d777cd2fb3156e99358abd34b37c9f"
+    },
+    "answer-layout": {
+     "version": "layout/11",
+     "output": "sha256:5aadf98a25cedc9d127e8e278cc500bb11d777cd2fb3156e99358abd34b37c9f"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3767,
+      785,
+      4944,
+      1940
+     ],
+     "quad": [
+      [
+       3777.5,
+       789.3
+      ],
+      [
+       4944.4,
+       785.1
+      ],
+      [
+       4934.8,
+       1933.4
+      ],
+      [
+       3766.9,
+       1939.5
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "......#......",
+      "......#......",
+      "......#......",
+      ".####...####.",
+      "...#.....#...",
+      "...#.....#...",
+      ".....###.....",
+      "...#.....#...",
+      "...#.....#...",
+      ".####...####.",
+      "......#.#....",
+      "......#......",
+      "......#......"
+     ],
+     "pitch": 80.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      4367,
+      2257,
+      4714,
+      2777
+     ],
+     "quad": [
+      [
+       4372.2,
+       2262.7
+      ],
+      [
+       4713.8,
+       2257.0
+      ],
+      [
+       4708.3,
+       2777.4
+      ],
+      [
+       4367.0,
+       2762.3
+      ]
+     ],
+     "rows": 12,
+     "cols": 8,
+     "filled": true,
+     "cells": [
+      "......#.",
+      "......#.",
+      "...#....",
+      "..##....",
+      "....#...",
+      "........",
+      ".#...#..",
+      "........",
+      "....#...",
+      "..##....",
+      "...#....",
+      "......#."
+     ],
+     "pitch": 41.8,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 1834,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      187,
+      210,
+      669,
+      868
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      4,
+      95
+     ],
+     "first": "Saburban Real Estate",
+     "n": 10
+    },
+    {
+     "id": "b2",
+     "box": [
+      157,
+      962,
+      699,
+      1820
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      44
+     ],
+     "first": "Lots—Jericho Turnpike—Lots",
+     "n": 19
+    },
+    {
+     "id": "b3",
+     "box": [
+      163,
+      1907,
+      677,
+      1954
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Business Property-Sale or Rent",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      170,
+      2012,
+      652,
+      2416
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      11,
+      20
+     ],
+     "first": "Haviland Building",
+     "n": 10
+    },
+    {
+     "id": "b5",
+     "box": [
+      202,
+      2500,
+      611,
+      2592
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Apartments—Sale or Rent",
+     "n": 2
+    },
+    {
+     "id": "b6",
+     "box": [
+      168,
+      2655,
+      643,
+      3024
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      3
+     ],
+     "first": "n",
+     "n": 10
+    },
+    {
+     "id": "b7",
+     "box": [
+      109,
+      3091,
+      699,
+      6147
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      12,
+      20,
+      25
+     ],
+     "first": "Real Estate for Sale",
+     "n": 104
+    },
+    {
+     "id": "b8",
+     "box": [
+      123,
+      5360,
+      232,
+      5412
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "lory; $150",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      118,
+      5857,
+      295,
+      5920
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "private pchooł.",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      674,
+      217,
+      1337,
+      6162
+     ],
+     "clue_lines": 10,
+     "heading": null,
+     "numbers": [
+      2,
+      4,
+      5,
+      8,
+      133,
+      231,
+      419,
+      623
+     ],
+     "first": "Real Estate for Rent",
+     "n": 259
+    },
+    {
+     "id": "b11",
+     "box": [
+      1285,
+      125,
+      3640,
+      6142
+     ],
+     "clue_lines": 8,
+     "heading": "DOWN",
+     "numbers": [
+      17,
+      25,
+      45,
+      47,
+      51,
+      100,
+      143,
+      302
+     ],
+     "first": "NEW YORK HERALD TRIBUNE. MON",
+     "n": 274
+    },
+    {
+     "id": "b12",
+     "box": [
+      1893,
+      444,
+      2545,
+      6152
+     ],
+     "clue_lines": 10,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      5,
+      6,
+      8,
+      10,
+      725,
+      833
+     ],
+     "first": "LOCOMOBILE SPECIALS.",
+     "n": 230
+    },
+    {
+     "id": "b13",
+     "box": [
+      1932,
+      2397,
+      2215,
+      2503
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Audubon 4777-10287.",
+     "n": 2
+    },
+    {
+     "id": "b14",
+     "box": [
+      2513,
+      1034,
+      3145,
+      4790
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      2,
+      10
+     ],
+     "first": "Dome",
+     "n": 158
+    },
+    {
+     "id": "b15",
+     "box": [
+      2496,
+      4833,
+      3104,
+      6164
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      2,
+      9,
+      11,
+      208
+     ],
+     "first": "MEN wanted for",
+     "n": 81
+    },
+    {
+     "id": "b16",
+     "box": [
+      3155,
+      425,
+      3756,
+      1319
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESMEN WANTED",
+     "n": 20
+    },
+    {
+     "id": "b17",
+     "box": [
+      3184,
+      1372,
+      3716,
+      1582
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      17
+     ],
+     "first": "HOMESEEKERS REALTY OO.,",
+     "n": 3
+    },
+    {
+     "id": "b18",
+     "box": [
+      3148,
+      1744,
+      3745,
+      2160
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALES REPRESENTATIVES",
+     "n": 14
+    },
+    {
+     "id": "b19",
+     "box": [
+      3101,
+      2220,
+      3743,
+      6166
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      10,
+      11,
+      624
+     ],
+     "first": "SECURITY SALES MANAGER WANTED.",
+     "n": 195
+    },
+    {
+     "id": "b20",
+     "box": [
+      2899,
+      3681,
+      3116,
+      3708
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Frank Lake,",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      3770,
+      285,
+      4966,
+      761
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 8
+    },
+    {
+     "id": "b22",
+     "box": [
+      3709,
+      1969,
+      4343,
+      6159
+     ],
+     "clue_lines": 44,
+     "heading": "ACROS",
+     "numbers": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      32,
+      36,
+      39,
+      40,
+      41,
+      47,
+      53,
+      54,
+      55,
+      81,
+      261
+     ],
+     "first": "ACROSS",
+     "n": 227
+    },
+    {
+     "id": "b23",
+     "box": [
+      3989,
+      2452,
+      4100,
+      2488
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN",
+     "numbers": [],
+     "first": "DOWN",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      3884,
+      6121,
+      4015,
+      6153
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "bauffours.",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      4530,
+      159,
+      4555,
+      183
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "中",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      4355,
+      1965,
+      4949,
+      2227
+     ],
+     "clue_lines": 12,
+     "heading": null,
+     "numbers": [
+      33,
+      35,
+      37,
+      43,
+      44,
+      45,
+      46,
+      48,
+      49,
+      50,
+      51,
+      84
+     ],
+     "first": "33 Not these.",
+     "n": 14
+    },
+    {
+     "id": "b27",
+     "box": [
+      4314,
+      2755,
+      4939,
+      6178
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      2,
+      98
+     ],
+     "first": "ERRORSWESTATE",
+     "n": 141
+    },
+    {
+     "id": "b28",
+     "box": [
+      4865,
+      147,
+      4936,
+      203
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "23",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      4692,
+      2511,
+      4912,
+      2563
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ERA",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      4855,
+      5145,
+      4907,
+      5214
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "第",
+     "n": 2
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solution of Saturday's",
+     "line": "Solution of Saturday's Puzzle",
+     "box": [
+      4417,
+      2189,
+      4882,
+      2227
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

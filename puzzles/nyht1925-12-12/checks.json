@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T20:21:50Z",
+ "inputs": {
+  "readings/1.xd": "sha256:ed4965a7a20f5d4840498d9c2f263e6cb7ec7add31a14133c957699bb1ebe05e",
+  "readings/2.xd": "sha256:ed4965a7a20f5d4840498d9c2f263e6cb7ec7add31a14133c957699bb1ebe05e",
+  "compare.json": "sha256:81119298942e359a6e54d34fa5dd0b9a6732fb2c1c661cb448f6d638452f5b66",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:d57330c0e8791f5c830077aadb2823e4810a8375704ce1a6851c1fbec8822732",
+  "trace.json": "sha256:4ae018cf790622ce948c42c3902fbe1d760688b627e19d455a69abec3296c683"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 5,
+ "failed": 1,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "64 clues for 64 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Title"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ],
+  "2": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

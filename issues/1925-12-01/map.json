@@ -1,0 +1,102 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-01",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:31Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 298348,
+ "seconds": 15.8,
+ "usage": {
+  "input": 8,
+  "output": 1036,
+  "cache_read": 218636,
+  "cache_write": 78668
+ },
+ "dollars": 0.4578,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a591e6c157010e840.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:45321f291c1a45440a755f689bb35d2d434ce566b3b3beb85a8b006c54523548"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25478,
+   "source": "sha256:53e10a91b63f858c15ffac16b3a1a03fc6936607a5542b3edd207d186a96da51"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b39",
+      "b42"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline and intro note under the heading in b37; Down list continues in the right-hand column (b42).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "65 of 228 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.93,
+     "share_valid": 0.93,
+     "says": "53 of the grid's 57 clue numbers start OCR lines in the areas named (93%, at least 40%); 53 of the 57 numbers read are start squares of the grid (93%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Solution of Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Solution of Yesterday's Puzzle",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "notes": "Grid box cuts off the bottom rows of the solution grid.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Weekday classified page with the Daily Cross-Word Puzzle and yesterday's solution.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

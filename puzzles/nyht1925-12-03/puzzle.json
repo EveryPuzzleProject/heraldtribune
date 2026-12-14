@@ -1,0 +1,89 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-03",
+ "publication": "nyht",
+ "issue": "1925-12-03",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-03",
+   "scan": "herald-tribune-1925-12-03",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3707,
+    709,
+    4848,
+    1859
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:58f5c9edbf98): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-03",
+   "scan": "herald-tribune-1925-12-03",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3679,
+    1882,
+    4874,
+    6112
+   ],
+   "area_from": "OCR text blocks b43 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b43"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:fa2874d2385c503eac488ec5969fcf696fb3b24aa47263511b6b8349553c426f",
+  "map_json": "sha256:dc2695063fc03c0bbf2af890ff24ace669ded768cf6b51d6dbc038bcc81bc1ee",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-05 herald-tribune-1925-12-05 leaf 0 box [4276, 2024, 4535, 2582], answer-layout, read 13x6 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 12 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1925-12-03/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  }
+ ]
+}

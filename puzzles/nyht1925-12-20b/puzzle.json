@@ -1,0 +1,78 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-20b",
+ "publication": "nyht",
+ "issue": "1925-12-20",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Three Puzzles by Julian Rice",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-20",
+   "scan": "herald-tribune-1925-12-20",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    452,
+    2986,
+    1496,
+    4018
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:1b7ed8239b71): its quad's bounding box, grid s0-L000-g2 13x13",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-20",
+   "scan": "herald-tribune-1925-12-20",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    120,
+    2317,
+    1407,
+    4294
+   ],
+   "area_from": "OCR text blocks b2, b6, b12, b13, b14 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b2",
+    "b6",
+    "b12",
+    "b13",
+    "b14"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:666d1320fdc5bc949a60cf86ff6569bdbc5c64d91cb68b31bc6de7c62ab83e0b",
+  "map_json": "sha256:317bd39a2e5806086c9700bb97b64b386407847e645f7d870a31581522a2f14c",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": []
+ },
+ "batches": [],
+ "state": "located",
+ "log": [
+  {
+   "at": "2026-12-14T20:05:49Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  }
+ ]
+}

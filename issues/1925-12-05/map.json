@@ -1,0 +1,102 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-05",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:35Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 300605,
+ "seconds": 16.9,
+ "usage": {
+  "input": 8,
+  "output": 1290,
+  "cache_read": 254817,
+  "cache_write": 44490
+ },
+ "dollars": 0.2992,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8cc911151693014f.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:f6befe3b6e08af1033184f0d5b6b2691dce3b937804b6805051fc63b3eb78a1f"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25522,
+   "source": "sha256:0a61cec054477302d12280150dc51e13a1204a4f403dc11bda9d83c39ab7451c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b57",
+      "b60"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across/Down clues in b57 with the last column in b60; b57's box runs on down the column into classified ads. Solution presumably in the next issue's 'Solution of Yesterday's Puzzle', but not stated.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "42 of 225 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.75,
+     "share_valid": 0.857,
+     "says": "30 of the grid's 40 clue numbers start OCR lines in the areas named (75%, at least 40%); 30 of the 35 numbers read are start squares of the grid (86%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Solution of Yesterday's Puzzle",
+   "answers": {
+    "quote": "Solution of Yesterday's Puzzle",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "clues": [],
+   "continuation": [],
+   "notes": "Solution to the 1925-12-04 daily puzzle; b60's box overlaps it.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Saturday classified page; one daily crossword and yesterday's solution.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

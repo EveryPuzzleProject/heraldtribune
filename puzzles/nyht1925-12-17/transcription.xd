@@ -1,0 +1,106 @@
+Feature: Daily Cross-Word Puzzle
+Author: R. P. Ostrander
+Byline: By R. P. Ostrander
+
+
+ZEAL#SMITH#PLAN
+ERSE#KOREA#RUDE
+SNEE#INERT#ERAT
+TEARING#ESTEEMS
+###IN#ROD#EM###
+SLANT#EGO#SPORT
+CONGEAL#SETTLER
+ASK#RI###SI#IVY
+RELAPSE#REMOVES
+FREER#THE#OVERT
+###RE#CAP#NE###
+SCRATCH#THYROID
+WAIT#AERIE#BIDE
+ANNE#DRILL#ILLY
+BEDS#ISLED#DYES
+
+
+A1. Fervor. ~ ZEAL
+A5. A mechanic. ~ SMITH
+A10. Scheme. ~ PLAN
+A14. Irish. ~ ERSE
+A15. The hermit kingdom. ~ KOREA
+A16. Uncivil. ~ RUDE
+A17. Oldtime weapon. ~ SNEE
+A18. Lifeless. ~ INERT
+A19. The "E" in Q. E. D. ~ ERAT
+A20. Rending. ~ TEARING
+A22. Values. ~ ESTEEMS
+A24. Not out. ~ IN
+A25. Spare it and spoil the child. ~ ROD
+A27. Type measure. ~ EM
+A28. Incline. ~ SLANT
+A32. Capital I. ~ SPORT
+A33. Amusement. ~ SPORT
+A37. Freeze. ~ CONGEAL
+A39. Fixer. ~ SETTLER
+A41. Request. ~ RI
+A42. New England state (abbr.). ~ SI
+A43. Music syllable. ~ IVY
+A44. Climbing vine. ~ RELAPSE
+A45. Fall back to a former condition. ~ RELAPSE
+A48. Gets rid of. ~ REMOVES
+A50. More at liberty. ~ THE
+A51. Article. ~ THE
+A53. Open. ~ RE
+A54. Regarding. ~ CAP
+A55. Headgear. ~ NE
+A56. Point of compass . ~ SCRATCH
+A57. Starting point in a race. ~ SCRATCH
+A61. Ductless gland in the neck. ~ THYROID
+A66. Bide. ~ AERIE
+A67. Lofty nest. ~ AERIE
+A69. Wait. ~ ANNE
+A70. Girl's name. ~ DRILL
+A71. Practice. ~ ILLY
+A72. Badly. ~ BEDS
+A73. Sleeping places. ~ ISLED
+A74. Dotted with isles. ~ DYES
+A75. Colors. ~ DYES
+
+D1. Energy. ~ ZEST
+D2. Sea eagle. ~ ERNE
+D3. At sea. ~ ASEA
+D4. Deriding. ~ LEERING
+D5. Derm. ~ SKIN
+D6. Mixed breed. ~ MONGREL
+D7. Anger. ~ IRE
+D8. Shipworms. ~ TEREDOS
+D9. Headgear. ~ HATS
+D10. Claim in advance. ~ PREEMPT
+D11. Entice. ~ LURE
+D12. First man. ~ ADAM
+D13. Snares. ~ NETS
+D21. Explain. ~ INTERPRET
+D23. Evidence. ~ TESTIMONY
+D26. King of Bashan. ~ OG
+D28. A light shawl. ~ SCARF
+D29. One who has lost. ~ LOSER
+D30. The tarsus. ~ ANKLE
+D34. Fruit of a tree. ~ REVER
+D35. Lapel on a woman's garment. ~ TRYST
+D36. Appointment. ~ TRYST
+D38. Two-lettered sloths. ~ AIS
+D40. Point of the compass. ~ ESE
+D46. Furnishes with air. ~ ETCHERS
+D47. Engravers. ~ REPTILE
+D48. Viper. ~ OVERBID
+D49. Offer too much. ~ OVERBID
+D52. Exclamation. ~ HA
+D57. Mop. ~ CANE
+D58. Walking stick. ~ RIND
+D59. Outer coat of fruit. ~ CADI
+D60. Mahometan judge. ~ CADI
+D62. Detained. ~ OILY
+D63. Unctuous. ~ IDLE
+D64. Lazy. ~ DEYS
+D65. Algerian governors. ~ DEYS
+D68. Rill. ~ RIL
+
+
+Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)

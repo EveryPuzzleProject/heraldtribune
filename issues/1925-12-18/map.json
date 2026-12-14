@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-18",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:43Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 297030,
+ "seconds": 13.2,
+ "usage": {
+  "input": 8,
+  "output": 1007,
+  "cache_read": 252779,
+  "cache_write": 43236
+ },
+ "dollars": 0.2869,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a37276ff6f1753540.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:cb4e1a1e926eb40bdad1ae6f70405401f38dfc73881b53c7fe4224b41c9cf9d2"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25932,
+   "source": "sha256:4bb3f64cd26084b73e0f217923f792458c8a28c3eb75eee2cf5f3d09152dbfd3"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b22",
+      "b31"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By R. E. Thayer. Across and start of Down in b22 (block also takes in classified ads to its left); rest of Across in b31. Solution presumably in next issue's 'Solution of Yesterday's Puzzle'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "54 of 421 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.82,
+     "share_valid": 0.911,
+     "says": "41 of the grid's 50 clue numbers start OCR lines in the areas named (82%, at least 40%); 41 of the 45 numbers read are start squares of the grid (91%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "The filled 'Solution of Yesterday's Puzzle' answer grid, right column below the clues (about x 3700-4850, y 2550-3500), is not in the grid list."
+  }
+ ],
+ "notes": "Weekday classified page with one Daily Cross-Word Puzzle and yesterday's solution grid.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

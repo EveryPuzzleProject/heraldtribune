@@ -1,0 +1,165 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-13",
+ "publication": "nyht",
+ "made": "2026-12-14T20:05:48Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 297056,
+ "seconds": 21.7,
+ "usage": {
+  "input": 8,
+  "output": 1885,
+  "cache_read": 251867,
+  "cache_write": 43296
+ },
+ "dollars": 0.3046,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa382eeaad33e1dff.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:fcbdb878929541891e332b45cd3218f101ba2146d78fc76577a124476759e031"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.3615,
+   "source": "sha256:76f0591c67ff3362314df4989d7cfa2c1487a3dd4b7546bc60040ca9f5d427bc"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "Solutions to Last Week's Puzzles",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Solutions to Last Week's Puzzles",
+    "title": "",
+    "folio": null
+   },
+   "notes": "The box covers three filled solution grids side by side (last week's puzzles); finder made one grid of them.",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b3",
+      "b9"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Charles J. Schreiber, under the page heading 'Meeting Place of the Puzzle Makers'; no puzzle title printed. Across in b3, Down starts in b3 and continues in b9. Shares the page with g3.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "121 of 216 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.831,
+     "share_valid": 0.925,
+     "says": "98 of the grid's 118 clue numbers start OCR lines in the areas named (83%, at least 40%); 98 of the 106 numbers read are start squares of the grid (92%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b17",
+      "b16"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Doris Nash Wortman; no puzzle title printed. Grid's right edge is at the scan's edge/gutter. Across starts in b17 and continues in b16 with Down; b16 also holds the clues of the gridless diagramless 'Words Without Music' below.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "124 of 179 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 1.0,
+     "share_valid": 0.817,
+     "says": "49 of the grid's 49 clue numbers start OCR lines in the areas named (100%, at least 40%); 49 of the 60 numbers read are start squares of the grid (82%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [
+  {
+   "kind": "diagramless",
+   "title": "WORDS WITHOUT MUSIC",
+   "page": "s0-L000",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b16"
+     ],
+     "set": ""
+    }
+   ],
+   "notes": "By R. E. Thayer; solver draws the grid. OCR merged its Across/Down clues into b16 together with g3's clues (lower part of b16).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "107 of 150 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    }
+   ]
+  }
+ ],
+ "doubts": [],
+ "notes": "Sunday puzzle page 14: two reader crosswords (Schreiber, Wortman), a diagramless with no grid (Words Without Music), and three solution grids of last week's puzzles. Right edge of the scan shows a sliver of the facing page (b24-b26).",
+ "counts": {
+  "grids": 3,
+  "gridless": 1,
+  "doubts": 0,
+  "links": 5,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 2,
+   "answer grid": 1
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:6ed4f780665e2d26ba1ec3ece7a5b847642869a185326a04d6136cd6b32fc2cf",
+  "s2-leaf0000": "sha256:76f0591c67ff3362314df4989d7cfa2c1487a3dd4b7546bc60040ca9f5d427bc"
+ },
+ "tokens": 940266,
+ "seconds": 98.7,
+ "made": "2026-12-14T20:19:31Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ed4965a7a20f5d4840498d9c2f263e6cb7ec7add31a14133c957699bb1ebe05e",
+ "doubts": "sha256:17935bade82108684a0b4f79fb63b27b4762e560c60187eed4893a70cfe0360b",
+ "notes": "# Herald Tribune 1925-12-12, Daily Cross-Word Puzzle, by Charles Kuhls\n\nGRID: 13x13 (across x down), 32 across + 32 down clues, symmetric lattice; black squares are printed hatched.\n\n- No solution used: the answer key outlined on s2-leaf0000 (Sunday 1925-12-13, \"Solutions to Last Week's Puzzles\") contains three grids (two 15x15, one rounded), none with this 13x13 pattern (this grid's row 1 is 6 letters, block, 6 letters). The \"Solution of Yesterday's Puzzle\" on leaf0000 is the previous day's puzzle. So every letter square is `.` and no answers are given.\n- Header text printed above the grid: \"Ruth von Phul / Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of Six Minutes\" and an editor's paragraph about the Sunday magazine; not transcribed as headers. No puzzle title of its own; \"Daily Cross-Word Puzzle\" is the feature name.\n- Clue layout: across 1-30 in column 1, 32-58 in column 2; DOWN 1-31 below them; down 34-56 continue in the two columns to the right of the across lists.\n- The clue-number typeface makes 3 look like 8 (\"82 Place\", \"83 Expire\", \"84 Stays\", \"87 Swords\", \"84 Confesses\", \"81 Girl's name\"); written as 32, 33, 34, 37, 34, 31, which the grid numbering confirms.\n- No circled or shaded letter squares, no unclued words, nothing unreadable.\n\nSELF-CHECK: grid 13x13, all rows equal length; numbering from the grid gives 32 across and 32 down slots, matching the clue labels exactly (no answers to length-check, since no solution was supplied).\n",
+ "usage": {
+  "input": 22,
+  "output": 9389,
+  "cache_read": 867820,
+  "cache_write": 63035
+ },
+ "dollars": 0.6766,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a630a82bc3f79d644.jsonl): every model call's usage, at list prices"
+}

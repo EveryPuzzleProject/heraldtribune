@@ -1,0 +1,92 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-07",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:35Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 298897,
+ "seconds": 16.4,
+ "usage": {
+  "input": 8,
+  "output": 1250,
+  "cache_read": 253745,
+  "cache_write": 43894
+ },
+ "dollars": 0.2953,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af2b30fac75f4c3af.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:11656a8ed63bb026fb8ae43ce6c171cbb401f86a20c52fe524811b317f77af36"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.2569,
+   "source": "sha256:3c075366de7fb3a0e539ca57b4c2b6ee077d3abab21f1c4e94c22dab944e38eb"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b35"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across and Down clues are under the grid in b35, which also takes in the Situations Wanted ads below. The 'Solution of Saturday's Puzzle' grid under the clues answers a different puzzle and is not in the grid list.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "69 of 386 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.931,
+     "share_valid": 0.885,
+     "says": "54 of the grid's 58 clue numbers start OCR lines in the areas named (93%, at least 40%); 54 of the 61 numbers read are start squares of the grid (89%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Filled answer grid 'Solution of Saturday's Puzzle' in the right column under the Daily Cross-Word Puzzle clues (inside b35), about x 3880-4870, y 2800-3360; it answers Saturday's puzzle, not this one."
+  }
+ ],
+ "notes": "Classified page (Monday) with the Daily Cross-Word Puzzle in the right column; this puzzle's solution is not given in this issue.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

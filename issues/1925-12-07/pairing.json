@@ -1,0 +1,137 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1925-12-07",
+ "made": "2026-12-14T20:26:03Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-07",
+   "title": "Daily Cross-Word Puzzle",
+   "size": "13x13",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-12-07",
+    "1925-12-08",
+    "1925-12-09",
+    "1925-12-10",
+    "1925-12-11",
+    "1925-12-12",
+    "1925-12-13",
+    "1925-12-14"
+   ],
+   "candidates": [
+    {
+     "issue": "1925-12-08",
+     "page": "s0-L000",
+     "scan": "herald-tribune-1925-12-08",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      4271,
+      2643,
+      4826,
+      3197
+     ],
+     "by": "grid finder",
+     "key": "s0-L000-g2",
+     "copy_of": "s0-L000-g2",
+     "window_at": null,
+     "mismatches": 5,
+     "title": "Solution of Yesterday's Puzzle",
+     "answers": {
+      "quote": "Solution of Yesterday's",
+      "title": "Daily Cross-Word Puzzle"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": true,
+     "rank": [
+      0,
+      1,
+      1,
+      0,
+      5
+     ]
+    },
+    {
+     "issue": "1925-12-13",
+     "page": "s0-L000",
+     "scan": "herald-tribune-1925-12-13",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      518,
+      3646,
+      2510,
+      4262
+     ],
+     "by": "grid finder",
+     "key": "s0-L000-g1",
+     "copy_of": "s0-L000-g1",
+     "window_at": [
+      1,
+      1
+     ],
+     "mismatches": 21,
+     "title": "Solutions to Last Week's Puzzles",
+     "answers": {
+      "quote": "Solutions to Last Week's Puzzles",
+      "title": "",
+      "folio": null
+     },
+     "relation": "later issue",
+     "era": 0,
+     "distance": 6,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      6,
+      1,
+      1,
+      21
+     ]
+    }
+   ],
+   "decision": "choose",
+   "level": 3,
+   "conflict": "the key 1925-12-08/s0-L000-g2 fits 3 puzzles equally: nyht1925-12-04, nyht1925-12-05, nyht1925-12-07",
+   "carried": "a folder already worked on: its pairing of 2026-12-14T20:12:42Z stands (not paired again)"
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "unsolved": 0,
+  "choose": 1,
+  "none": 0
+ },
+ "inputs": {
+  "1925-12-07/count.json": "sha256:5526cb310c1f671581d0cb1cddef4f73d67fcfca2f808029feba813a6ccfde52",
+  "1925-12-08/count.json": "sha256:5a572922e92d4bdcc966184e5dadd4b056a67234db3f9b08806a577aea719d9a",
+  "1925-12-09/count.json": "sha256:9a79bb4fac5c43f109cc51c7ecf856159a5a6195d8dec8fcd1104ca7ed9518b7",
+  "1925-12-10/count.json": "sha256:e47ffd733deeb793286deb81667d6490fc730283b442b1927b58e728bdab43fd",
+  "1925-12-11/count.json": "sha256:082142637d23d8215cd43451f18694105a93631538a91e5f8d4d3b91208ee99d",
+  "1925-12-12/count.json": "sha256:88477842dd1508b9af3b0cd04f73a57e899685d7e87721b5c61d23ba3345c2eb",
+  "1925-12-13/count.json": "sha256:654f90d03555384c52d9c04c1205e3fa577fc6cd9da3028a9a504b774005d90e",
+  "1925-12-14/count.json": "sha256:43e61af8a5a162a00f9de46c0c422972f25bdbfcf8f7c86882fa28fe82dd13f8",
+  "1925-12-07/pages.json": "sha256:11656a8ed63bb026fb8ae43ce6c171cbb401f86a20c52fe524811b317f77af36",
+  "1925-12-08/pages.json": "sha256:1249a70f382e4c865d7a51b0a15e605e9f01ad2645300f8adc16c41dd3f0ae1d",
+  "1925-12-09/pages.json": "sha256:1d79ac870d76691ba32e2824ab86ea7ad2be987cc6e0d98df9108076e4121b25",
+  "1925-12-10/pages.json": "sha256:7c55ed7542343a36a545f80c97984fcaea75bf5b85d63039644c06f5eeb0b01c",
+  "1925-12-11/pages.json": "sha256:95ddc2ea205c4991c161e34ca665aaf0b6eb203c6143e20d7439556b574ec747",
+  "1925-12-12/pages.json": "sha256:b8436084315411f1ba3f20ed69736379dcb7a65bfcb0a46f68a95e7369a0bb84",
+  "1925-12-13/pages.json": "sha256:fcbdb878929541891e332b45cd3218f101ba2146d78fc76577a124476759e031",
+  "1925-12-14/pages.json": "sha256:6911e0d9aec9d5abd3925971783cac2a55ed049ac2163f8dbe77bb51652791ff",
+  "rules/harvest.json": "sha256:4837fb952fb5216c3634154334979405ebf64d9a17bfcf9db2c2d3df45df8a5e",
+  "rules/pins.tsv": "none"
+ }
+}

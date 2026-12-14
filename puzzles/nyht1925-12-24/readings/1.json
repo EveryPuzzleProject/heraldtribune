@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:95e6be87dd1ecbb6b70690acd7bb973fcf984bc3d57386b757bc76b462d07756",
+  "s2-leaf0000": "sha256:3d325e283700d549e3983341c3137023753123149f0e5c7c7e9c66e6ee2a993f"
+ },
+ "tokens": 1850551,
+ "seconds": 152.4,
+ "made": "2026-12-14T20:19:39Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d06cf9bf3e9bc77ea351164e68b50dded24833e5d922479b402b6bf70257adee",
+ "doubts": "sha256:80c317c0facb189057709c8640e458a8e9ae4ce5405f4ef03842a023ff2688dc",
+ "notes": "GRID: 14x14 (across by down), counted on the puzzle grid on leaf0000 (Daily Cross-Word Puzzle, By C. G. Williamson, NY Herald Tribune Dec 24 1925).\n\nSolution: the \"Solution of Yesterday's Puzzle\" grid outlined on s2-leaf0000 (Dec 25 page). Its black-square pattern matches this grid exactly and its first row PLEDGE#TRAFFIC fits A1 \"Give as security\" / A6 \"Commerce\".\n\nThe black squares are crosshatched and drawn as a Christmas tree (\"The tree has been decorated by Henry A. Margolis\"); r7c14 is a lighter stipple but is a black square in both grids. No circled or shaded letter squares.\n\nHeader text not transcribed as headers: \"Ruth von Phul / Cross-Word Puzzle Champion, solved this Puzzle in a 'bogey' time of / Eight Minutes\" and \"Our second Christmas party will be held in this corner to-morrow. The tree has been decorated by Henry A. Margolis.\" No puzzle title printed apart from the feature name.\n\nKey at r4c12 prints F (A22 FAT, D9 FAMF) where the clues want E; written as printed, listed as misprint?.\n\nAll words in the grid have printed clues.\n\nSELF-CHECK: script over out.xd: grid 14x14, 76 slots, 76 clues (38 across, 38 down), clue numbers match the grid numbering, every answer matches its slot length and letters.\n",
+ "usage": {
+  "input": 42,
+  "output": 14309,
+  "cache_read": 1768630,
+  "cache_write": 67570
+ },
+ "dollars": 0.9779,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a11e314f6369f7826.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,843 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-03",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:23Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-03",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:8e3cee762891f5408e55d4e153724cc9d01c64940a14d499b1a37c17fac129cc",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-03",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    4963,
+    6208
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:0c8dbd5104814c1b15b213cae9c51d5cf12398e3f312d9cdff83b2cd3a86e7d0"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:f9d40b23f203e644ff349d89a32f1578ad1db55f85b3ec85207be033b7c6926a"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:58f5c9edbf98f97fa4bedb4127fa1ab8dcd3d3e290e0ce2a3589c901c42f3bac"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3707,
+      709,
+      4848,
+      1859
+     ],
+     "quad": [
+      [
+       3712.7,
+       709.2
+      ],
+      [
+       4847.7,
+       720.8
+      ],
+      [
+       4834.7,
+       1859.1
+      ],
+      [
+       3707.3,
+       1853.6
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      ".......#.....",
+      ".#......#....",
+      "..#......#...",
+      "...#......#..",
+      "....#......#.",
+      ".....#.......",
+      "#....##.....#",
+      ".......#.....",
+      ".#......#....",
+      "..#......#...",
+      "...#......#..",
+      "....#......#.",
+      ".....#......."
+     ],
+     "pitch": 84.2,
+     "from": "layout"
+    }
+   ],
+   "lines": 1944,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      131,
+      296,
+      226,
+      341
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Wsliace.",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      124,
+      399,
+      223,
+      449
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "after 6.",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      208,
+      522,
+      673,
+      688
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "and",
+     "n": 5
+    },
+    {
+     "id": "b4",
+     "box": [
+      124,
+      532,
+      256,
+      701
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "farnlshed",
+     "n": 4
+    },
+    {
+     "id": "b5",
+     "box": [
+      121,
+      772,
+      457,
+      840
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "sleses: rent veasonable.",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      99,
+      933,
+      1883,
+      6184
+     ],
+     "clue_lines": 8,
+     "heading": null,
+     "numbers": [
+      10,
+      21,
+      40,
+      64,
+      100,
+      128,
+      143,
+      870
+     ],
+     "first": "penabia.",
+     "n": 561
+    },
+    {
+     "id": "b7",
+     "box": [
+      8,
+      3455,
+      42,
+      3599
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "d",
+     "n": 6
+    },
+    {
+     "id": "b8",
+     "box": [
+      5,
+      3658,
+      42,
+      3741
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "n-",
+     "n": 2
+    },
+    {
+     "id": "b9",
+     "box": [
+      2,
+      3825,
+      45,
+      4133
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "à,",
+     "n": 8
+    },
+    {
+     "id": "b10",
+     "box": [
+      0,
+      4322,
+      45,
+      4579
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "n5",
+     "n": 6
+    },
+    {
+     "id": "b11",
+     "box": [
+      5,
+      4670,
+      42,
+      4699
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "0.",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      0,
+      5257,
+      49,
+      6085
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "th.",
+     "n": 20
+    },
+    {
+     "id": "b13",
+     "box": [
+      236,
+      140,
+      526,
+      242
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Rooms for Rent",
+     "n": 2
+    },
+    {
+     "id": "b14",
+     "box": [
+      219,
+      390,
+      374,
+      431
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Samuelson.",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      298,
+      755,
+      670,
+      797
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "conventences; kitchenette",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      347,
+      924,
+      668,
+      1063
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "2280.",
+     "n": 4
+    },
+    {
+     "id": "b17",
+     "box": [
+      667,
+      149,
+      1283,
+      3077
+     ],
+     "clue_lines": 2,
+     "heading": "DOWN.",
+     "numbers": [
+      0,
+      147
+     ],
+     "first": "Announcements",
+     "n": 103
+    },
+    {
+     "id": "b18",
+     "box": [
+      1080,
+      3044,
+      1260,
+      3073
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Cirele—6830.",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      1283,
+      57,
+      1941,
+      982
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NEW YORK",
+     "n": 37
+    },
+    {
+     "id": "b20",
+     "box": [
+      1925,
+      68,
+      2186,
+      118
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HERALD",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1898,
+      365,
+      2401,
+      833
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 16
+    },
+    {
+     "id": "b22",
+     "box": [
+      1894,
+      1044,
+      2110,
+      1073
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      1896,
+      1759,
+      2398,
+      2115
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 12
+    },
+    {
+     "id": "b24",
+     "box": [
+      1886,
+      2205,
+      2102,
+      2234
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      1940,
+      2286,
+      2423,
+      2516
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "R",
+     "n": 7
+    },
+    {
+     "id": "b26",
+     "box": [
+      1876,
+      2583,
+      2480,
+      4153
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      300
+     ],
+     "first": "SALESWOMAN. experlenced, ine person-",
+     "n": 48
+    },
+    {
+     "id": "b27",
+     "box": [
+      1876,
+      4200,
+      2472,
+      6085
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      2,
+      19,
+      602,
+      627
+     ],
+     "first": "encies",
+     "n": 103
+    },
+    {
+     "id": "b28",
+     "box": [
+      1881,
+      4900,
+      2186,
+      4935
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Agency, 47 East 44th.",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      1876,
+      6081,
+      2062,
+      6115
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Hall Btatiom.",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      2219,
+      64,
+      2528,
+      218
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TRIBUNE,",
+     "n": 2
+    },
+    {
+     "id": "b31",
+     "box": [
+      1976,
+      1088,
+      2398,
+      1674
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ELRY",
+     "n": 17
+    },
+    {
+     "id": "b32",
+     "box": [
+      2057,
+      6036,
+      2168,
+      6067
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "atating.",
+     "n": 1
+    },
+    {
+     "id": "b33",
+     "box": [
+      2487,
+      66,
+      3088,
+      2622
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      11,
+      18,
+      346
+     ],
+     "first": "THU",
+     "n": 96
+    },
+    {
+     "id": "b34",
+     "box": [
+      2677,
+      1624,
+      2897,
+      1661
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Kearny Works,",
+     "n": 1
+    },
+    {
+     "id": "b35",
+     "box": [
+      2490,
+      2683,
+      2999,
+      3048
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      30
+     ],
+     "first": "SALESMAN",
+     "n": 13
+    },
+    {
+     "id": "b36",
+     "box": [
+      2488,
+      3154,
+      3044,
+      3898
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      4
+     ],
+     "first": "SALESMEN.",
+     "n": 26
+    },
+    {
+     "id": "b37",
+     "box": [
+      2488,
+      4006,
+      3018,
+      4569
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESMEN.",
+     "n": 20
+    },
+    {
+     "id": "b38",
+     "box": [
+      2476,
+      4648,
+      3073,
+      6107
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      225
+     ],
+     "first": "SALESMEN",
+     "n": 88
+    },
+    {
+     "id": "b39",
+     "box": [
+      3080,
+      66,
+      3686,
+      6102
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      28
+     ],
+     "first": "1925",
+     "n": 259
+    },
+    {
+     "id": "b40",
+     "box": [
+      2949,
+      68,
+      3284,
+      113
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DECEMBER",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      2919,
+      1646,
+      3083,
+      1684
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Jersey City",
+     "n": 1
+    },
+    {
+     "id": "b42",
+     "box": [
+      3693,
+      184,
+      4874,
+      683
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 8
+    },
+    {
+     "id": "b43",
+     "box": [
+      3679,
+      1882,
+      4874,
+      6112
+     ],
+     "clue_lines": 64,
+     "heading": "ACROS",
+     "numbers": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      81,
+      160,
+      165,
+      193,
+      213
+     ],
+     "first": "30 An accounting.",
+     "n": 398
+    },
+    {
+     "id": "b44",
+     "box": [
+      4772,
+      64,
+      4839,
+      118
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "39",
+     "n": 1
+    },
+    {
+     "id": "b45",
+     "box": [
+      4777,
+      6005,
+      4873,
+      6042
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "cooka.",
+     "n": 1
+    }
+   ],
+   "pointers": []
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ }
+}

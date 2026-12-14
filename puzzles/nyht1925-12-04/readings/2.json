@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:544e232351cc2c0abd8ae57572c71ae123635b7fccd36b460336eb6212494527",
+  "s2-leaf0000": "sha256:76a1a4f9a89f02d5f6f0abfb177a342e1df99917e1b6573e6e153e63c98fdaf6"
+ },
+ "tokens": 1800398,
+ "seconds": 115.4,
+ "made": "2026-12-14T20:11:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0880078d4fd7a138e33d5dfcea4bca16b74be74e292adbbd7890b78eb3c8d5ee",
+ "doubts": "sha256:d5ea1f90ced0469401f0b104e36d418a4a19c274b25cf0d7abb0c57e569f103e",
+ "notes": "GRID: 13x13 (counted on leaf0000: 13 columns, 13 rows; 1-12 across the top row, 57/58 on the bottom row).\n\nPuzzle: New York Herald Tribune, Friday, December 4, 1925, p. 39, \"Daily Cross-Word Puzzle\", By Walter E. Reynolds (headed \"Ruth von Phul, Cross-Word Puzzle Champion, solved this Puzzle in a 'bogey' time of Five Minutes\"). No separate puzzle title printed; \"Daily Cross-Word Puzzle\" written as Feature.\n\nKey used: none. The only candidate, s2-leaf0000.jpg (Herald Tribune, Tuesday, December 8, 1925, \"Solution of Yesterday's Puzzle\"), has the same black-square pattern but its heading names the previous day's puzzle (Dec. 7), not Dec. 4, and its words plainly do not answer this puzzle's clues (1 Across key OPTICS vs clue \"Muses.\"; 7 Across TREADS vs \"Venom\"; 15 Across FIE vs \"Mimic.\"). The solution printed on leaf0000 is for Dec. 3's puzzle. So every letter square is written `.`, no answers given, nothing solved.\n\nClues: all on leaf0000 below the grid, three columns; read clearly. 7 Across \"Venom\" and 9 Down \"Not out\" have no final period in print (kept as printed, listed in doubts). 48 Across ends \"(abbr.)\" with no period after the parenthesis.\nNo circled/shaded squares. No unclued words. No [unreadable].\n\nSELF-CHECK: script work/check.py over out.xd: grid 13x13, all rows equal length; across numbers match grid numbering (32 clues, 32 slots); down numbers match (32 clues, 32 slots). Answer lengths not applicable (no answers, no key).\n",
+ "usage": {
+  "input": 42,
+  "output": 10135,
+  "cache_read": 1730849,
+  "cache_write": 59372
+ },
+ "dollars": 0.8459,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad8cb7fd655eb4443.jsonl): every model call's usage, at list prices"
+}

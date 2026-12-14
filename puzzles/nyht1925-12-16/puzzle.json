@@ -1,0 +1,124 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-16",
+ "publication": "nyht",
+ "issue": "1925-12-16",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-16",
+   "scan": "herald-tribune-1925-12-16",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3714,
+    696,
+    4886,
+    1837
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:7bfd07f42d88): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-16",
+   "scan": "herald-tribune-1925-12-16",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3638,
+    1844,
+    4879,
+    6161
+   ],
+   "area_from": "OCR text blocks b59, b61 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b59",
+    "b61"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:aced0e5cca7be10ddecbab882f37af8130c8fff0954a206db9775bb3d9033b7f",
+  "map_json": "sha256:8584c80d7624f85036277508fa933ab0e39cc715cc01accac90dccb6483f443d",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-16/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
+   "numbers-fit: 37 of the grid's 41 clue numbers start OCR lines in the areas named (90%, at least 40%); 37 of the 44 numbers read are start squares of the grid (84%, at least 90%)"
+  ],
+  "link_confirmed": {
+   "by": "Claude for the owner",
+   "at": "2026-12-14T20:25:36Z"
+  },
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-16 herald-tribune-1925-12-16 leaf 0 box [4513, 2248, 4860, 2805], answer-layout, read 13x8 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 25 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1925-12-16/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 37 of the grid's 41 clue numbers start OCR lines in the areas named (90%, at least 40%); 37 of the 44 numbers read are start squares of the grid (84%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-14T20:11:57Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-16/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-16); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.; numbers-fit: 37 of the grid's 41 clue numbers start OCR lines in the areas named (90%, at least 40%); 37 of the 44 numbers read are start squares of the grid (84%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:12:42Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-14T20:25:42Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-16/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.; numbers-fit: 37 of the grid's 41 clue numbers start OCR lines in the areas named (90%, at least 40%); 37 of the 44 numbers read are start squares of the grid (84%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:26:03Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  }
+ ]
+}

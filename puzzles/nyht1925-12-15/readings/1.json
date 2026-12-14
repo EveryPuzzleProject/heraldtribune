@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:97b4e66fb00c49ed1274259807e80c751dd89de35257df30dc5668c0fe907bba",
+  "s2-leaf0000": "sha256:ef97abd1835301630aa3f80cf928376143cb1432e33eb2226bf840426ebafedd"
+ },
+ "tokens": 2332206,
+ "seconds": 134.5,
+ "made": "2026-12-14T20:19:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a772de0ae50291592c4257b45ff0bd4f31800e3e301022d795d9e37d431a223b",
+ "doubts": "sha256:5f3047cb1d4c1e1ca149800027c43262970e352f362fbcd8a23c0bbc0818c217",
+ "notes": "GRID: 13x13 (across by down). Not a full square: the two top rows and two bottom rows have a gap at column 7 (outside the outline, written `_`), and row 7 has only columns 3-5 and 9-11 (columns 1-2 and 12-13 outside the outline). 17 black squares, with the three-square block in the middle of row 7.\n\nPuzzle: New York Herald Tribune, Tuesday, December 15, 1925, p. 39, \"Daily Cross-Word Puzzle\", By John R. Nichols. Above the byline: \"Ruth von Phul / Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of Seven Minutes\", plus a reader's letter (John Forster); not clue or puzzle text, not transcribed. No puzzle title of its own; \"Daily Cross-Word Puzzle\" used as Feature.\n\nSolution: \"Solution of Yesterday's Puzzle\" on the Wednesday, December 16, 1925 page (s2-leaf0000), the outlined key. Its shape (gaps at col 7 in rows 1-2 and 12-13, short row 7 SOL/HIS, black squares) matches this grid exactly, and every down word fits its clue (SPECIE, CANADA, HECTOR, OMAR...). The \"Solution of Yesterday's Puzzle\" on leaf0000 itself belongs to the Dec. 14 puzzle and was not used.\n\nNo circled or shaded letter squares. Every word has a printed clue. Clue 54 Down has no final period as printed. Key square r2c13 has a speck under the C.\n\nSELF-CHECK: script (work/build.py) numbered the grid: 32 across slots and 32 down slots, numbers identical to the printed clue numbers; 32 across + 32 down clues; every answer taken from its slot, so lengths match. OK.\n",
+ "usage": {
+  "input": 52,
+  "output": 11003,
+  "cache_read": 2250554,
+  "cache_write": 70597
+ },
+ "dollars": 1.0234,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-afd9fa561bedb2b89.jsonl): every model call's usage, at list prices"
+}

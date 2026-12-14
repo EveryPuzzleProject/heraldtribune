@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:4bb3f64cd26084b73e0f217923f792458c8a28c3eb75eee2cf5f3d09152dbfd3",
+  "s2-leaf0000": "sha256:b97bbad4060132400e8ae8a460553a6b474362b04cda5d6b195a52e7697f2a52"
+ },
+ "tokens": 1287235,
+ "seconds": 96.9,
+ "made": "2026-12-14T20:11:43Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f3397f17154139c27b5fa34f7806ae468e669a43726f3b12d99c47d913e225f5",
+ "doubts": "sha256:744343a00c44da1f7cf54c737133b555888451647a881ad94114a7215691178b",
+ "notes": "GRID: 13x13 (across by down), 13 rows of 13, symmetric; black squares as shaded (hatched) squares in the puzzle grid.\n\nSolution used: \"Solution of Yesterday's Puzzle\" on s2-leaf0000 (New York Herald Tribune, Saturday, December 19, 1925), the grid outlined in s2-leaf0000_where.jpg. Its black-square pattern matches this grid and its entries fit the clues (SOBERS / Steadies, CRIMEA / Russian peninsula, IBERIA / Old name for Spain). All key letters were clearly legible.\n\nThe puzzle: leaf0000, NY Herald Tribune, Friday, December 18, 1925, \"Daily Cross-Word Puzzle\" by R. E. Thayer. Header also prints a solving-time line (Ruth von Phul, \"bogey\" time five and one-half minutes) and a note about Mr. Thayer; not transcribed. No puzzle-specific title, so the heading went in Feature.\n\nClues: Across in two columns, Down continues from under the across list into a third column above the solution box of the previous day's puzzle (which also sits on leaf0000 and is not this puzzle). D31 prints as \"A'tack.\" with a damaged t; D29 prints \"Metalic\".\n\nNo circled/shaded letter squares; no unclued words.\n\nSELF-CHECK: script over out.xd: 13x13 grid, 58 slots (29 across, 29 down), 58 clues (29 A, 29 D); clue numbers match grid numbering; every answer matches its slot letters and length. OK.\n",
+ "usage": {
+  "input": 30,
+  "output": 8810,
+  "cache_read": 1217673,
+  "cache_write": 60722
+ },
+ "dollars": 0.7235,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a14c42e9434322ce0.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:33b55cb3b8b728a163e58fddec59e847f96a8d87f0ee6765bd711e7b627c383d",
+  "s2-leaf0000": "sha256:5c69cabf356a3818a9cde3160ccfe8fdcc52dfb14d01cbe4140295ee5c624a87"
+ },
+ "tokens": 1113113,
+ "seconds": 94.7,
+ "made": "2026-12-14T20:19:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6ee0d484eefec92a0a3684af5460fd632bf3b929f86d201f7909009fd998b684",
+ "doubts": "sha256:017a5a997813678bee7254db69785abf70aff6520fc5c9f71e7e5168e1474f56",
+ "notes": "GRID: 13x13 (across by down), 29 across and 29 down clues, 2-fold symmetric.\n\n- Grid and clues on leaf0000 (NY Herald Tribune, Wed. Dec. 30, 1925, p. 29), \"Daily Cross-Word Puzzle\" by R. P. Ostrander. Printed above it: \"Ruth von Phul, Cross-Word Puzzle Champion, solved this Puzzle in a 'bogey' time of Five and One-half Minutes\" and an editor's note on Mr. Ostrander; these are not puzzle data and are not in out.xd.\n- Answer key: the \"Solution of Yesterday's Puzzle\" on s2-leaf0000 (Thu. Dec. 31, 1925), the outlined grid. Its black-square pattern matches this grid exactly and its words fit the clues (APPLES/STRAWS, ...), so it is this puzzle's key. The \"Solution of Yesterday's Puzzle\" printed on leaf0000 belongs to a different (previous) puzzle and was not used.\n- Clues A15, A39 and D31 print no final period; kept as printed.\n- No circled or shaded letter squares; no unclued words; no `?` or [unreadable].\nSELF-CHECK: script over out.xd: grid 13x13, 29 across slots = 29 across clues, 29 down slots = 29 down clues, all clue numbers match grid numbering, all answers taken from grid slots (lengths match).\n",
+ "usage": {
+  "input": 26,
+  "output": 8912,
+  "cache_read": 1042331,
+  "cache_write": 61844
+ },
+ "dollars": 0.696,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac40629b8f561a96a.jsonl): every model call's usage, at list prices"
+}

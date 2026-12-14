@@ -1,0 +1,68 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-23",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:51Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:7571b0a766dbf05393b2cec60da4e5e8224aa095dc15187cb307a1a5ec7f3a19",
+  "map.json": "sha256:902e4d623dd27abb185c530636c55b40df2da248ab96bf63d7945741566b7bef"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-23",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline 'By Lloyd M. Keesling'. Across in b19 and b21; Down in b19 and b21. b21 also covers the 'Solution of Yesterday's Puzzle' grid below the clues.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Small filled 'Solution of Yesterday's Puzzle' answer grid printed below the clue lists in the right column (inside b21's box, about x 3740-4930, y 2600-3150), not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

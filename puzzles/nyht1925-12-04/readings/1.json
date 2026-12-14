@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:544e232351cc2c0abd8ae57572c71ae123635b7fccd36b460336eb6212494527",
+  "s2-leaf0000": "sha256:76a1a4f9a89f02d5f6f0abfb177a342e1df99917e1b6573e6e153e63c98fdaf6"
+ },
+ "tokens": 1082522,
+ "seconds": 81.1,
+ "made": "2026-12-14T20:11:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0880078d4fd7a138e33d5dfcea4bca16b74be74e292adbbd7890b78eb3c8d5ee",
+ "doubts": "sha256:00490b3e73be126d3329dbc4e271b7a8647b391af7482e9921c3b3c873e47ab3",
+ "notes": "GRID: 13x13 (counted from the puzzle grid on leaf0000, New York Herald Tribune, Friday, December 4, 1925, p. 39). Symmetric; 32 across and 32 down slots.\n\nKey used: none. The only candidate key (s2-leaf0000, Tuesday, December 8, 1925, headed \"Solution of Yesterday's Puzzle\", no puzzle or page named) has a black-square pattern that fits this grid, but its words do not answer this puzzle's clues (e.g. 1 Across \"Muses.\" vs key OPTICS; 13 Across \"Milk coagulator.\" vs key FROTHY). It is the solution to a later puzzle (Dec 7). So every letter square is written as `.` and no answers are given; nothing was solved.\n\nHeaders: printed under the \"Daily Cross-Word Puzzle\" banner; the line \"Ruth von Phul, Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of Five Minutes\" and the editor's paragraph about unkeyed letters are not puzzle data. No title of its own printed.\n\nClues: printed in two blocks below the grid (Across 1-58 and Down 1-36 at left, Down 37-56 at right). A7 \"Venom\" and D9 \"Not out\" show no final period; written as seen.\n\nThe \"Solution of Yesterday's Puzzle\" on leaf0000 belongs to another puzzle and was not used.\n\nSELF-CHECK: grid 13x13, all rows equal length; across numbers from grid numbering match clue labels (32 = 32); down match (32 = 32); answer lengths not checked (no answers, no key).\n",
+ "usage": {
+  "input": 26,
+  "output": 7167,
+  "cache_read": 1017408,
+  "cache_write": 57921
+ },
+ "dollars": 0.6365,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7288b3000efba399.jsonl): every model call's usage, at list prices"
+}

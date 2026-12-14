@@ -1,0 +1,89 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-31",
+ "publication": "nyht",
+ "made": "2026-12-14T20:25:43Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:034f8c8dc4685f7677d8e7abb7afb1ebd6135c9a90a0106e347174e5ef969d08",
+  "map.json": "sha256:be2f1739ea59f6d08030bddd1962dadab977857ba8c5e341b326c590d64980df",
+  "decisions.jsonl": "sha256:7795dc9c9b0d6031589212dae222df7f1d0fed760d6c9b80a2f49e39977fcc19"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-31",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "14x14",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-31/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
+    "numbers-fit: 49 of the grid's 53 clue numbers start OCR lines in the areas named (92%, at least 40%); 49 of the 55 numbers read are start squares of the grid (89%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline Ruth von Phul, with a note by John R. Nichols. Clues in four narrow columns under the grid; b19 also takes in classified ads below the clues. Solution presumably in the next day's paper, not stated.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g2",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-31",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    4342,
+    2410,
+    4907,
+    2965
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "Solution of Yesterday's Puzzle",
+   "answers": {
+    "quote": "Solution of Yesterday's Puzzle",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

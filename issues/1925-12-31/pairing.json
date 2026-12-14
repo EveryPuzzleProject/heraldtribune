@@ -1,0 +1,64 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1925-12-31",
+ "made": "2026-12-14T20:26:03Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-31",
+   "title": "Daily Cross-Word Puzzle",
+   "size": "14x14",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-12-31"
+   ],
+   "candidates": [],
+   "decision": "none",
+   "nearest": {
+    "issue": "1925-12-31",
+    "scan": "herald-tribune-1925-12-31",
+    "leaf": 0,
+    "box": [
+     4342,
+     2410,
+     4907,
+     2965
+    ],
+    "key": "s0-L000-g2",
+    "title": "Solution of Yesterday's Puzzle",
+    "title_match": true,
+    "key_size": "13x13",
+    "grid_size": "14x14",
+    "mismatches": 45,
+    "off": 2,
+    "from": "answer-layout"
+   },
+   "not_saved": [
+    "1926-01-01",
+    "1926-01-02",
+    "1926-01-03",
+    "1926-01-04",
+    "1926-01-05",
+    "1926-01-06",
+    "1926-01-07"
+   ]
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "unsolved": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1925-12-31/count.json": "sha256:28e3b0c983f836bec65484fdada27cc66f1afe3aec0552a48eb1847e142738d3",
+  "1925-12-31/pages.json": "sha256:034f8c8dc4685f7677d8e7abb7afb1ebd6135c9a90a0106e347174e5ef969d08",
+  "rules/harvest.json": "sha256:4837fb952fb5216c3634154334979405ebf64d9a17bfcf9db2c2d3df45df8a5e",
+  "rules/pins.tsv": "none"
+ }
+}

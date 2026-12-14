@@ -1,0 +1,85 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-02",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:51Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:c2e92b2a0e09bee8a7e7d48a6a5e91e41682f9a7af08edf16e0f0edef4df6471",
+  "map.json": "sha256:7cf1bd47c1c81fce911ed1faf3c48d5de133d0c36720f78c19f393bd86587f0a"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-02",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x13",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across and start of Down in b44 (block runs on into Situations Wanted ads below); rest of Across in b45. Byline Blanche J. Stannard; solution presumably in the next day's issue.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g2",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-02",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    4305,
+    2247,
+    4859,
+    2802
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "Solution of Yesterday's Puzzle",
+   "answers": {
+    "quote": "Solution of Yesterday's Puzzle",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

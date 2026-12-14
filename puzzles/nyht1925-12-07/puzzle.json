@@ -1,0 +1,331 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-07",
+ "publication": "nyht",
+ "issue": "1925-12-07",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-07",
+   "scan": "herald-tribune-1925-12-07",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3708,
+    699,
+    4868,
+    1861
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:bc38e2c555db): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-07",
+   "scan": "herald-tribune-1925-12-07",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3649,
+    1868,
+    4877,
+    6140
+   ],
+   "area_from": "OCR text blocks b35 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b35"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:11656a8ed63bb026fb8ae43ce6c171cbb401f86a20c52fe524811b317f77af36",
+  "map_json": "sha256:ebf4cc5c1932a818328192a547daeba00f68631d794ddd9009fe999bd86d0b3b",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-07/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-07); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+   "numbers-fit: 54 of the grid's 58 clue numbers start OCR lines in the areas named (93%, at least 40%); 54 of the 61 numbers read are start squares of the grid (89%, at least 90%)"
+  ],
+  "link_confirmed": {
+   "by": "Claude (Tribune Dec 1925 run, an agent)",
+   "at": "2026-12-14T20:11:14Z"
+  },
+  "solution_candidates": [
+   {
+    "issue": "1925-12-08",
+    "scan": "herald-tribune-1925-12-08",
+    "leaf": 0,
+    "box": [
+     4271,
+     2643,
+     4826,
+     3197
+    ],
+    "by": "grid finder",
+    "mismatches": 5,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": true
+   },
+   {
+    "issue": "1925-12-13",
+    "scan": "herald-tribune-1925-12-13",
+    "leaf": 0,
+    "box": [
+     518,
+     3646,
+     2510,
+     4262
+    ],
+    "by": "grid finder",
+    "mismatches": 21,
+    "relation": "later issue",
+    "pointer": false,
+    "title_match": false
+   }
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "choose",
+   "pairing_json": "issues/1925-12-07/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 54 of the grid's 58 clue numbers start OCR lines in the areas named (93%, at least 40%); 54 of the 61 numbers read are start squares of the grid (89%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 3 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-14T20:11:57Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-07/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-07); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.; numbers-fit: 54 of the grid's 58 clue numbers start OCR lines in the areas named (93%, at least 40%); 54 of the 61 numbers read are start squares of the grid (89%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:12:42Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: 3 level candidates; the readers choose (and record it)"
+  },
+  {
+   "at": "2026-12-14T20:19:30Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T20:19:30Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T20:21:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "237 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T20:21:43Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 63, loose 1, page only 0; squares grid tight, solution none (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T20:21:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T20:21:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+   "clue:A26: reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A26",
+    "printed": "Wrote the music of \"Rule Brittania.\"",
+    "meant": "Rule Britannia",
+    "by": "reading 1",
+    "why": "misprint? (Brittania as printed)",
+    "class": "a period, a space removed, other: '\"'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A26",
+    "reading": 1,
+    "where": "A26",
+    "wrote": "Wrote the music of \"Rule Brittania.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Rule Britannia",
+    "why": "misprint? (Brittania as printed)"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 2,
+    "where": "A26",
+    "wrote": "Wrote the music of \"Rule Brittania.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Britannia",
+    "why": "misprint? (Brittania as printed)"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+    "kind": "rule"
+   },
+   {
+    "value": "clue:A26",
+    "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c12": 11,
+   "r1c13": 12,
+   "r2c1": 13,
+   "r2c8": 14,
+   "r3c1": 15,
+   "r3c5": 16,
+   "r3c7": 17,
+   "r3c11": 18,
+   "r4c1": 19,
+   "r4c4": 20,
+   "r4c10": 21,
+   "r4c12": 22,
+   "r5c1": 23,
+   "r5c3": 24,
+   "r5c6": 25,
+   "r5c10": 26,
+   "r5c11": 27,
+   "r6c1": 28,
+   "r6c5": 29,
+   "r6c8": 30,
+   "r6c9": 31,
+   "r7c3": 32,
+   "r7c9": 33,
+   "r8c1": 34,
+   "r8c2": 35,
+   "r8c6": 36,
+   "r8c8": 37,
+   "r8c12": 38,
+   "r8c13": 39,
+   "r9c1": 40,
+   "r9c6": 41,
+   "r9c7": 42,
+   "r9c10": 43,
+   "r10c1": 44,
+   "r10c4": 45,
+   "r10c5": 46,
+   "r10c9": 47,
+   "r10c12": 48,
+   "r11c1": 49,
+   "r11c3": 50,
+   "r11c5": 51,
+   "r11c11": 52,
+   "r12c1": 53,
+   "r12c4": 54,
+   "r12c8": 55,
+   "r12c10": 56,
+   "r13c1": 57,
+   "r13c8": 58
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline",
+    "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
+   }
+  ],
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Daily Cross-Word Puzzle",
+   "said": "Daily Cross-Word Puzzle",
+   "as": "Feature",
+   "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+   "decided": null
+  },
+  "transcription": "sha256:cef24f7f803c6e19e0d3702d909f77e3013ae2a80e9b47b99e25019277284a3f",
+  "inputs": {
+   "readings/1.xd": "sha256:ba595f23850ce39fa9c686ccc038d75a33fe81f8553d943028a3f185eb95c43f",
+   "readings/1.doubts.tsv": "sha256:3efcdb20aac7e4c503fd9330551eed8dce5a65860d308f1f73438c18bd09bc3d",
+   "readings/2.xd": "sha256:ba595f23850ce39fa9c686ccc038d75a33fe81f8553d943028a3f185eb95c43f",
+   "readings/2.doubts.tsv": "sha256:404e75279bae9ab278d7a3122e98b15c8f20865102fbb2411bdba6e575a1aa5a",
+   "compare.json": "sha256:8e6de353b15afcccb4cd35d60a710fc0a5275b6edc90c157cfa61132567d840c",
+   "trace.json": "sha256:0e68f2eac4b4af711555f4630bc7a2084e3eae9b2d92518343148075eff2d525",
+   "checks.json": "sha256:0967e3d7aafa1cc58dceb225d5c0c5c0b5d0e34650133d7b124d07290f6cde01",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+  }
+ }
+}

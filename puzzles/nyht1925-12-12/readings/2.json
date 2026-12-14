@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:6ed4f780665e2d26ba1ec3ece7a5b847642869a185326a04d6136cd6b32fc2cf",
+  "s2-leaf0000": "sha256:76f0591c67ff3362314df4989d7cfa2c1487a3dd4b7546bc60040ca9f5d427bc"
+ },
+ "tokens": 1271653,
+ "seconds": 99.3,
+ "made": "2026-12-14T20:19:32Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ed4965a7a20f5d4840498d9c2f263e6cb7ec7add31a14133c957699bb1ebe05e",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Daily Cross-Word Puzzle, New York Herald Tribune, Saturday, December 12, 1925 (leaf0000)\n\nGRID: 13x13 (counted), 26 black squares, symmetric.\n\n- Answer key: NOT supplied. The block outlined on s2-leaf0000 is \"Solutions to Last Week's Puzzles\"\n  (Sunday, December 13, 1925): three grids, two 15x15 and one irregular diamond-like figure. None is 13x13\n  and none has this puzzle's black-square pattern, so the key finder's match is wrong. This puzzle's\n  solution would be the next day's \"Solution of Yesterday's Puzzle\" (daily feature), which is not in the\n  folder. The \"Solution of Yesterday's Puzzle\" printed under this puzzle on leaf0000 is a different\n  (earlier) puzzle. So every letter square is `.` and clues carry no answers.\n- Headers: \"Daily Cross-Word Puzzle\" is the boxed feature heading; no separate title. Byline \"By Charles Kuhls\".\n  Under the heading (not transcribed as headers): \"Ruth von Phul / Cross-Word Puzzle Champion, solved this\n  Puzzle in a \"bogey\" time of Six Minutes\", and an intro paragraph mentioning the \"ancient cuirass\" and the\n  next day's Sunday puzzles.\n- Clue numbers: the clue typeface's 3 looks like an 8 (\"82 Place\", \"83 Expire\", \"84 Stays\", \"81 Girl's\n  name\", \"84 Confesses\", \"86 Tastes\"); the grid numbering and list order make them 32, 33, 34, 31, 34, 36.\n- No circled/shaded letter squares; the hatched squares are the black squares.\n- All clue text was clearly legible; no [unreadable].\n\nSELF-CHECK: script work/check.py over out.xd: 13x13, every row same length; across labels match grid\nnumbering (32 clues / 32 slots), down labels match (32 / 32). No answers to length-check (no key).\n",
+ "usage": {
+  "input": 30,
+  "output": 9263,
+  "cache_read": 1198468,
+  "cache_write": 63892
+ },
+ "dollars": 0.7445,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a90e580ba450150b1.jsonl): every model call's usage, at list prices"
+}

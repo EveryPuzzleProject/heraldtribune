@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:26798887398b2a7cc54fd0cc6e18f1cccba0f9c7bfd4baebb9f34bcde35e165c",
+  "s2-leaf0000": "sha256:4bb3f64cd26084b73e0f217923f792458c8a28c3eb75eee2cf5f3d09152dbfd3"
+ },
+ "tokens": 1151842,
+ "seconds": 103.1,
+ "made": "2026-12-14T20:19:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7b5ef5e8b22145fa48558dcbe90f40b4cd2dad6c3f61797f5dd11287e51aa771",
+ "doubts": "sha256:875caf97d1845a41f0f5aaaec5f5ecb28821fc3b96bd4d6443ac96f2b32b2978",
+ "notes": "GRID: 15x15 (across by down), counted from the puzzle grid on leaf0000 (NY Herald Tribune, Thu Dec 17 1925, p. 39).\n\n- Solution used: \"Solution of Yesterday's Puzzle\" on s2-leaf0000 (Fri Dec 18 1925), the grid outlined in s2-leaf0000_where.jpg. Its black-square pattern matches this grid exactly, and its words fit the clues (ZEAL/Fervor, SMITH/A mechanic, KOREA/The hermit kingdom).\n- Headers: feature heading \"Daily Cross-Word Puzzle\"; byline \"By R. P. Ostrander\". The lines above it (\"Ruth von Phul / Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of Ten and One-half Minutes\") and the paragraph below are editorial intro, not a title.\n- Numbering: the printed grid has no 31 (row 6 goes 28, 29, 30, 32); no clue 31 in either list. Printed numbers are kept. Also, the square in row 12, column 3 is printed \"50\" in the grid where 59 belongs (Down list has 59 \"Outer coat of fruit\" = RIND); a misprinted grid number, written here as 59.\n- No circled or shaded letter squares. Shaded (hatched) squares in the grid are the black squares.\n- A66 \"Bide.\" = WAIT and A69 \"Wait.\" = BIDE as printed. D68 \"Rill.\" = RIL as printed.\n- Stray specks around A56 \"Point of compass.\" and D46 \"Furnishes with air.\" (see doubts).\nSELF-CHECK: script over out.xd: 42 across clues = 42 across slots, 38 down clues = 38 down slots; every clue number matches the grid's numbering (with the printed skip of 31); every answer length matches its slot.\n",
+ "usage": {
+  "input": 26,
+  "output": 9853,
+  "cache_read": 1073538,
+  "cache_write": 68425
+ },
+ "dollars": 0.754,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-afe7b7aac433dd221.jsonl): every model call's usage, at list prices"
+}
