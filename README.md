@@ -66,7 +66,8 @@ Magazine puzzles.
 provisional, and the 14 New York Tribune Sundays need one issue-key pattern in
 heraldtribune-scans before the harvest reaches them. The grid finder found the grids on every
 sample page. The blacks need `grid.shaded_blocks` on: the paper prints its blocks as
-starbursts, hatching or stippling. Some grids have irregular outlines, and some Sunday pages
+starbursts, hatching or stippling. The cost: false blocks on some grids, in every era,
+from heavy numerals and merged grids; most solid-black grids are unaffected. Some grids have irregular outlines, and some Sunday pages
 print two grids side by side, which the finder merges into one. The Bell Syndicate puzzles
 label each clue by two square numbers ("1-12"), as the New York World's did.
 

@@ -30,11 +30,10 @@
   {
    "from": "1924-11-10",
    "where": [
-    "later issue",
-    "same issue"
+    "later issue"
    ],
    "window": 7,
-   "note": "from 1924-11-10 every day is an issue: a daily puzzle's key is the next day's 'Solution of Yesterday's Puzzle' (Saturday's on Monday, 'Solution of Saturday's Puzzle'); a Sunday puzzle's key is on the next Sunday's page, 7 issues later"
+   "note": "from 1924-11-10 every day is an issue: a daily puzzle's key is the next day's 'Solution of Yesterday's Puzzle' (Saturday's on Monday, 'Solution of Saturday's Puzzle'); a Sunday puzzle's key is on the next Sunday's page, 7 issues later; never 'same issue': the only key on a daily's page is the previous puzzle's"
   }
  ],
  "key_pitch": [
@@ -52,12 +51,12 @@
  "pointers": [
   {
    "kind": "answer-heading",
-   "pattern": "\\bsolut[il]on\\s+of\\s+(?:yesterday|saturday)'?s\\b"
+   "pattern": "\\bsolut[il]on\\s+of\\s+(?:yesterday|saturday)['’]?s\\b"
   }
  ],
  "grid": {
   "shaded_blocks": true,
-  "why": "the Bell puzzles of 1923-24 print blocks as starbursts and the 1925 dailies and Sundays as hatching, with big shaded areas and irregular outlines: with shaded blocks off the finder read 1923-12-23's 52 blocks as white, 1925-06-07's shaded areas as white, and every irregular outline as a full rectangle. Cost: with it on, 1924-03-23's solid-black grid got 32 false blocks on its numbered squares, and 1924-11-11 and 1925-12-15 one or two (first look, 2026-12-14)"
+  "why": "the Bell puzzles of 1923-24 print blocks as starbursts and the 1925 dailies and Sundays as hatching, with big shaded areas and irregular outlines: with shaded blocks off the finder read 1923-12-23's 52 blocks as white, 1925-06-07's shaded areas as white, and every irregular outline as a full rectangle. Cost: false blocks on some grids, in every era, from heavy numerals (1924-03-23: 32) and merged side-by-side grids; most solid-black grids are unaffected (first look and its review, 2026-12-14). A false block makes the key fit miss, so the puzzle holds rather than ships a wrong grid."
  },
  "scope": {
   "crossword": {
