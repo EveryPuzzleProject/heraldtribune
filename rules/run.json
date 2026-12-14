@@ -1,0 +1,10 @@
+{
+ "_about": "DRAFT (first look 2026-12-14): the Herald Tribune's run rules (blitz run/decide.py). headers_not_printed: a header the paper did not print, so its absence is no reason to wait.",
+ "headers_not_printed": [
+  {
+   "header": "Title",
+   "why": "the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day; the Puzzle Makers' crosswords carry only the maker's name",
+   "source": "first look 2026-12-14: 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15, 1925-06-07, 1925-06-14 pages"
+  }
+ ]
+}

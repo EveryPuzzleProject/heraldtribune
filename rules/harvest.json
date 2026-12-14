@@ -1,0 +1,85 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "nyht",
+ "note": "DRAFT from the first look of 2026-12-14 (not yet run as a batch). The New York Tribune's and Herald Tribune's crossword pages, 1923-12-16 to 1925-12-31, from ProQuest via Ben Zimmer: one page an issue (two on a few dates), saved in heraldtribune-scans (pages.tsv, xword-ocr's folder format). The publication id 'nyht' is provisional (gxd has 'nyheraldtribune' for a 1943 puzzle). The 14 New York Tribune Sundays (to 1924-03-16) carry issue keys ny-tribune-<date> in pages.tsv; this rule reads herald-tribune-<date>, so those 14 are not reached until pages.tsv uses one key pattern.",
+ "scans": {
+  "from": "folder",
+  "key": "herald-tribune-{issue}",
+  "folder": "~/Projects/heraldtribune-scans"
+ },
+ "issue_list": "rules/issues.tsv",
+ "pid": "{pub}{issue}",
+ "keys": [
+  {
+   "to": "1924-03-23",
+   "where": [
+    "later issue"
+   ],
+   "window": 1,
+   "note": "the Bell Syndicate's Sunday puzzle: '(Solution on this page next Sunday)'; issues are Sundays only until 1924-11-09"
+  },
+  {
+   "from": "1924-03-30",
+   "to": "1924-11-09",
+   "where": [
+    "later issue"
+   ],
+   "window": 1,
+   "note": "The Weekly Meeting of the Puzzle Makers: 'Solution to last week's cross-word' the next Sunday"
+  },
+  {
+   "from": "1924-11-10",
+   "where": [
+    "later issue",
+    "same issue"
+   ],
+   "window": 7,
+   "note": "from 1924-11-10 every day is an issue: a daily puzzle's key is the next day's 'Solution of Yesterday's Puzzle' (Saturday's on Monday, 'Solution of Saturday's Puzzle'); a Sunday puzzle's key is on the next Sunday's page, 7 issues later"
+  }
+ ],
+ "key_pitch": [
+  25,
+  70
+ ],
+ "key_pitch_note": "printed key squares measured 35-58 px on the sample pages (daily keys about 42, Sunday keys 35-53, Bell keys 47-58)",
+ "pattern_fit": "window",
+ "pattern_fit_note": "the keys print their blacks as stippling the grid finder mostly misses (1924-11-11's key: 18 of 29 blacks; 1924-04-06's: 1), so the key is found by fitting the puzzle's pattern on every page of the window (one page an issue); the first look paired both sampled dailies this way, but not 1924-03-30's Sunday key (untested with 'window')",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "clue_headings_note": "to mid-1925 the lists are headed HORIZONTAL and VERTICAL",
+ "pointers": [
+  {
+   "kind": "answer-heading",
+   "pattern": "\\bsolut[il]on\\s+of\\s+(?:yesterday|saturday)'?s\\b"
+  }
+ ],
+ "grid": {
+  "shaded_blocks": true,
+  "why": "the Bell puzzles of 1923-24 print blocks as starbursts and the 1925 dailies and Sundays as hatching, with big shaded areas and irregular outlines: with shaded blocks off the finder read 1923-12-23's 52 blocks as white, 1925-06-07's shaded areas as white, and every irregular outline as a full rectangle. Cost: with it on, 1924-03-23's solid-black grid got 32 false blocks on its numbered squares, and 1924-11-11 and 1925-12-15 one or two (first look, 2026-12-14)"
+ },
+ "scope": {
+  "crossword": {
+   "in": true,
+   "why": "the daily and Sunday crosswords"
+  },
+  "diagramless": {
+   "in": true,
+   "why": "counted, held for shape"
+  },
+  "cryptic": {
+   "in": true,
+   "why": "counted"
+  },
+  "variety": {
+   "in": false,
+   "why": "the Puzzle Makers' word squares, charades, acrostics, cryptograms and enigmas: not crosswords"
+  }
+ },
+ "ocr": {
+  "tiles": 2,
+  "why": "newspaper clue type on pages of 2700-5200 px wide; as for the World and the Afro-American"
+ },
+ "map_note": "The New York Tribune / Herald Tribune, 1923-25: one page an issue. Sundays: the Sunday magazine's puzzle page: to 1924-03-23 the Bell Syndicate's 'A Cross-Word Puzzle' (clues labelled by two square numbers, '1-12', under HORIZONTAL and VERTICAL) with last week's solution; from 1924-03-30 'The Weekly Meeting of the Puzzle Makers' (later 'Weekly Meet...', 'Meeting Place of the Puzzle Makers'): one to three crosswords by readers, often two side by side, with word squares, charades, cryptograms and other word puzzles, and last week's solutions as small filled grids. From 1924-11-10 every weekday a newspaper page (radio page, later classified pages) with the 'Daily Cross-Word Puzzle': one grid, Horizontal/Vertical or Across/Down clues, and a small 'Solution of Yesterday's Puzzle' grid (Monday: 'Solution of Saturday's Puzzle'). Blacks are printed as starbursts, hatching or stippling; many grids have irregular outlines. Two radio-section pages (1924-11-30, 1924-12-07) carry 'A Radio Cross-Word Puzzle'."
+}
