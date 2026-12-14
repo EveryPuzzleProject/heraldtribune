@@ -1,14 +1,16 @@
 {
  "format": "compare/1",
  "tool": "blitz 0.1.0",
- "made": "2026-12-14T20:21:31Z",
+ "made": "2026-12-14T23:55:51Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
   "readings/1.xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de",
-  "readings/2.xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de"
+  "readings/2.xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de",
+  "readings/3.xd": "sha256:6d8686e078f5f791b50edc26db05f30d3be4627ea13c05cac882b230487055ad",
+  "readings/4.xd": "sha256:6d8686e078f5f791b50edc26db05f30d3be4627ea13c05cac882b230487055ad"
  },
  "counts": {
   "values": 169,
@@ -34,5 +36,445 @@
    }
   }
  },
- "differ": []
+ "differ": [],
+ "extra": {
+  "1": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.3846,
+   "agrees with 4": 0.3846,
+   "on the pair's agreed values": {
+    "values": 169,
+    "differs": 104,
+    "differs_by_kind": {
+     "cell": 104
+    },
+    "first": [
+     {
+      "id": "cell:r1c1",
+      "extra": ".",
+      "pair": "M"
+     },
+     {
+      "id": "cell:r1c2",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r1c3",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c5",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c8",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r1c9",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c10",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c11",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c1",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r2c2",
+      "extra": ".",
+      "pair": "B"
+     },
+     {
+      "id": "cell:r2c3",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r2c4",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c5",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c7",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": ".",
+      "pair": "U"
+     },
+     {
+      "id": "cell:r2c9",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c10",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r2c11",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c1",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r3c2",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c3",
+      "extra": ".",
+      "pair": "M"
+     },
+     {
+      "id": "cell:r3c4",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r3c6",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r3c7",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r3c8",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r3c9",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c10",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r3c11",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r4c1",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r4c2",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r4c3",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r4c5",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r4c6",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r4c7",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r4c9",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r4c10",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r4c11",
+      "extra": ".",
+      "pair": "D"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 0,
+    "took 2": 0,
+    "neither": 0
+   }
+  },
+  "2": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.3846,
+   "agrees with 4": 0.3846,
+   "on the pair's agreed values": {
+    "values": 169,
+    "differs": 104,
+    "differs_by_kind": {
+     "cell": 104
+    },
+    "first": [
+     {
+      "id": "cell:r1c1",
+      "extra": ".",
+      "pair": "M"
+     },
+     {
+      "id": "cell:r1c2",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r1c3",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c5",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c8",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r1c9",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c10",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c11",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c1",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r2c2",
+      "extra": ".",
+      "pair": "B"
+     },
+     {
+      "id": "cell:r2c3",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r2c4",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c5",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c7",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": ".",
+      "pair": "U"
+     },
+     {
+      "id": "cell:r2c9",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c10",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r2c11",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c1",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r3c2",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c3",
+      "extra": ".",
+      "pair": "M"
+     },
+     {
+      "id": "cell:r3c4",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r3c6",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r3c7",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r3c8",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r3c9",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c10",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r3c11",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r4c1",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r4c2",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r4c3",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r4c5",
+      "extra": ".",
+      "pair": "S"
+     },
+     {
+      "id": "cell:r4c6",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r4c7",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r4c9",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r4c10",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r4c11",
+      "extra": ".",
+      "pair": "D"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 0,
+    "took 2": 0,
+    "neither": 0
+   }
+  }
+ }
 }

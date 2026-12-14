@@ -23,74 +23,27 @@
     "1925-12-18",
     "1925-12-19"
    ],
-   "candidates": [
-    {
-     "issue": "1925-12-13",
-     "page": "s0-L000",
-     "scan": "herald-tribune-1925-12-13",
-     "source": "scan",
-     "leaf": 0,
-     "folio": null,
-     "box": [
-      518,
-      3646,
-      2510,
-      4262
-     ],
-     "by": "grid finder",
-     "key": "s0-L000-g1",
-     "copy_of": "s0-L000-g1",
-     "window_at": [
-      1,
-      1
-     ],
-     "mismatches": 21,
-     "title": "Solutions to Last Week's Puzzles",
-     "answers": {
-      "quote": "Solutions to Last Week's Puzzles",
-      "title": "",
-      "folio": null
-     },
-     "relation": "next issue",
-     "era": 0,
-     "distance": 1,
-     "pointer": false,
-     "title_match": false,
-     "rank": [
-      0,
-      1,
-      1,
-      1,
-      21
-     ]
-    }
-   ],
-   "decision": "paired",
    "paired": {
-    "issue": "1925-12-13",
-    "source": "scan",
-    "scan": "herald-tribune-1925-12-13",
+    "issue": "1925-12-14",
+    "source": "ia",
+    "scan": "herald-tribune-1925-12-14",
     "leaf": 0,
-    "page": "s0-L000",
     "box": [
-     518,
-     3646,
-     2510,
-     4262
+     4324,
+     2297,
+     4909,
+     2879
     ],
-    "by": "grid finder",
-    "key": "s0-L000-g1",
-    "mismatches": 21,
-    "relation": "next issue",
-    "pointer": false,
-    "title_match": false
+    "how": "said which key this is (a pin) by Claude (the Tribune Dec 1925 run), at the PM's request after the blitz reviewer's review of heraldtribune #2: 2026-12-14: 12-12's key is on Monday 12-14, 'Solution of Saturday's Puzzle', 13x13 (right column, above Situations Wanted); the grid finder missed it, and pair took Sunday 12-13's 'Solutions to Last Week's Puzzles' box (21 mismatches). Box checked by eye on the page",
+    "pinned": true
    },
-   "carried": "a folder already worked on: its pairing of 2026-12-14T20:12:42Z stands (not paired again)"
+   "decision": "pinned",
+   "pinned_over": "a folder already worked on: its pairing of 2026-12-14T22:49:20Z (paired) gives way to the pin"
   }
  ],
  "counts": {
-  "paired": 1,
-  "pinned": 0,
+  "paired": 0,
+  "pinned": 1,
   "unsolved": 0,
   "choose": 0,
   "none": 0

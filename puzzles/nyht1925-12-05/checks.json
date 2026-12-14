@@ -2,19 +2,19 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-14T20:21:37Z",
+ "made": "2026-12-14T23:55:57Z",
  "inputs": {
-  "readings/1.xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de",
-  "readings/2.xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de",
-  "compare.json": "sha256:6729330c7caa9bf98cebe5be121954be1f1a595403e51ffbb77fcf78b4226308",
+  "readings/3.xd": "sha256:6d8686e078f5f791b50edc26db05f30d3be4627ea13c05cac882b230487055ad",
+  "readings/4.xd": "sha256:6d8686e078f5f791b50edc26db05f30d3be4627ea13c05cac882b230487055ad",
+  "compare.json": "sha256:8a749e50b1651973e957aa47d78b7ca80a71c6d2dbb1fad723d134d9c9912c5e",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:8a6ced147dd7b49248c644091ad28eb7c46a0e7ebb5c84dbb47492827806745f",
-  "trace.json": "sha256:dd3198788ef1a9172292e66a23c2c68c25344a3e4116bdfee27adfa5cf7ba952"
+  "puzzle.json#pages": "sha256:dc3e57b4fbb1a7a49dd621d55e5c267e0dbc67ef79ae3f31bda0913f6450a9ab",
+  "trace.json": "sha256:bac0673aef29de7b41777c3164e3ede823b0389880e746f61ea789040c51e863"
  },
- "of": "the merge of readings 1 and 2 with the calls",
- "passed": 5,
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 7,
  "failed": 1,
- "skipped": 3,
+ "skipped": 1,
  "checks": [
   {
    "code": "grid-rectangular",
@@ -28,8 +28,8 @@
   },
   {
    "code": "squares-known",
-   "ok": null,
-   "says": "skipped: no printed solution (every letter square is '.')"
+   "ok": true,
+   "says": "every letter square read"
   },
   {
    "code": "labels-match",
@@ -53,8 +53,8 @@
   },
   {
    "code": "answers-fit",
-   "ok": null,
-   "says": "skipped: no printed solution"
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
   },
   {
    "code": "sets-named",
@@ -63,14 +63,14 @@
   }
  ],
  "readings_fail": {
-  "1": [
+  "3": [
    {
     "code": "headers-present",
     "ok": false,
     "says": "no Title"
    }
   ],
-  "2": [
+  "4": [
    {
     "code": "headers-present",
     "ok": false,

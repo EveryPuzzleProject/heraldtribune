@@ -23,58 +23,29 @@
     "1925-12-11",
     "1925-12-12"
    ],
-   "candidates": [
-    {
-     "issue": "1925-12-08",
-     "page": "s0-L000",
-     "scan": "herald-tribune-1925-12-08",
-     "source": "scan",
-     "leaf": 0,
-     "folio": null,
-     "box": [
-      4271,
-      2643,
-      4826,
-      3197
-     ],
-     "by": "grid finder",
-     "key": "s0-L000-g2",
-     "copy_of": "s0-L000-g2",
-     "window_at": [
-      1,
-      1
-     ],
-     "mismatches": 12,
-     "title": "Solution of Yesterday's Puzzle",
-     "answers": {
-      "quote": "Solution of Yesterday's",
-      "title": "Daily Cross-Word Puzzle"
-     },
-     "relation": "later issue",
-     "era": 0,
-     "distance": 3,
-     "pointer": false,
-     "title_match": true,
-     "rank": [
-      0,
-      3,
-      1,
-      0,
-      12
-     ]
-    }
-   ],
-   "decision": "choose",
-   "level": 3,
-   "conflict": "the key 1925-12-08/s0-L000-g2 fits 3 puzzles equally: nyht1925-12-04, nyht1925-12-05, nyht1925-12-07",
-   "carried": "a folder already worked on: its pairing of 2026-12-14T20:12:42Z stands (not paired again)"
+   "paired": {
+    "issue": "1925-12-07",
+    "source": "ia",
+    "scan": "herald-tribune-1925-12-07",
+    "leaf": 0,
+    "box": [
+     4290,
+     2198,
+     4862,
+     2786
+    ],
+    "how": "said which key this is (a pin) by Claude (the Tribune Dec 1925 run), at the PM's request after the blitz reviewer's review of heraldtribune #2: 2026-12-14: 12-05 (11x11) has its key on Monday 12-07, 'Solution of Saturday's Puzzle', 11x11 (right column, above Situations Wanted); the grid finder missed it, and pairing offered a 13x13 key. Box checked by eye on the page",
+    "pinned": true
+   },
+   "decision": "pinned",
+   "pinned_over": "a folder already worked on: its pairing of 2026-12-14T22:49:20Z (choose) gives way to the pin"
   }
  ],
  "counts": {
   "paired": 0,
-  "pinned": 0,
+  "pinned": 1,
   "unsolved": 0,
-  "choose": 1,
+  "choose": 0,
   "none": 0
  },
  "inputs": {

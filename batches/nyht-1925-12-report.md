@@ -31,13 +31,13 @@ or `counted`.
 | nyht1925-12-02 | held | none | no key fits (nearest: 12-05's key, read 13x6, 9 off) |
 | nyht1925-12-03 | held | none | no key fits (nearest: 12-05's key, read 13x6, 12 off) |
 | nyht1925-12-04 | waiting | **pinned** to 12-05's key (rules/pins.tsv) | read again on the pinned key (readings 3 and 4 replace 1 and 2): 237 of 237 values agree, grid filled; the Feature decision only |
-| nyht1925-12-05 | waiting, **unsolved** | **wrong** (13x13); its key, on 12-07, is in rules/pins.tsv but **the pin did not reach it** | 11x11 puzzle; see kind 3, below |
+| nyht1925-12-05 | waiting | **pinned** to Monday 12-07's 11x11 key (rules/pins.tsv) | read again on the pinned key (readings 3 and 4 replace 1 and 2): 169 of 169 values agree, grid filled; the Feature decision only |
 | nyht1925-12-07 | waiting | 12-08, fits | Feature; A26 "Brittania" misprint call |
 | nyht1925-12-08 | held | none | 16x16; no key fits (nearest: 12-08's own 13x13 answer grid, 38 off) |
 | nyht1925-12-09 | held | none | 15x15; no key fits (nearest: 12-15's key, read 13x12, 35 off) |
 | nyht1925-12-10 | held | none | 15x15; no key fits (nearest: 12-15's key, read 13x12, 35 off) |
 | nyht1925-12-11 | held | none | 15x15; no key fits (nearest: 12-15's key, read 13x12, 34 off) |
-| nyht1925-12-12 | waiting, **unsolved** | **wrong** (Sunday 12-13's solutions box); its key, on Monday 12-14, is in rules/pins.tsv but **the pin did not reach it** | see kind 3, below |
+| nyht1925-12-12 | waiting | **pinned** to Monday 12-14's 13x13 key (rules/pins.tsv) | read again on the pinned key (readings 3 and 4 replace 1 and 2): 237 of 237 values agree, grid filled; the Feature decision only |
 | nyht1925-12-14 | waiting | 12-15, fits | Feature; D8 has no recorded box (trace) |
 | nyht1925-12-15 | waiting | 12-16, fits | the Feature decision only |
 | nyht1925-12-16 | held | none | no key fits (nearest: 12-16's own answer grid, read 13x8, 25 off) |
@@ -69,7 +69,9 @@ or `counted`.
    - **A recording gap:** count leaves a puzzle folder alone once it is past `located`. So the 6 waiting puzzles
      among the 16 (12-05, 07, 12, 15, 19, 22) still name the agent label in `puzzle.json` → `located_by`. The
      owner's decision is in decisions.jsonl and count.json but not in their folders. The 10 held ones were
-     rewritten. A blitz fix is needed for this, which is outside this lane.
+     rewritten. A blitz fix is needed for this, which is outside this lane. blitz #226 (the pair fix) did not cover
+     it: count writes `located_by.link_confirmed`, a different code path from pair, and all six still name the agent
+     label after #226.
    - The ship gate doesn't look at who confirmed a link: decide holds only on `located_by.held`.
 2. **Harvest, grid finder: the small filled key grid is missed or cut short.** 16 of 27 daily pages have no
    "Solution of Yesterday's Puzzle" grid listed (the mappers logged each as "grid missed"). Several others are boxed
@@ -79,7 +81,7 @@ or `counted`.
    pattern, and 12-04 was offered 12-08's key (12-07's). After the count was re-run it was paired to that key
    outright, where before the choice was left open. 12-12 was paired to Sunday 12-13's solutions box (21
    mismatches, at the limit). 12-05 (11x11) was offered a 13x13 key. All six readers saw the key was wrong and left
-   the grid unsolved. **These three now settle as `unsolved` and wait only on the header**, so the owner's yes on the
+   the grid unsolved. **These three then settled as `unsolved` and waited only on the header**, so the owner's yes on the
    Feature would leave them ready with no answers, although their keys are printed.
    - **Pins (after review):** each right key was found and its box checked by eye on the page, then written to
      rules/pins.tsv: 12-04 → 12-05's 13x13 "Solution of Yesterday's Puzzle" (the finder had boxed its left half
@@ -91,11 +93,14 @@ or `counted`.
      only `located` puzzles, so these two were prepared and collected with `blitz puzzle read` / `collect
      --supersedes`, then compare, trace, checks and decide.) The two reads used 95,102 and 98,556 tokens, by the
      subagents' own counts; the transcript measure the drive uses wasn't run for them.
-   - **12-05's and 12-12's pins did not reach their folders.** Re-counting them for the confirmed links gave their
-     count.json records `kept` ("a folder already worked on"). Pair skips those records, carries the old pairing
-     forward and never applies the pin. 12-04's count.json was not rewritten, so its pin went through. This is a
-     blitz gap in pair, outside this lane. Until it is fixed, or the two are held some other way, they could still
-     ship unsolved on the Feature decision.
+   - **12-05's and 12-12's pins first did not reach their folders.** Re-counting them for the confirmed links had
+     marked their count.json records `kept`, and pair skipped those. blitz #226 fixed this: a pin now reaches such a
+     folder, and a puzzle read on another key than its pin is held "read on another key: … read again" until it is
+     re-read. Pair was re-run, both took their pins and the hold, and the drive listed their re-reads itself. Four
+     Opus reads (readings 3 and 4 for each) cost $3.67 and 5.9M tokens by the drive's measure. 12-05 agrees on 169 of
+     169 values and 12-12 on 237 of 237. Both grids are filled, the holds lifted, and both wait only on the Feature
+     decision.
+   - All three wrong-key puzzles are now solved on their printed keys.
 4. **Scans end on 1925-12-31.** Only 12-31's key prints in January 1926, which isn't saved. (An earlier version of
    this report put 12-25 to 12-30 here too. A daily's key is the next issue's "Solution of Yesterday's Puzzle", so
    theirs are in the scans: 12-30 is paired, and the other four are grid-finder misses, kind 2.)
