@@ -1,0 +1,18 @@
+{
+ "reading": 4,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:544e232351cc2c0abd8ae57572c71ae123635b7fccd36b460336eb6212494527",
+  "s2-leaf0000": "sha256:0a61cec054477302d12280150dc51e13a1204a4f403dc11bda9d83c39ab7451c"
+ },
+ "tokens": 98556,
+ "seconds": 84.0,
+ "made": "2026-12-14T23:00:57Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:543d0c6fba53d8399f990d83d0a01bda0ead44283699ad5107b398097db2a1a0",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 13x13 (13 across by 13 down), 32 across and 32 down slots.\n\n- Puzzle: New York Herald Tribune, Friday, December 4, 1925, page 39, \"Daily Cross-Word Puzzle\", By Walter E. Reynolds. No puzzle title of its own; \"Daily Cross-Word Puzzle\" is the boxed feature head, written as Feature.\n- Under the feature head (not transcribed as headers): \"Ruth von Phul, Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of Five Minutes\", and an editor's paragraph about unkeyed letters.\n- Solution: the \"Solution of Yesterday's Puzzle\" grid on s2-leaf0000 (Saturday, December 5, 1925), the one outlined there. Its black-square pattern matches this puzzle's grid square for square, and its words fit the clues (BROODS / Muses, POISON / Venom).\n- No circled or shaded letter squares; no rebus squares. Every grid word has a printed clue.\n- Clues printed in two columns, the Down list continuing into the next column under the grid area (D37-D56). A7 \"Venom\" and D9 \"Not out\" print without a final period; A48 ends in \"(abbr.)\" with no period. A23 and A43 are both \"Fall in drops.\" as printed.\n- Nothing unreadable.\n\nSELF-CHECK: script over out.xd's grid: 32 across + 32 down slots, numbering matches every printed clue number (no missing or extra), every answer is taken from its slot so lengths match; all rows 13 wide.\n",
+ "supersedes": 2
+}
