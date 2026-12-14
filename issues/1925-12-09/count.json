@@ -1,0 +1,72 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-09",
+ "publication": "nyht",
+ "made": "2026-12-14T20:11:57Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:1d79ac870d76691ba32e2824ab86ea7ad2be987cc6e0d98df9108076e4121b25",
+  "map.json": "sha256:75b8a96d4858e4ad6396a5d709d977c3ac27454b8697c20abfe74c6b425282da",
+  "decisions.jsonl": "sha256:23bc5e85e70cda0de4f11a7929a7d89155f127625c80f1418efe43bd2e63cffb"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-09",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-09/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-09); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship. One named block, b28, holds only ads and half the solution grid, no clues.",
+    "numbers-fit: 55 of the grid's 60 clue numbers start OCR lines in the areas named (92%, at least 40%); 55 of the 62 numbers read are start squares of the grid (89%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline Charles F. Holtyson. Across clues start at the bottom of b21 (a tall block that also holds the Help Wanted Male column) with the second column in b26; Down clues in b21, second column split between b27 (clue lines not recognized by OCR) and the top of b28 (which then runs into Situations Wanted Male). No pointer to this puzzle's solution on the page; it would be the next day's 'Solution of Yesterday's Puzzle'.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Filled answer grid under 'Solution of Yesterday's Puzzle' below the clues, right column (about x 4250-4830, y 3000-3560); it answers the 1925-12-08 puzzle and is not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

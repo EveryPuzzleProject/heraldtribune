@@ -1,0 +1,100 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-16",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:42Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 300970,
+ "seconds": 13.8,
+ "usage": {
+  "input": 8,
+  "output": 1105,
+  "cache_read": 255321,
+  "cache_write": 44536
+ },
+ "dollars": 0.2959,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aeea7a804df680b2e.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:aced0e5cca7be10ddecbab882f37af8130c8fff0954a206db9775bb3d9033b7f"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25502,
+   "source": "sha256:ef97abd1835301630aa3f80cf928376143cb1432e33eb2226bf840426ebafedd"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b59",
+      "b61"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Across/Down clues under the grid (b59), with a short column to its right (b61). Solution presumably in the next day's 'Solution of Yesterday's Puzzle'; no pointer printed. A dark scan streak crosses the grid's top-left corner.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "66 of 312 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.902,
+     "share_valid": 0.841,
+     "says": "37 of the grid's 41 clue numbers start OCR lines in the areas named (90%, at least 40%); 37 of the 44 numbers read are start squares of the grid (84%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Solution of Yesterday's Puzzle",
+   "answers": {
+    "quote": "Solution of Yesterday's Puzzle",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "notes": "Grid box covers only the right part of the solution grid; its left columns fall outside the red box.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Classified page 35 with the weekday Daily Cross-Word Puzzle and yesterday's solution.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

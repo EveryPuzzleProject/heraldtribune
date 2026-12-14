@@ -1,0 +1,657 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-18",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-18",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:794f4f560e523449a7080d9381fe601e7ba17780c7bfa604460413c21135b60d",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-18",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    4940,
+    6170
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:4bb3f64cd26084b73e0f217923f792458c8a28c3eb75eee2cf5f3d09152dbfd3"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:2e047d1c196a79ad8d3d11d2053316255ff7f7db7f9484f27f13542cb189dc8d"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:0884ac4b4624eadc4cae9cd8577cd31e91fab1f0d884d1bc5c01d706682d70c5"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3681,
+      741,
+      4842,
+      1892
+     ],
+     "quad": [
+      [
+       3696.1,
+       740.6
+      ],
+      [
+       4841.7,
+       748.0
+      ],
+      [
+       4821.9,
+       1891.9
+      ],
+      [
+       3681.4,
+       1888.8
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "......#......",
+      "......#......",
+      "......#......",
+      "...#.....#...",
+      "....#...#....",
+      ".....#.......",
+      "###.......###",
+      ".....#.......",
+      "....#...#....",
+      "...#.....#...",
+      "......#......",
+      "......_......",
+      "............."
+     ],
+     "pitch": 78.8,
+     "from": "layout"
+    }
+   ],
+   "lines": 1887,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      25,
+      81,
+      2665,
+      6145
+     ],
+     "clue_lines": 24,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      10,
+      12,
+      14,
+      21,
+      22,
+      45,
+      46,
+      100,
+      143,
+      162,
+      580,
+      802,
+      815,
+      872,
+      942
+     ],
+     "first": "NEW YORK HERALD TRIBUNE, FRIL",
+     "n": 831
+    },
+    {
+     "id": "b2",
+     "box": [
+      28,
+      5355,
+      592,
+      6145
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "tites avb",
+     "n": 44
+    },
+    {
+     "id": "b3",
+     "box": [
+      323,
+      413,
+      635,
+      443
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      26
+     ],
+     "first": "26 minutes Manhat-",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      1467,
+      6011,
+      1596,
+      6058
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "(3).",
+     "n": 2
+    },
+    {
+     "id": "b5",
+     "box": [
+      1133,
+      6078,
+      1192,
+      6103
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "m4",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      1834,
+      3644,
+      2430,
+      4586
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      12
+     ],
+     "first": "Automobiles",
+     "n": 34
+    },
+    {
+     "id": "b7",
+     "box": [
+      1822,
+      4554,
+      2425,
+      6113
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OTHER",
+     "n": 74
+    },
+    {
+     "id": "b8",
+     "box": [
+      1834,
+      4556,
+      2019,
+      4590
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CADILLACS",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      1887,
+      4952,
+      2015,
+      4981
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Rochelle.",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      1609,
+      6049,
+      1710,
+      6080
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "owher;",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      2272,
+      87,
+      3671,
+      4904
+     ],
+     "clue_lines": 6,
+     "heading": null,
+     "numbers": [
+      20,
+      25,
+      67,
+      75,
+      100,
+      288
+     ],
+     "first": "IBUNE, FRIDAY, DECEMBER 18, 1925",
+     "n": 162
+    },
+    {
+     "id": "b12",
+     "box": [
+      2010,
+      2967,
+      2272,
+      3009
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Public Notices",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      2272,
+      4007,
+      2309,
+      4042
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "P.",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      2158,
+      5959,
+      2214,
+      5983
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "l1ke",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      2474,
+      527,
+      2769,
+      562
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DODGE BROTHER",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      2679,
+      614,
+      2861,
+      648
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "USED CARS",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      2470,
+      698,
+      3066,
+      1041
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The purchar",
+     "n": 10
+    },
+    {
+     "id": "b18",
+     "box": [
+      2497,
+      1111,
+      3026,
+      1437
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      172
+     ],
+     "first": "BISHOP MORMIK & ISHOP",
+     "n": 7
+    },
+    {
+     "id": "b19",
+     "box": [
+      2422,
+      1689,
+      3054,
+      6105
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      25,
+      280,
+      784
+     ],
+     "first": "FLINT 55 RO",
+     "n": 225
+    },
+    {
+     "id": "b20",
+     "box": [
+      2599,
+      2547,
+      2796,
+      2577
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "reconditioned",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      2315,
+      4660,
+      2429,
+      4694
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CARS",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      3019,
+      1922,
+      4258,
+      6108
+     ],
+     "clue_lines": 42,
+     "heading": "ACROS",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      36,
+      41,
+      43,
+      44,
+      46,
+      48,
+      49,
+      50,
+      51,
+      89
+     ],
+     "first": "ACROSS",
+     "n": 241
+    },
+    {
+     "id": "b23",
+     "box": [
+      2967,
+      2317,
+      3049,
+      2345
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Öpen",
+     "n": 1
+    },
+    {
+     "id": "b24",
+     "box": [
+      2817,
+      2550,
+      2871,
+      2575
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "by",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      2886,
+      2550,
+      3056,
+      2579
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Locomoblle",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      2874,
+      3188,
+      2986,
+      3217
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Carries",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      3039,
+      4978,
+      3299,
+      5013
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "STENOGRAPHER",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      3147,
+      5008,
+      3513,
+      5256
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "and office trL",
+     "n": 6
+    },
+    {
+     "id": "b29",
+     "box": [
+      3013,
+      6136,
+      3044,
+      6164
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4i",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      3681,
+      227,
+      4880,
+      700
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 7
+    },
+    {
+     "id": "b31",
+     "box": [
+      4236,
+      1922,
+      4853,
+      6076
+     ],
+     "clue_lines": 12,
+     "heading": null,
+     "numbers": [
+      26,
+      27,
+      29,
+      31,
+      33,
+      37,
+      38,
+      41,
+      42,
+      45,
+      80,
+      85
+     ],
+     "first": "26 Physicians.",
+     "n": 180
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solution of Yesterday's",
+     "line": "Solution of Yesterday's Puzzle",
+     "box": [
+      4330,
+      2216,
+      4795,
+      2258
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

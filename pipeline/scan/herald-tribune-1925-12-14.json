@@ -1,0 +1,145 @@
+{
+ "scan:herald-tribune-1925-12-14/0000": {
+  "image": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {},
+   "made": "2026-12-14T19:56:28+00:00",
+   "output": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T19:56:28+00:00",
+   "output": "sha256:840128e6d7191066ad6bb8ab04b2bfb339e049024725b82f2adf2892e7322664",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/11"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T19:56:56+00:00",
+   "output": "sha256:d9c6b483349b5cf2ebfcfbae0e5b1d10aa6337e126dc1030927576d63e022231",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:herald-tribune-1925-12-14/0000#fit-0f19438b009bdec0": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:06ecc3e4b980151cc88dc14c273adab54a461292c7e1f8de2f15cbf67cd0d45c",
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T20:06:25+00:00",
+   "output": "sha256:df9cb838f858593488a27fd6e7a8dd658364a4cf16843c821138862421ccd758",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-14/0000#fit-1daf6b09a7ae9e62": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:cc396803e5e0e447aa169baa20bb72653b94457fa0893dbbe1e573c2414fade9",
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T20:06:25+00:00",
+   "output": "sha256:f9541ad4017fd73d8670e1ad60e7d6a2b1b4ca09e958237d3b2a03a8d99f3085",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-14/0000#fit-2457ce8add595a87": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:581e61c090f3ac8ba2dd4f811485306ce57698134976d7e0ef532189e233640e",
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T20:06:25+00:00",
+   "output": "sha256:7cdabd1d21053c3afbcbcf9773fd91383a7e799df4276e86ed2ec70becc3d170",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-14/0000#fit-82369fd7b382f251": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:b630674acf47ca36255f65bff2c0378f543239d2f928f0bacf390b53658aa589",
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T20:06:25+00:00",
+   "output": "sha256:b62bea452c8b8319d4bf4c1131850834b4765f086e87798acc4f8a56dbb6a9c5",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-14/0000#fit-86a83d5cbfbe3c9f": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:1b524954cd50936355f0b43f9a1efd25977a192efdefa2b9fec210de79b922bb",
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T20:06:24+00:00",
+   "output": "sha256:0ac1dfcd51d1518ba68315640f82d496d4deda3a6b2c2dae7ae588bc81ab101a",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:herald-tribune-1925-12-14/0000#fit-8977e97d8d94e6de": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:d0e321a10ac40433a53f429256eeed1f10ef2cae244ed47e431704f4154b444b",
+    "image": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+   },
+   "made": "2026-12-14T20:06:24+00:00",
+   "output": "sha256:195d568b7e9ec50cea0058f3ae2864b7b8910a33e7e6fa47e4e5f4f765b9ef19",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

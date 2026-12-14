@@ -1,0 +1,76 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1925-12-25",
+ "made": "2026-12-14T20:12:42Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-25",
+   "title": "Daily Cross-Word Puzzle",
+   "size": "15x15",
+   "rule": [
+    "later issue"
+   ],
+   "window": [
+    "1925-12-25",
+    "1925-12-26",
+    "1925-12-27",
+    "1925-12-28",
+    "1925-12-29",
+    "1925-12-30",
+    "1925-12-31"
+   ],
+   "candidates": [],
+   "decision": "none",
+   "nearest": {
+    "issue": "1925-12-31",
+    "scan": "herald-tribune-1925-12-31",
+    "leaf": 0,
+    "box": [
+     4342,
+     2410,
+     4907,
+     2965
+    ],
+    "key": "s0-L000-g2",
+    "title": "Solution of Yesterday's Puzzle",
+    "title_match": true,
+    "key_size": "13x13",
+    "grid_size": "15x15",
+    "mismatches": 63,
+    "off": 4,
+    "from": "answer-layout"
+   },
+   "not_saved": [
+    "1926-01-01"
+   ]
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "unsolved": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1925-12-25/count.json": "sha256:db9a1ca4de3a4c654586982b8dbae03b20b21e4859db40de38d03ce01b20bd8c",
+  "1925-12-26/count.json": "sha256:596acac311db2319ba184e763750875f3178902c5ec428782109858971ac4c9f",
+  "1925-12-27/count.json": "sha256:e3dcff9b27d1f857615e942afe54a40236b8042843a8844c6fa5d527172bda20",
+  "1925-12-28/count.json": "sha256:ae899e206c18e8cd870e5ce5c30d0e9bf1fe24fcd58708ec2869c25f74cedbaf",
+  "1925-12-29/count.json": "sha256:38fd7e1462afee220567a8fb15a596ee284775feb7dc581199c9fd14eb3921a8",
+  "1925-12-30/count.json": "sha256:862f369b7a83ca19864ce089044a316128631024e46804d5712a62e2094812a2",
+  "1925-12-31/count.json": "sha256:1dde7c03ac1f5f8f301bc86eb04297285a5955dfe8e73b91aecc750fe4c2c6d0",
+  "1925-12-25/pages.json": "sha256:65e8ae1e8f7bc8b69d96d8a21aa00ecd616b66a647840be9d1453c481ff81fd4",
+  "1925-12-26/pages.json": "sha256:67e9f639b2f1e8195989f0931f7f0b7db7049690e63a5d668e82bf61a521ce9e",
+  "1925-12-27/pages.json": "sha256:dfc4b31316740ea30e0b26a232b0ce08aa822f29d330f2e22c8d0ed95824157d",
+  "1925-12-28/pages.json": "sha256:8d80601368bca3942254ecae16bc6068d3aa029e93a28943ce850331108d4676",
+  "1925-12-29/pages.json": "sha256:ba62b819225f02d90b20407e1f0a92366694c8cfc0f78cd6e5ca7777074267f2",
+  "1925-12-30/pages.json": "sha256:c9bb216a8f73e385b857d70bfdd3469794ace037eaacf2c94845b6e1fddfd520",
+  "1925-12-31/pages.json": "sha256:034f8c8dc4685f7677d8e7abb7afb1ebd6135c9a90a0106e347174e5ef969d08",
+  "rules/harvest.json": "sha256:4837fb952fb5216c3634154334979405ebf64d9a17bfcf9db2c2d3df45df8a5e",
+  "rules/pins.tsv": "none"
+ }
+}

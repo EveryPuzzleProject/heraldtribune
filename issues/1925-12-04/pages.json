@@ -1,0 +1,1195 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-04",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:23Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-04",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:c889a610a753bb5a95460d9daa903bd8bf5cb8d6c2eca9446507ec55fa84aa06",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-04",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    4953,
+    6243
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:544e232351cc2c0abd8ae57572c71ae123635b7fccd36b460336eb6212494527"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:c95847f6b6356d70f1e25cb08ae8345933dc432619b55835d4fadbb47a1d9574"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:56f1d7219b40be2f4a6f92cc2e76a47e1742fad54bed09ee7a256384ceebbdc0"
+    },
+    "answer-layout": {
+     "version": "layout/11",
+     "output": "sha256:56f1d7219b40be2f4a6f92cc2e76a47e1742fad54bed09ee7a256384ceebbdc0"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3667,
+      844,
+      4817,
+      2002
+     ],
+     "quad": [
+      [
+       3676.8,
+       843.6
+      ],
+      [
+       4816.9,
+       861.6
+      ],
+      [
+       4804.4,
+       2001.5
+      ],
+      [
+       3666.6,
+       1991.5
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "......#......",
+      "......#......",
+      "...#.....#...",
+      "..#.......#..",
+      "....#...#....",
+      "......#......",
+      "##...###...##",
+      "......#......",
+      "....#...#....",
+      "..#.......#..",
+      "...#.....#...",
+      "......#......",
+      "......#......"
+     ],
+     "pitch": 79.7,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      4258,
+      2337,
+      4647,
+      2677
+     ],
+     "quad": [
+      [
+       4266.7,
+       2339.6
+      ],
+      [
+       4644.7,
+       2337.3
+      ],
+      [
+       4646.6,
+       2676.8
+      ],
+      [
+       4257.8,
+       2677.2
+      ]
+     ],
+     "rows": 8,
+     "cols": 9,
+     "filled": true,
+     "cells": [
+      ".......#.",
+      ".#......#",
+      ".........",
+      "...#.....",
+      ".........",
+      ".....#...",
+      "#........",
+      ".......#."
+     ],
+     "pitch": 44.2,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 2041,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      142,
+      163,
+      536,
+      338
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Real Estate for Rent",
+     "n": 3
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      268,
+      28,
+      394
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "D.",
+     "n": 4
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      466,
+      38,
+      768
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ed",
+     "n": 9
+    },
+    {
+     "id": "b4",
+     "box": [
+      115,
+      530,
+      528,
+      688
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Beokman 2525.",
+     "n": 4
+    },
+    {
+     "id": "b5",
+     "box": [
+      84,
+      761,
+      279,
+      819
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "yeysy Hi 9333.",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      0,
+      855,
+      33,
+      970
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "'a.",
+     "n": 3
+    },
+    {
+     "id": "b7",
+     "box": [
+      79,
+      901,
+      627,
+      5075
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      2,
+      17,
+      116
+     ],
+     "first": "For detaiis Apt. , 5 A-B",
+     "n": 141
+    },
+    {
+     "id": "b8",
+     "box": [
+      0,
+      1150,
+      33,
+      1477
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "t.",
+     "n": 11
+    },
+    {
+     "id": "b9",
+     "box": [
+      0,
+      1735,
+      28,
+      1832
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "6.",
+     "n": 3
+    },
+    {
+     "id": "b10",
+     "box": [
+      0,
+      2049,
+      33,
+      2205
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1.",
+     "n": 5
+    },
+    {
+     "id": "b11",
+     "box": [
+      0,
+      2290,
+      35,
+      2487
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Le.",
+     "n": 3
+    },
+    {
+     "id": "b12",
+     "box": [
+      0,
+      2566,
+      40,
+      2710
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": ").",
+     "n": 3
+    },
+    {
+     "id": "b13",
+     "box": [
+      0,
+      2839,
+      35,
+      2875
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "d.",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      0,
+      2985,
+      37,
+      3100
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "7",
+     "n": 4
+    },
+    {
+     "id": "b15",
+     "box": [
+      0,
+      3192,
+      35,
+      3369
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "12",
+     "n": 5
+    },
+    {
+     "id": "b16",
+     "box": [
+      0,
+      3427,
+      40,
+      3485
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "iis",
+     "n": 2
+    },
+    {
+     "id": "b17",
+     "box": [
+      0,
+      3547,
+      40,
+      3619
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "00.",
+     "n": 2
+    },
+    {
+     "id": "b18",
+     "box": [
+      0,
+      3682,
+      42,
+      3780
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "es",
+     "n": 3
+    },
+    {
+     "id": "b19",
+     "box": [
+      0,
+      3865,
+      47,
+      3942
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hr,",
+     "n": 2
+    },
+    {
+     "id": "b20",
+     "box": [
+      0,
+      4027,
+      45,
+      4059
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1e0,",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      0,
+      4136,
+      48,
+      4321
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "el-",
+     "n": 8
+    },
+    {
+     "id": "b22",
+     "box": [
+      0,
+      4418,
+      53,
+      4747
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "st.",
+     "n": 8
+    },
+    {
+     "id": "b23",
+     "box": [
+      0,
+      5067,
+      53,
+      5162
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "01",
+     "n": 2
+    },
+    {
+     "id": "b24",
+     "box": [
+      90,
+      5130,
+      628,
+      5998
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      7,
+      20
+     ],
+     "first": "facieus floor,",
+     "n": 54
+    },
+    {
+     "id": "b25",
+     "box": [
+      0,
+      5218,
+      55,
+      5349
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hie",
+     "n": 3
+    },
+    {
+     "id": "b26",
+     "box": [
+      0,
+      5412,
+      65,
+      5790
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Ibie",
+     "n": 13
+    },
+    {
+     "id": "b27",
+     "box": [
+      152,
+      5576,
+      198,
+      5611
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "317",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      0,
+      5845,
+      62,
+      6032
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "tiat.",
+     "n": 5
+    },
+    {
+     "id": "b29",
+     "box": [
+      164,
+      6083,
+      306,
+      6145
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Telcpone",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      247,
+      421,
+      623,
+      467
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "several offices and uffice",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      297,
+      6064,
+      542,
+      6142
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "rent $1,800.",
+     "n": 4
+    },
+    {
+     "id": "b32",
+     "box": [
+      539,
+      6067,
+      588,
+      6111
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Ap-",
+     "n": 2
+    },
+    {
+     "id": "b33",
+     "box": [
+      627,
+      177,
+      1235,
+      2504
+     ],
+     "clue_lines": 6,
+     "heading": null,
+     "numbers": [
+      4,
+      116,
+      231,
+      270,
+      872
+     ],
+     "first": "Apartments for Rent",
+     "n": 86
+    },
+    {
+     "id": "b34",
+     "box": [
+      622,
+      2567,
+      1237,
+      6161
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      2,
+      14,
+      45,
+      143,
+      302
+     ],
+     "first": "JAMAICA, 35 170th at, Fl00r,",
+     "n": 161
+    },
+    {
+     "id": "b35",
+     "box": [
+      1235,
+      185,
+      1845,
+      6146
+     ],
+     "clue_lines": 7,
+     "heading": null,
+     "numbers": [
+      0,
+      30,
+      80,
+      124,
+      128
+     ],
+     "first": "Announcements",
+     "n": 284
+    },
+    {
+     "id": "b36",
+     "box": [
+      1078,
+      2562,
+      1230,
+      2618
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "β roons,",
+     "n": 2
+    },
+    {
+     "id": "b37",
+     "box": [
+      1845,
+      187,
+      2445,
+      2630
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      149
+     ],
+     "first": "Automobiles",
+     "n": 113
+    },
+    {
+     "id": "b38",
+     "box": [
+      1852,
+      2654,
+      2293,
+      2797
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Garages",
+     "n": 3
+    },
+    {
+     "id": "b39",
+     "box": [
+      1852,
+      2702,
+      2444,
+      3062
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      67,
+      100
+     ],
+     "first": "steel or",
+     "n": 13
+    },
+    {
+     "id": "b40",
+     "box": [
+      1855,
+      3150,
+      2248,
+      3179
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HIGH CLASS GIFT SHOP",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      1907,
+      3238,
+      2298,
+      3442
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Island at Great Neck.",
+     "n": 6
+    },
+    {
+     "id": "b42",
+     "box": [
+      1850,
+      3529,
+      2447,
+      4484
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      0
+     ],
+     "first": "LIVE ENGLISH FIRM of specialty spe-",
+     "n": 36
+    },
+    {
+     "id": "b43",
+     "box": [
+      1848,
+      4499,
+      2447,
+      6134
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      64
+     ],
+     "first": "per pound;",
+     "n": 72
+    },
+    {
+     "id": "b44",
+     "box": [
+      1852,
+      4562,
+      2234,
+      4589
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Osmon, Camp Wood. Texas.",
+     "n": 1
+    },
+    {
+     "id": "b45",
+     "box": [
+      1848,
+      5079,
+      2301,
+      5138
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Heights 4711.",
+     "n": 2
+    },
+    {
+     "id": "b46",
+     "box": [
+      2450,
+      97,
+      3047,
+      1959
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      21,
+      117,
+      762
+     ],
+     "first": "FRID",
+     "n": 58
+    },
+    {
+     "id": "b47",
+     "box": [
+      2278,
+      97,
+      2519,
+      143
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BUNE,",
+     "n": 1
+    },
+    {
+     "id": "b48",
+     "box": [
+      2457,
+      2129,
+      2963,
+      2595
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 16
+    },
+    {
+     "id": "b49",
+     "box": [
+      2459,
+      2824,
+      2963,
+      3449
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 17
+    },
+    {
+     "id": "b50",
+     "box": [
+      2646,
+      3038,
+      2739,
+      3066
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TYPE",
+     "n": 1
+    },
+    {
+     "id": "b51",
+     "box": [
+      2278,
+      3214,
+      2390,
+      3423
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "f Long",
+     "n": 5
+    },
+    {
+     "id": "b52",
+     "box": [
+      2445,
+      3544,
+      3047,
+      6143
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      300
+     ],
+     "first": "SALESWOMEN",
+     "n": 120
+    },
+    {
+     "id": "b53",
+     "box": [
+      3052,
+      104,
+      3646,
+      1687
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      887
+     ],
+     "first": "4,1925",
+     "n": 55
+    },
+    {
+     "id": "b54",
+     "box": [
+      3055,
+      1764,
+      3610,
+      2487
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      4
+     ],
+     "first": "SALESMEN.",
+     "n": 22
+    },
+    {
+     "id": "b55",
+     "box": [
+      3050,
+      2552,
+      3652,
+      6150
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      366
+     ],
+     "first": "SALESMEN (10), efficlent men to sell",
+     "n": 172
+    },
+    {
+     "id": "b56",
+     "box": [
+      2853,
+      3038,
+      2958,
+      3066
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "-",
+     "n": 1
+    },
+    {
+     "id": "b57",
+     "box": [
+      2770,
+      3039,
+      2828,
+      3065
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OF",
+     "n": 1
+    },
+    {
+     "id": "b58",
+     "box": [
+      3654,
+      241,
+      4836,
+      824
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 10
+    },
+    {
+     "id": "b59",
+     "box": [
+      3637,
+      2024,
+      4249,
+      6151
+     ],
+     "clue_lines": 49,
+     "heading": "ACROS",
+     "numbers": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      40,
+      41,
+      43,
+      44,
+      45,
+      48,
+      49,
+      51,
+      52,
+      53,
+      55,
+      57,
+      58,
+      82
+     ],
+     "first": "ACROSS",
+     "n": 222
+    },
+    {
+     "id": "b60",
+     "box": [
+      4259,
+      2020,
+      4776,
+      2314
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      37,
+      38,
+      39,
+      42,
+      46
+     ],
+     "first": "37 Seats without",
+     "n": 8
+    },
+    {
+     "id": "b61",
+     "box": [
+      3895,
+      2584,
+      4007,
+      2620
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "N",
+     "n": 1
+    },
+    {
+     "id": "b62",
+     "box": [
+      4259,
+      2676,
+      4819,
+      2899
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HASLOTHSUSOME",
+     "n": 5
+    },
+    {
+     "id": "b63",
+     "box": [
+      4252,
+      2954,
+      4848,
+      6155
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Situations Wanted Male",
+     "n": 163
+    },
+    {
+     "id": "b64",
+     "box": [
+      4553,
+      2027,
+      4787,
+      2199
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      47,
+      50,
+      52,
+      54,
+      56
+     ],
+     "first": "47 Snare.",
+     "n": 6
+    },
+    {
+     "id": "b65",
+     "box": [
+      4731,
+      110,
+      4801,
+      163
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "39",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solution of Yesterday's",
+     "line": "Solution of Yesterday's Puzzle",
+     "box": [
+      4316,
+      2273,
+      4776,
+      2314
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-19",
+ "publication": "nyht",
+ "issue": "1925-12-19",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-19",
+   "scan": "herald-tribune-1925-12-19",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3730,
+    720,
+    4875,
+    1874
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:e6937df69fa8): its quad's bounding box, grid s0-L000-g1 15x15",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-19",
+   "scan": "herald-tribune-1925-12-19",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3680,
+    1891,
+    4900,
+    6107
+   ],
+   "area_from": "OCR text blocks b22, b24, b25 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b22",
+    "b24",
+    "b25"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-21",
+   "scan": "herald-tribune-1925-12-21",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    4324,
+    2505,
+    4888,
+    3069
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:f8e5e4678848): 7 squares disagree with the puzzle's",
+   "how": "paired (pair/1): later issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:509dd0facab8e60af65c67aea9e0d8925447850ce459785357ea8f387d7bcbec",
+  "map_json": "sha256:43de5eaaa9d6175a1b802f2080afa952a1384dffdec33eb13c904191ad3b80fe",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-19/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-19); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+   "clues-text: 86 of 363 OCR lines start with a clue number"
+  ],
+  "link_confirmed": {
+   "by": "Claude (Tribune Dec 1925 run, an agent)",
+   "at": "2026-12-14T20:11:22Z"
+  },
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1925-12-19/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "located",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (clues-text: 86 of 363 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: herald-tribune-1925-12-21 leaf 0"
+  },
+  {
+   "at": "2026-12-14T20:11:58Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-19/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-19); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.; clues-text: 86 of 363 OCR lines start with a clue number); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:12:42Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: herald-tribune-1925-12-21 leaf 0"
+  }
+ ]
+}

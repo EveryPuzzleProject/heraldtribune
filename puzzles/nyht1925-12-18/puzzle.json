@@ -1,0 +1,113 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-18",
+ "publication": "nyht",
+ "issue": "1925-12-18",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-18",
+   "scan": "herald-tribune-1925-12-18",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3681,
+    741,
+    4842,
+    1892
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:0884ac4b4624): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-18",
+   "scan": "herald-tribune-1925-12-18",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3019,
+    1922,
+    4853,
+    6108
+   ],
+   "area_from": "OCR text blocks b22, b31 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b22",
+    "b31"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-19",
+   "scan": "herald-tribune-1925-12-19",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    4325,
+    2428,
+    4875,
+    2978
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:55e89d781c64): 8 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:cb4e1a1e926eb40bdad1ae6f70405401f38dfc73881b53c7fe4224b41c9cf9d2",
+  "map_json": "sha256:0f903162c5a820b9c13194bc99fa441121ec942d4acfbcf804c79126edfd1449",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1925-12-18/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "read",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: herald-tribune-1925-12-19 leaf 0"
+  },
+  {
+   "at": "2026-12-14T20:11:43Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T20:13:22Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  }
+ ]
+}

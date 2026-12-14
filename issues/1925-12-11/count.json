@@ -1,0 +1,72 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-11",
+ "publication": "nyht",
+ "made": "2026-12-14T20:11:57Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:95ddc2ea205c4991c161e34ca665aaf0b6eb203c6143e20d7439556b574ec747",
+  "map.json": "sha256:e520f3997b173eef575db194c1002e76a49885a69efe109132f9fea5a859f213",
+  "decisions.jsonl": "sha256:ffe950a208a8b1eefa4c9b1f8f289a3c07df9dff08a67362696e531506dd53a9"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-11",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-11/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-11); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "numbers-fit: 61 of the grid's 74 clue numbers start OCR lines in the areas named (82%, at least 40%); 61 of the 70 numbers read are start squares of the grid (87%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across/Down clues sit at the top of b37, which also runs on into Situations Wanted and Legal Notices ads below. The 'Solution of Yesterday's Puzzle' grid on this page answers the previous day's puzzle, not this one.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Filled answer grid 'Solution of Yesterday's Puzzle' (the previous day's Daily Cross-Word Puzzle) printed in the right column below the clues, at about x 3750-4900, y 3820-4600; not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

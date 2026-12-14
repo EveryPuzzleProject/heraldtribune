@@ -1,0 +1,128 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-13",
+ "publication": "nyht",
+ "made": "2026-12-14T20:05:49Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:fcbdb878929541891e332b45cd3218f101ba2146d78fc76577a124476759e031",
+  "map.json": "sha256:4cb84fa0f309eaab80eb0711b01eafbe136abb43b8a27e1e30d207ad96c6a55b"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-13",
+   "kind": "diagramless",
+   "in_scope": true,
+   "scope_why": "counted, held for shape",
+   "title": "WORDS WITHOUT MUSIC",
+   "grid": null,
+   "page": "s0-L000",
+   "twins": [],
+   "size": null,
+   "state": "held",
+   "held": [
+    "shape: printed with no grid (diagramless); counted, xd form decided later"
+   ],
+   "doubts": [],
+   "solution_pointer": {},
+   "notes": "By R. E. Thayer; solver draws the grid. OCR merged its Across/Down clues into b16 together with g3's clues (lower part of b16).",
+   "letter_grid": true
+  },
+  {
+   "pid": "nyht1925-12-13b",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "22x22",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Charles J. Schreiber, under the page heading 'Meeting Place of the Puzzle Makers'; no puzzle title printed. Across in b3, Down starts in b3 and continues in b9. Shares the page with g3.",
+   "letter_grid": true
+  },
+  {
+   "pid": "nyht1925-12-13c",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "",
+   "grid": "s0-L000-g3",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x11",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 49 of the grid's 49 clue numbers start OCR lines in the areas named (100%, at least 40%); 49 of the 60 numbers read are start squares of the grid (82%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Doris Nash Wortman; no puzzle title printed. Grid's right edge is at the scan's edge/gutter. Across starts in b17 and continues in b16 with Down; b16 also holds the clues of the gridless diagramless 'Words Without Music' below.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-13",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    518,
+    3646,
+    2510,
+    4262
+   ],
+   "rows": 15,
+   "cols": 49,
+   "filled": true,
+   "title": "Solutions to Last Week's Puzzles",
+   "answers": {
+    "quote": "Solutions to Last Week's Puzzles",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 3,
+  "by_kind": {
+   "crossword": 2,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 1,
+   "arrowword": 0
+  },
+  "in_scope": 3,
+  "letter_grid": 3,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 1,
+   "held": 1,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

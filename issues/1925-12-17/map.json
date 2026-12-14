@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-17",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:43Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 298831,
+ "seconds": 14.0,
+ "usage": {
+  "input": 8,
+  "output": 1055,
+  "cache_read": 253971,
+  "cache_write": 43797
+ },
+ "dollars": 0.2909,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a913a77855050d144.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:fffb49c1778711bfaac0b0ad3f7f23fd048fb176427efef24cbd0130837e6634"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25898,
+   "source": "sha256:26798887398b2a7cc54fd0cc6e18f1cccba0f9c7bfd4baebb9f34bcde35e165c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b34",
+      "b36"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across and Down clues in three columns under the grid (b34 holds the first two, b36 the third). The page also prints 'Solution of Yesterday's Puzzle' for the previous day's puzzle; this puzzle's solution would be in the next issue.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "85 of 420 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.933,
+     "share_valid": 0.897,
+     "says": "70 of the grid's 75 clue numbers start OCR lines in the areas named (93%, at least 40%); 70 of the 78 numbers read are start squares of the grid (89.7%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "The filled answer grid under 'Solution of Yesterday's Puzzle' (right column, below the clues, about x 3720-4870, y 3290-3870) is not in the grid list."
+  }
+ ],
+ "notes": "Classified page with the Daily Cross-Word Puzzle in the upper right and yesterday's solution below it.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 2,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

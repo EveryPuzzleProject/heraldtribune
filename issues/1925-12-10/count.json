@@ -1,0 +1,89 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-10",
+ "publication": "nyht",
+ "made": "2026-12-14T20:11:57Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:7c55ed7542343a36a545f80c97984fcaea75bf5b85d63039644c06f5eeb0b01c",
+  "map.json": "sha256:156dd896a0c20b3880031c0429fb8f046fae93b0bf0ff0ae03d4b3199edcd9ed",
+  "decisions.jsonl": "sha256:5abdee20bee5594097cb3041a027442d529cf04c54dfed7668b2e20c877b0b7a"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-10",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-10/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-10); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "numbers-fit: 63 of the grid's 70 clue numbers start OCR lines in the areas named (90%, at least 40%); 63 of the 71 numbers read are start squares of the grid (89%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline under the title (Reinier Petri Ostrander). b43 is one big block that also runs on into the Situations Wanted ads below the clues; the Across/Down clues are its top part, b44 is the right clue column.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g2",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-10",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    4277,
+    2346,
+    4647,
+    2604
+   ],
+   "rows": 7,
+   "cols": 10,
+   "filled": true,
+   "title": "Solution of Yesterday's Puzzle",
+   "answers": {
+    "quote": "Solution of Yesterday's",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

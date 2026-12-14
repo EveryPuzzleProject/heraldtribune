@@ -1,0 +1,110 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-21",
+ "publication": "nyht",
+ "issue": "1925-12-21",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-21",
+   "scan": "herald-tribune-1925-12-21",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3731,
+    885,
+    4892,
+    2047
+   ],
+   "area_from": "the grid finder (layout stage, record sha256:a8f2867220b2): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-21",
+   "scan": "herald-tribune-1925-12-21",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3680,
+    2064,
+    4906,
+    6121
+   ],
+   "area_from": "OCR text blocks b27, b28 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b27",
+    "b28"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:4b34654d14e1ef28df29df86116edab56aa5d5cdae7d38b076295615afa36fd6",
+  "map_json": "sha256:619bc5ba5c4ff381ebac09dbe56ac96a2ed2048ee197b922741f9b43a69b9843",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-21/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-21); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+   "numbers-fit: 41 of the grid's 56 clue numbers start OCR lines in the areas named (73%, at least 40%); 41 of the 54 numbers read are start squares of the grid (76%, at least 90%)"
+  ],
+  "link_confirmed": {
+   "by": "Claude (Tribune Dec 1925 run, an agent)",
+   "at": "2026-12-14T20:11:22Z"
+  },
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-12-24 herald-tribune-1925-12-24 leaf 0 box [4259, 2409, 4745, 2943], answer-layout: 47 squares disagree, at most 21 for a fit)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1925-12-21/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 41 of the grid's 56 clue numbers start OCR lines in the areas named (73%, at least 40%); 41 of the 54 numbers read are start squares of the grid (76%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-14T20:11:58Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-21/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-21); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.; numbers-fit: 41 of the grid's 56 clue numbers start OCR lines in the areas named (73%, at least 40%); 41 of the 54 numbers read are start squares of the grid (76%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:12:42Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  }
+ ]
+}

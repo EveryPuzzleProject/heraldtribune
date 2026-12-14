@@ -1,0 +1,72 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-12",
+ "publication": "nyht",
+ "made": "2026-12-14T20:11:57Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:b8436084315411f1ba3f20ed69736379dcb7a65bfcb0a46f68a95e7369a0bb84",
+  "map.json": "sha256:cf5f793bc66eaafcec455091b11f6e2bba2f330e3916403aa34f1b2d603737b0",
+  "decisions.jsonl": "sha256:60b38b14d99972c5d4cdbc48b6f73d3874103a7c9e2a84283aaa87117891f9dd"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-12",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Daily Cross-Word Puzzle",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x13",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-12/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-12); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "numbers-fit: 48 of the grid's 58 clue numbers start OCR lines in the areas named (83%, at least 40%); 48 of the 60 numbers read are start squares of the grid (80%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Charles Kuhls. Across clues start in b31 (which also holds Help Wanted ads); b35 carries the rest of the Across and Down columns. Irregular outline with stippled blacks.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Answer grid 'Solution of Yesterday's Puzzle' printed below the clues, top right (about x 4300-4900, y 2350-3080), is not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 0,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

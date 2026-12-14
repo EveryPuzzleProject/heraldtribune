@@ -1,0 +1,1111 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-15",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-15",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:69b5ea7053ed1334bc7dca063209ae10f334c0b2548b306d2bef05a81a024d6f",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-15",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    5105,
+    6295
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:97b4e66fb00c49ed1274259807e80c751dd89de35257df30dc5668c0fe907bba"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:8589abbb9d57e10e80f722090aa85307a9a09e8a865521ebe35c308cef13ea00"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:96bef281ffdbb78e9280adc038233946f42bb4608112bff6f068824aa92e5671"
+    },
+    "answer-layout": {
+     "version": "layout/11",
+     "output": "sha256:96bef281ffdbb78e9280adc038233946f42bb4608112bff6f068824aa92e5671"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3774,
+      1000,
+      4956,
+      2169
+     ],
+     "quad": [
+      [
+       3796.2,
+       999.9
+      ],
+      [
+       4955.6,
+       1019.0
+      ],
+      [
+       4935.7,
+       2169.3
+      ],
+      [
+       3774.2,
+       2158.7
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "......_......",
+      ".............",
+      "..#.......#..",
+      "...#.....#...",
+      "....#...#....",
+      "......#......",
+      "_....#_#...._",
+      ".#....#......",
+      "....#...#....",
+      "...#.....#...",
+      "..#.......#..",
+      ".............",
+      "......_#....."
+     ],
+     "pitch": 80.4,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      4364,
+      2685,
+      4898,
+      3251
+     ],
+     "quad": [
+      [
+       4368.7,
+       2684.6
+      ],
+      [
+       4877.2,
+       2694.3
+      ],
+      [
+       4897.7,
+       3250.9
+      ],
+      [
+       4363.6,
+       3235.8
+      ]
+     ],
+     "rows": 13,
+     "cols": 12,
+     "filled": true,
+     "cells": [
+      "......#.....",
+      "......#.....",
+      "...#...#....",
+      "....#...#.#.",
+      "...#.....#..",
+      "..#...#.....",
+      "##...###...#",
+      "......#...#.",
+      "...#.....#..",
+      "..#.#...#...",
+      ".....#...#..",
+      "......#.....",
+      "......#....."
+     ],
+     "pitch": 42.0,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 2007,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      144,
+      300,
+      728,
+      1273
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      123,
+      143,
+      302
+     ],
+     "first": "tlemen",
+     "n": 45
+    },
+    {
+     "id": "b2",
+     "box": [
+      0,
+      355,
+      110,
+      1066
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "renting",
+     "n": 18
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      1143,
+      100,
+      1595
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      284
+     ],
+     "first": "; ćy",
+     "n": 11
+    },
+    {
+     "id": "b4",
+     "box": [
+      100,
+      1297,
+      711,
+      4482
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      2,
+      8,
+      11,
+      147
+     ],
+     "first": "Announcements",
+     "n": 148
+    },
+    {
+     "id": "b5",
+     "box": [
+      3,
+      1703,
+      96,
+      1859
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "tabted",
+     "n": 4
+    },
+    {
+     "id": "b6",
+     "box": [
+      7,
+      1965,
+      91,
+      2167
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "5.",
+     "n": 5
+    },
+    {
+     "id": "b7",
+     "box": [
+      8,
+      2311,
+      88,
+      2417
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      6
+     ],
+     "first": "denej",
+     "n": 4
+    },
+    {
+     "id": "b8",
+     "box": [
+      10,
+      2476,
+      88,
+      2717
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      1
+     ],
+     "first": "bats",
+     "n": 6
+    },
+    {
+     "id": "b9",
+     "box": [
+      17,
+      2849,
+      83,
+      3005
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "5901",
+     "n": 4
+    },
+    {
+     "id": "b10",
+     "box": [
+      19,
+      3079,
+      78,
+      3152
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "012",
+     "n": 3
+    },
+    {
+     "id": "b11",
+     "box": [
+      22,
+      3224,
+      79,
+      3363
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "一",
+     "n": 5
+    },
+    {
+     "id": "b12",
+     "box": [
+      22,
+      3521,
+      76,
+      3634
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "iug",
+     "n": 4
+    },
+    {
+     "id": "b13",
+     "box": [
+      22,
+      3731,
+      79,
+      4244
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ht1",
+     "n": 14
+    },
+    {
+     "id": "b14",
+     "box": [
+      30,
+      4360,
+      74,
+      4532
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "8",
+     "n": 3
+    },
+    {
+     "id": "b15",
+     "box": [
+      216,
+      4453,
+      299,
+      4484
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Baok",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      103,
+      4542,
+      321,
+      4960
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      91
+     ],
+     "first": "kal Saveng»",
+     "n": 16
+    },
+    {
+     "id": "b17",
+     "box": [
+      30,
+      4624,
+      81,
+      4909
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1",
+     "n": 8
+    },
+    {
+     "id": "b18",
+     "box": [
+      103,
+      5087,
+      660,
+      6213
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "片.",
+     "n": 65
+    },
+    {
+     "id": "b19",
+     "box": [
+      174,
+      5140,
+      304,
+      5176
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Bähkbook",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      39,
+      5150,
+      69,
+      5284
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "41",
+     "n": 4
+    },
+    {
+     "id": "b21",
+     "box": [
+      44,
+      5512,
+      64,
+      5536
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "u",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      98,
+      5659,
+      312,
+      6218
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JeT-Banibook",
+     "n": 14
+    },
+    {
+     "id": "b23",
+     "box": [
+      274,
+      144,
+      588,
+      248
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Rooms for Rent",
+     "n": 2
+    },
+    {
+     "id": "b24",
+     "box": [
+      309,
+      4256,
+      669,
+      4489
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      128
+     ],
+     "first": "Irving",
+     "n": 7
+    },
+    {
+     "id": "b25",
+     "box": [
+      280,
+      4550,
+      672,
+      5020
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      115,
+      128
+     ],
+     "first": "B     e",
+     "n": 34
+    },
+    {
+     "id": "b26",
+     "box": [
+      657,
+      166,
+      1349,
+      6208
+     ],
+     "clue_lines": 6,
+     "heading": null,
+     "numbers": [
+      16,
+      24,
+      25,
+      230,
+      323,
+      784
+     ],
+     "first": "Announcements",
+     "n": 255
+    },
+    {
+     "id": "b27",
+     "box": [
+      1329,
+      99,
+      2325,
+      2131
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      2,
+      63,
+      100
+     ],
+     "first": "NEW YORK HERALDT",
+     "n": 56
+    },
+    {
+     "id": "b28",
+     "box": [
+      1317,
+      2157,
+      1932,
+      2746
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      288
+     ],
+     "first": "Furniture, Rugs, ete.",
+     "n": 20
+    },
+    {
+     "id": "b29",
+     "box": [
+      1295,
+      2770,
+      1918,
+      4989
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      616
+     ],
+     "first": "Want to Buy",
+     "n": 70
+    },
+    {
+     "id": "b30",
+     "box": [
+      1273,
+      5078,
+      1889,
+      6211
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      104,
+      548
+     ],
+     "first": "n  amaa rama, Shga amlo",
+     "n": 52
+    },
+    {
+     "id": "b31",
+     "box": [
+      1910,
+      1552,
+      2547,
+      4537
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      2,
+      22,
+      43,
+      92
+     ],
+     "first": "ccurate; state",
+     "n": 121
+    },
+    {
+     "id": "b32",
+     "box": [
+      1907,
+      4564,
+      2506,
+      4996
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      10
+     ],
+     "first": "Instruction",
+     "n": 14
+    },
+    {
+     "id": "b33",
+     "box": [
+      1851,
+      5099,
+      2504,
+      6146
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      9,
+      78
+     ],
+     "first": "A Opanlis arlot lor poster and",
+     "n": 57
+    },
+    {
+     "id": "b34",
+     "box": [
+      2348,
+      115,
+      2661,
+      264
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RIBUNE,",
+     "n": 2
+    },
+    {
+     "id": "b35",
+     "box": [
+      2043,
+      560,
+      2479,
+      903
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FULL TIME AND PART TIME",
+     "n": 7
+    },
+    {
+     "id": "b36",
+     "box": [
+      2040,
+      908,
+      2472,
+      1316
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TOrS",
+     "n": 10
+    },
+    {
+     "id": "b37",
+     "box": [
+      2037,
+      1302,
+      2395,
+      1343
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NEW WEST BUILDING.",
+     "n": 1
+    },
+    {
+     "id": "b38",
+     "box": [
+      2135,
+      3274,
+      2249,
+      3303
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "nurses,",
+     "n": 1
+    },
+    {
+     "id": "b39",
+     "box": [
+      2567,
+      123,
+      4372,
+      6211
+     ],
+     "clue_lines": 44,
+     "heading": "ACROS",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      33,
+      40,
+      42,
+      43,
+      44,
+      48,
+      50,
+      51,
+      53,
+      55,
+      56,
+      81,
+      89,
+      159,
+      297,
+      624,
+      817
+     ],
+     "first": "TUESDAY, DECEMBER 15, 1925",
+     "n": 469
+    },
+    {
+     "id": "b40",
+     "box": [
+      2634,
+      920,
+      3074,
+      1179
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BOILERMAKERS",
+     "n": 6
+    },
+    {
+     "id": "b41",
+     "box": [
+      2542,
+      1206,
+      3147,
+      2436
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      11,
+      18,
+      152,
+      319
+     ],
+     "first": "MAN, colored",
+     "n": 40
+    },
+    {
+     "id": "b42",
+     "box": [
+      2539,
+      2513,
+      3052,
+      2861
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      80
+     ],
+     "first": "SALESMAN",
+     "n": 12
+    },
+    {
+     "id": "b43",
+     "box": [
+      2535,
+      2928,
+      3130,
+      3169
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "handkerchiefs;",
+     "n": 13
+    },
+    {
+     "id": "b44",
+     "box": [
+      2536,
+      3253,
+      3095,
+      4311
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      4,
+      10
+     ],
+     "first": "SALESMEN",
+     "n": 36
+    },
+    {
+     "id": "b45",
+     "box": [
+      2720,
+      3298,
+      2936,
+      3327
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "LOOK AHEAD",
+     "n": 1
+    },
+    {
+     "id": "b46",
+     "box": [
+      2520,
+      4427,
+      3061,
+      4891
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      50
+     ],
+     "first": "SALESMEN.",
+     "n": 17
+    },
+    {
+     "id": "b47",
+     "box": [
+      2520,
+      4950,
+      2703,
+      4977
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESMEN.",
+     "n": 1
+    },
+    {
+     "id": "b48",
+     "box": [
+      2496,
+      5044,
+      3118,
+      6203
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "gon oeling te Nea Yotk bujtta. Thede",
+     "n": 78
+    },
+    {
+     "id": "b49",
+     "box": [
+      2911,
+      1242,
+      3156,
+      1281
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "good references",
+     "n": 1
+    },
+    {
+     "id": "b50",
+     "box": [
+      3781,
+      271,
+      4988,
+      973
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 13
+    },
+    {
+     "id": "b51",
+     "box": [
+      3985,
+      2924,
+      4103,
+      2965
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN",
+     "numbers": [],
+     "first": "DOWN",
+     "n": 1
+    },
+    {
+     "id": "b52",
+     "box": [
+      4044,
+      2962,
+      4338,
+      3250
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      10,
+      11,
+      12,
+      17,
+      20
+     ],
+     "first": "9Males.",
+     "n": 10
+    },
+    {
+     "id": "b53",
+     "box": [
+      4365,
+      2195,
+      4955,
+      2513
+     ],
+     "clue_lines": 17,
+     "heading": null,
+     "numbers": [
+      22,
+      24,
+      26,
+      28,
+      33,
+      35,
+      37,
+      38,
+      41,
+      45,
+      48,
+      49,
+      52,
+      54,
+      80,
+      84,
+      86
+     ],
+     "first": "22 Letter.",
+     "n": 20
+    },
+    {
+     "id": "b54",
+     "box": [
+      4412,
+      2599,
+      4897,
+      2643
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Solution of Yesterday's Puzzie",
+     "n": 1
+    },
+    {
+     "id": "b55",
+     "box": [
+      4340,
+      3313,
+      4950,
+      4981
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Situations Wanted Male",
+     "n": 61
+    },
+    {
+     "id": "b56",
+     "box": [
+      4317,
+      5078,
+      4936,
+      6200
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      212
+     ],
+     "first": "001h",
+     "n": 74
+    },
+    {
+     "id": "b57",
+     "box": [
+      4260,
+      6240,
+      4282,
+      6262
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "t",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solution of Yesterday's",
+     "line": "Solution of Yesterday's Puzzie",
+     "box": [
+      4412,
+      2599,
+      4897,
+      2643
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

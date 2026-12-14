@@ -1,0 +1,73 @@
+{
+ "scan:herald-tribune-1925-12-01/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "image": "sha256:53e10a91b63f858c15ffac16b3a1a03fc6936607a5542b3edd207d186a96da51"
+   },
+   "made": "2026-12-14T19:54:53+00:00",
+   "output": "sha256:643230ada79ab9877527ca7993650bf1f6b8d423552f480b9b0894f96f176c39",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/11"
+  },
+  "image": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {},
+   "made": "2026-12-14T19:54:52+00:00",
+   "output": "sha256:53e10a91b63f858c15ffac16b3a1a03fc6936607a5542b3edd207d186a96da51",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "image": "sha256:53e10a91b63f858c15ffac16b3a1a03fc6936607a5542b3edd207d186a96da51"
+   },
+   "made": "2026-12-14T19:54:53+00:00",
+   "output": "sha256:643230ada79ab9877527ca7993650bf1f6b8d423552f480b9b0894f96f176c39",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/11"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "image": "sha256:53e10a91b63f858c15ffac16b3a1a03fc6936607a5542b3edd207d186a96da51"
+   },
+   "made": "2026-12-14T19:55:30+00:00",
+   "output": "sha256:13280dbc4c5c618457fe3506bdd113d0dddaa6bde0afa5b090036cc1f833f388",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:herald-tribune-1925-12-01/0000#fit-bef79b4b7857ccc6": {
+  "keyfit": {
+   "code": "xword-ocr==1.1.0",
+   "inputs": {
+    "blocks": "sha256:7418029cd2a50c58a39532a6ad90ea707e2f32e457f9812340498af04190a127",
+    "image": "sha256:53e10a91b63f858c15ffac16b3a1a03fc6936607a5542b3edd207d186a96da51"
+   },
+   "made": "2026-12-14T20:06:12+00:00",
+   "output": "sha256:f2e650b6be11dd85ba00a833c6f761880a4c5a0796ddecdd50a4da6da700e8ce",
+   "settings": {
+    "max_pitch": 70.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-23",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:46Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 298683,
+ "seconds": 17.1,
+ "usage": {
+  "input": 8,
+  "output": 1483,
+  "cache_read": 253383,
+  "cache_write": 43809
+ },
+ "dollars": 0.2994,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a59649376d9054363.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:7571b0a766dbf05393b2cec60da4e5e8224aa095dc15187cb307a1a5ec7f3a19"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.2558,
+   "source": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b19",
+      "b21"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline 'By Lloyd M. Keesling'. Across in b19 and b21; Down in b19 and b21. b21 also covers the 'Solution of Yesterday's Puzzle' grid below the clues.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "79 of 203 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.899,
+     "share_valid": 0.954,
+     "says": "62 of the grid's 69 clue numbers start OCR lines in the areas named (90%, at least 40%); 62 of the 65 numbers read are start squares of the grid (95%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Small filled 'Solution of Yesterday's Puzzle' answer grid printed below the clue lists in the right column (inside b21's box, about x 3740-4930, y 2600-3150), not in the grid list."
+  }
+ ],
+ "notes": "Classified page 31 with the weekday Daily Cross-Word Puzzle and yesterday's solution.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

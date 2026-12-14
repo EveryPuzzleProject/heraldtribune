@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-22",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:45Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 539007,
+ "seconds": 27.0,
+ "usage": {
+  "input": 14,
+  "output": 2144,
+  "cache_read": 491284,
+  "cache_write": 45565
+ },
+ "dollars": 0.369,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa0b5ace09229d6fb.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:dd26d6253dd40a7e4664036ba37c19a3baf4256339fc9f7353d782916cbc79dd"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25682,
+   "source": "sha256:71d1d2c526e2671729565e121818ca004f92edbc0315dd61703cac6e2884bcb2"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b22",
+      "b32"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Morris Landstein (with a note on Ruth von Phul). Across and Down clues sit under the grid; b22 also holds classified ads to the left. Solution not pointed to; by custom it runs in the next day's 'Solution of Yesterday's Puzzle'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "92 of 687 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.96,
+     "share_valid": 0.911,
+     "says": "72 of the grid's 75 clue numbers start OCR lines in the areas named (96%, at least 40%); 72 of the 79 numbers read are start squares of the grid (91%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Filled answer grid 'Solution of Yesterday's Puzzle' (answers the 1925-12-21 puzzle) printed in the right column below the clues, inside b32's area; not in the grid list."
+  }
+ ],
+ "notes": "Weekday classified page with the Daily Cross-Word Puzzle and yesterday's solution.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

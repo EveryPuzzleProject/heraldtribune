@@ -1,0 +1,93 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-21",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:45Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 297897,
+ "seconds": 14.6,
+ "usage": {
+  "input": 8,
+  "output": 1174,
+  "cache_read": 253199,
+  "cache_write": 43516
+ },
+ "dollars": 0.2917,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abb7a42c321613b8f.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:4b34654d14e1ef28df29df86116edab56aa5d5cdae7d38b076295615afa36fd6"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25819,
+   "source": "sha256:42ee6e4bf2cbc0e0982cd9e12edd590410a85465ebfb520b3860a3e0a01b3438"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b27",
+      "b28"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Across/Down clues in b27 and b28; b28 also holds the 'Solution of Saturday's Puzzle' answer grid (for the previous puzzle), which the finder did not list.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "64 of 387 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.732,
+     "share_valid": 0.759,
+     "says": "41 of the grid's 56 clue numbers start OCR lines in the areas named (73%, at least 40%); 41 of the 54 numbers read are start squares of the grid (76%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Answer grid 'Solution of Saturday's Puzzle' (filled 13x13-ish) printed below the clues in the right column, inside block b28 area (about x 3700-4300, y 3550-4200); not in the grid list."
+  }
+ ],
+ "notes": "Classified page (page 27) with the Daily Cross-Word Puzzle in the right column, top.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

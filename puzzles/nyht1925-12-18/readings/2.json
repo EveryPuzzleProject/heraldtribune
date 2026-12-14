@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:4bb3f64cd26084b73e0f217923f792458c8a28c3eb75eee2cf5f3d09152dbfd3",
+  "s2-leaf0000": "sha256:b97bbad4060132400e8ae8a460553a6b474362b04cda5d6b195a52e7697f2a52"
+ },
+ "tokens": 1651824,
+ "seconds": 117.3,
+ "made": "2026-12-14T20:13:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f3397f17154139c27b5fa34f7806ae468e669a43726f3b12d99c47d913e225f5",
+ "doubts": "sha256:2180a5aa14d2ae3797559654252bb2b0aca2ecd0ef455c9ce0f09e14c6e9828d",
+ "notes": "GRID: 13x13 (counted on leaf0000: 13 squares across, 13 down; symmetric lattice, no circled or shaded letter squares).\n\nSolution: the \"Solution of Yesterday's Puzzle\" box on s2-leaf0000 (Herald Tribune, Dec 19, 1925), the grid outlined in s2-leaf0000_where.jpg. It is this puzzle's key: its black-square pattern matches the leaf0000 grid exactly, and every answer fits its clue (SOBERS/Steadies, CRIMEA, IBERIA ...). All letters in the key are clear; no `?` squares.\n\nHeaders: printed under the \"Daily Cross-Word Puzzle\" box, with a note that Ruth von Phul, Cross-Word Puzzle Champion, solved it in a \"bogey\" time of five and one-half minutes, and the line \"By R. E. Thayer\" with a short note about Mr. Thayer. No own title.\n\nClue numbers: the typeface's 3 often looks like an 8 in the scan (Across \"82\", \"86\", \"87\"; Down \"80\", \"84\", \"85\"); I wrote them by sequence and grid position as 32, 36, 37, 30, 34, 35.\n\nClue text as printed: D29 \"Metalic\" (single l), D30 answer ROSERY, D1 answer SIRENE, as the key prints them. D31 shows \"A'tack\" from a broken t (listed in doubts).\n\nNo words without a clue; no [unreadable].\n\nSELF-CHECK: script over out.xd: grid 13x13 rectangular; 29 across + 29 down slots = 58 clues; every clue number matches the grid's numbering and every answer matches its slot letters and length: OK.\n",
+ "usage": {
+  "input": 38,
+  "output": 10946,
+  "cache_read": 1576155,
+  "cache_write": 64685
+ },
+ "dollars": 0.8577,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aada083d56f30fa65.jsonl): every model call's usage, at list prices"
+}

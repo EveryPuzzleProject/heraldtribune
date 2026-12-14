@@ -1,0 +1,1216 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-16",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-16",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:3ca0d4e0c85da0880a3959af68ac2ffa3b0c9c51f9cc1008a35be453ae82028d",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-16",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    5016,
+    6274
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:ef97abd1835301630aa3f80cf928376143cb1432e33eb2226bf840426ebafedd"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:f23664beb7310d23db3ba0e96ba69c27e74a412fb7807d057974962f75b43868"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:7bfd07f42d881e20b3367edd4b3d70852ec766e4b4b72a372e5ec27125bb6de2"
+    },
+    "answer-layout": {
+     "version": "layout/11",
+     "output": "sha256:7bfd07f42d881e20b3367edd4b3d70852ec766e4b4b72a372e5ec27125bb6de2"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3714,
+      696,
+      4886,
+      1837
+     ],
+     "quad": [
+      [
+       3718.2,
+       700.9
+      ],
+      [
+       4886.2,
+       696.2
+      ],
+      [
+       4878.3,
+       1836.9
+      ],
+      [
+       3713.8,
+       1835.3
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "..__.........",
+      ".___.......#.",
+      ".___......#..",
+      "....#........",
+      ".............",
+      "..#....#....#",
+      ".#.........#.",
+      "#.........#..",
+      "....#....#...",
+      "...#....#....",
+      "..#....#.....",
+      ".#...........",
+      "....#........"
+     ],
+     "pitch": 85.1,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      4513,
+      2248,
+      4860,
+      2805
+     ],
+     "quad": [
+      [
+       4520.5,
+       2248.0
+      ],
+      [
+       4860.1,
+       2252.2
+      ],
+      [
+       4849.6,
+       2805.3
+      ],
+      [
+       4512.5,
+       2795.0
+      ]
+     ],
+     "rows": 13,
+     "cols": 8,
+     "filled": true,
+     "cells": [
+      "._......",
+      "........",
+      ".....#..",
+      "....#...",
+      "...#....",
+      ".#......",
+      "#_#...._",
+      ".#......",
+      "._.#....",
+      "_...#...",
+      "_....#..",
+      "_.......",
+      "._......"
+     ],
+     "pitch": 39.4,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 1730,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      178,
+      179,
+      565,
+      290
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Apartments for Rent",
+     "n": 2
+    },
+    {
+     "id": "b2",
+     "box": [
+      32,
+      198,
+      1280,
+      5029
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Announcements",
+     "n": 191
+    },
+    {
+     "id": "b3",
+     "box": [
+      0,
+      265,
+      85,
+      601
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Destr-",
+     "n": 9
+    },
+    {
+     "id": "b4",
+     "box": [
+      105,
+      367,
+      303,
+      434
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ST SICHOLAS",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      105,
+      529,
+      660,
+      1016
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WÉST END AV., S75 (APL. 10-)..",
+     "n": 16
+    },
+    {
+     "id": "b6",
+     "box": [
+      0,
+      681,
+      83,
+      1344
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      5
+     ],
+     "first": "162",
+     "n": 15
+    },
+    {
+     "id": "b7",
+     "box": [
+      91,
+      1035,
+      892,
+      1890
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      2,
+      4
+     ],
+     "first": "Curis, beaatiful sardena;",
+     "n": 41
+    },
+    {
+     "id": "b8",
+     "box": [
+      10,
+      1405,
+      78,
+      1552
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "pd 2",
+     "n": 4
+    },
+    {
+     "id": "b9",
+     "box": [
+      17,
+      1635,
+      73,
+      1668
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "rdis",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      15,
+      1828,
+      78,
+      1939
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "115",
+     "n": 4
+    },
+    {
+     "id": "b11",
+     "box": [
+      17,
+      1996,
+      76,
+      2117
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "and",
+     "n": 4
+    },
+    {
+     "id": "b12",
+     "box": [
+      24,
+      2236,
+      73,
+      2458
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "品",
+     "n": 6
+    },
+    {
+     "id": "b13",
+     "box": [
+      88,
+      2366,
+      183,
+      2399
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "aD. 185",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      30,
+      2626,
+      68,
+      2827
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ie.",
+     "n": 3
+    },
+    {
+     "id": "b15",
+     "box": [
+      81,
+      5043,
+      613,
+      5904
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      3
+     ],
+     "first": "Announcements",
+     "n": 27
+    },
+    {
+     "id": "b16",
+     "box": [
+      83,
+      5642,
+      338,
+      5888
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Skisn (Apt. 23).",
+     "n": 4
+    },
+    {
+     "id": "b17",
+     "box": [
+      88,
+      6014,
+      284,
+      6079
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HKINGESE DOG.",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      291,
+      379,
+      662,
+      434
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PLACE. 40 {1526)-4-3-6",
+     "n": 2
+    },
+    {
+     "id": "b19",
+     "box": [
+      603,
+      2247,
+      1259,
+      6165
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      68,
+      81
+     ],
+     "first": "llesued",
+     "n": 153
+    },
+    {
+     "id": "b20",
+     "box": [
+      396,
+      4367,
+      614,
+      4401
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "(S4th)Twin",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      369,
+      4630,
+      609,
+      4703
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      143,
+      802
+     ],
+     "first": "143 East 89th st.",
+     "n": 3
+    },
+    {
+     "id": "b22",
+     "box": [
+      357,
+      5553,
+      408,
+      5578
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "een",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      261,
+      6037,
+      594,
+      6177
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Sunday trorning. name",
+     "n": 6
+    },
+    {
+     "id": "b24",
+     "box": [
+      1278,
+      551,
+      1880,
+      1076
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "DODGE EROTHERS",
+     "n": 12
+    },
+    {
+     "id": "b25",
+     "box": [
+      1308,
+      1142,
+      1845,
+      1470
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      172
+     ],
+     "first": "ISO MI & ISH",
+     "n": 7
+    },
+    {
+     "id": "b26",
+     "box": [
+      1213,
+      1729,
+      1874,
+      6163
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      25,
+      236,
+      323,
+      784,
+      971
+     ],
+     "first": "FIAT. 1924, luxurious town car, like new;",
+     "n": 181
+    },
+    {
+     "id": "b27",
+     "box": [
+      1476,
+      121,
+      1894,
+      311
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NEW YORK",
+     "n": 3
+    },
+    {
+     "id": "b28",
+     "box": [
+      1865,
+      126,
+      2522,
+      539
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      557
+     ],
+     "first": "HERALD TRIBUNE,",
+     "n": 11
+    },
+    {
+     "id": "b29",
+     "box": [
+      1889,
+      543,
+      2490,
+      1673
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      288
+     ],
+     "first": "y important",
+     "n": 38
+    },
+    {
+     "id": "b30",
+     "box": [
+      1867,
+      1678,
+      2478,
+      3053
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      44
+     ],
+     "first": "furniture.",
+     "n": 40
+    },
+    {
+     "id": "b31",
+     "box": [
+      1879,
+      2032,
+      1951,
+      2061
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "only",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      1869,
+      3119,
+      2407,
+      3366
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MODEL—SIZE 1S",
+     "n": 7
+    },
+    {
+     "id": "b33",
+     "box": [
+      1860,
+      3439,
+      2461,
+      3762
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "assist care",
+     "n": 11
+    },
+    {
+     "id": "b34",
+     "box": [
+      1860,
+      3827,
+      2398,
+      4104
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESLADY",
+     "n": 8
+    },
+    {
+     "id": "b35",
+     "box": [
+      1855,
+      4170,
+      2451,
+      4238
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESLADY. thoroughly exporfenced gen-",
+     "n": 2
+    },
+    {
+     "id": "b36",
+     "box": [
+      1853,
+      4372,
+      2077,
+      4401
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESWOMEN",
+     "n": 1
+    },
+    {
+     "id": "b37",
+     "box": [
+      1799,
+      5487,
+      2439,
+      6175
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      22,
+      104
+     ],
+     "first": "SHOES—Outside cutters for ladles' fne",
+     "n": 28
+    },
+    {
+     "id": "b38",
+     "box": [
+      1681,
+      6065,
+      1819,
+      6149
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "6400",
+     "n": 2
+    },
+    {
+     "id": "b39",
+     "box": [
+      1891,
+      1410,
+      2080,
+      1443
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Etet 40th st.",
+     "n": 1
+    },
+    {
+     "id": "b40",
+     "box": [
+      1935,
+      4498,
+      2359,
+      4536
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FULL TIME AND PART TIME",
+     "n": 1
+    },
+    {
+     "id": "b41",
+     "box": [
+      1929,
+      4607,
+      2359,
+      4860
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": ". . MAC & CO., INC., a",
+     "n": 6
+    },
+    {
+     "id": "b42",
+     "box": [
+      1931,
+      4940,
+      2356,
+      5055
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "art",
+     "n": 3
+    },
+    {
+     "id": "b43",
+     "box": [
+      1923,
+      5135,
+      2351,
+      5345
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Apply any time during the",
+     "n": 5
+    },
+    {
+     "id": "b44",
+     "box": [
+      2488,
+      142,
+      3093,
+      2180
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      627
+     ],
+     "first": "WED",
+     "n": 80
+    },
+    {
+     "id": "b45",
+     "box": [
+      2461,
+      2180,
+      3076,
+      4336
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      2,
+      88
+     ],
+     "first": "LE A HOTEL",
+     "n": 82
+    },
+    {
+     "id": "b46",
+     "box": [
+      2452,
+      4438,
+      3042,
+      4833
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      11,
+      152
+     ],
+     "first": "A corporation having the repu-",
+     "n": 14
+    },
+    {
+     "id": "b47",
+     "box": [
+      2453,
+      4896,
+      2961,
+      5234
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      80
+     ],
+     "first": "SALESMAN",
+     "n": 13
+    },
+    {
+     "id": "b48",
+     "box": [
+      2434,
+      5296,
+      3038,
+      6172
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESMEN, real",
+     "n": 44
+    },
+    {
+     "id": "b49",
+     "box": [
+      3104,
+      379,
+      3639,
+      1781
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALESMEN",
+     "n": 55
+    },
+    {
+     "id": "b50",
+     "box": [
+      3098,
+      1897,
+      3289,
+      1924
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "YOa N MEN",
+     "n": 1
+    },
+    {
+     "id": "b51",
+     "box": [
+      3038,
+      1922,
+      3684,
+      6170
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      2,
+      10,
+      150,
+      624,
+      825
+     ],
+     "first": "THE",
+     "n": 168
+    },
+    {
+     "id": "b52",
+     "box": [
+      2845,
+      3327,
+      3064,
+      3356
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Frark lake,",
+     "n": 1
+    },
+    {
+     "id": "b53",
+     "box": [
+      2991,
+      5553,
+      3025,
+      5578
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "aL.",
+     "n": 1
+    },
+    {
+     "id": "b54",
+     "box": [
+      3221,
+      149,
+      3643,
+      289
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1925",
+     "n": 2
+    },
+    {
+     "id": "b55",
+     "box": [
+      3915,
+      282,
+      4869,
+      555
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 6
+    },
+    {
+     "id": "b56",
+     "box": [
+      3751,
+      459,
+      4197,
+      498
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Cross-Word Puzzle Chamy",
+     "n": 1
+    },
+    {
+     "id": "b57",
+     "box": [
+      3778,
+      623,
+      4053,
+      667
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Gratifying f",
+     "n": 1
+    },
+    {
+     "id": "b58",
+     "box": [
+      3929,
+      1849,
+      4063,
+      1885
+     ],
+     "clue_lines": 0,
+     "heading": "ACROS",
+     "numbers": [],
+     "first": "ACROSS",
+     "n": 1
+    },
+    {
+     "id": "b59",
+     "box": [
+      3638,
+      1880,
+      4879,
+      6161
+     ],
+     "clue_lines": 51,
+     "heading": "DOWN",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      29,
+      30,
+      31,
+      34,
+      35,
+      36,
+      37,
+      38,
+      40,
+      41,
+      42,
+      43,
+      44,
+      212,
+      261,
+      624
+     ],
+     "first": "1 Pious medita-",
+     "n": 286
+    },
+    {
+     "id": "b60",
+     "box": [
+      4088,
+      627,
+      4667,
+      669
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "simple and orthodox.",
+     "n": 1
+    },
+    {
+     "id": "b61",
+     "box": [
+      4300,
+      1844,
+      4867,
+      2335
+     ],
+     "clue_lines": 15,
+     "heading": null,
+     "numbers": [
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      31,
+      33,
+      34,
+      37,
+      39,
+      40,
+      41,
+      42,
+      82
+     ],
+     "first": "22 Plural of he,",
+     "n": 26
+    },
+    {
+     "id": "b62",
+     "box": [
+      4376,
+      5383,
+      4693,
+      5490
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      24
+     ],
+     "first": "Middle Line of Block",
+     "n": 2
+    },
+    {
+     "id": "b63",
+     "box": [
+      4367,
+      5692,
+      4405,
+      5721
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "W.",
+     "n": 1
+    },
+    {
+     "id": "b64",
+     "box": [
+      4249,
+      5695,
+      4850,
+      6172
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "(543'",
+     "n": 33
+    },
+    {
+     "id": "b65",
+     "box": [
+      4803,
+      5389,
+      4831,
+      5420
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "N",
+     "n": 1
+    },
+    {
+     "id": "b66",
+     "box": [
+      4420,
+      5548,
+      4537,
+      5658
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": ".86",
+     "n": 2
+    },
+    {
+     "id": "b67",
+     "box": [
+      4779,
+      5605,
+      4808,
+      5654
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Sth",
+     "n": 1
+    }
+   ],
+   "pointers": []
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ }
+}

@@ -1,0 +1,543 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-12-14",
+ "publication": "nyht",
+ "made": "2026-12-14T19:59:24Z",
+ "tool": "blitz 0.1.0",
+ "clue_headings": [
+  "horizontal",
+  "vertical"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "herald-tribune-1925-12-14",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:f59799130dd58c6da79e2a0a4a314c724103854e3a1c4cb3b4ddffa838ab8f2b",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/11"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "herald-tribune-1925-12-14",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    5044,
+    6297
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:962313df1a507a95863ce6b24fd7c4290a46abcce6a577c2672b627050986013"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:d9c6b483349b5cf2ebfcfbae0e5b1d10aa6337e126dc1030927576d63e022231"
+    },
+    "layout": {
+     "version": "layout/11",
+     "output": "sha256:840128e6d7191066ad6bb8ab04b2bfb339e049024725b82f2adf2892e7322664"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      3732,
+      776,
+      4902,
+      1966
+     ],
+     "quad": [
+      [
+       3754.2,
+       775.9
+      ],
+      [
+       4901.9,
+       784.6
+      ],
+      [
+       4890.1,
+       1966.0
+      ],
+      [
+       3732.1,
+       1958.2
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "......#......",
+      "......#......",
+      "...#...#.....",
+      "....#...#.#..",
+      "...#.....#...",
+      "..#...#......",
+      "##...###...##",
+      "......#...#..",
+      "...#.....#...",
+      "..#.#...#....",
+      ".....#...#...",
+      "......#......",
+      "......#......"
+     ],
+     "pitch": 85.4,
+     "from": "layout"
+    }
+   ],
+   "lines": 1929,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      53,
+      149,
+      669,
+      4929
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      12,
+      148,
+      802
+     ],
+     "first": "Rooms. for Rent",
+     "n": 178
+    },
+    {
+     "id": "b2",
+     "box": [
+      51,
+      4999,
+      635,
+      5095
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "from Snth st, North River; Si00 reward",
+     "n": 2
+    },
+    {
+     "id": "b3",
+     "box": [
+      53,
+      5238,
+      628,
+      5605
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "dtti reward.",
+     "n": 19
+    },
+    {
+     "id": "b4",
+     "box": [
+      54,
+      5594,
+      621,
+      6203
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "B.W.E dtth.",
+     "n": 45
+    },
+    {
+     "id": "b5",
+     "box": [
+      58,
+      6154,
+      226,
+      6234
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "4",
+     "n": 2
+    },
+    {
+     "id": "b6",
+     "box": [
+      623,
+      158,
+      1282,
+      6218
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      16,
+      231,
+      247
+     ],
+     "first": "Announcements",
+     "n": 255
+    },
+    {
+     "id": "b7",
+     "box": [
+      1245,
+      86,
+      2721,
+      6208
+     ],
+     "clue_lines": 10,
+     "heading": null,
+     "numbers": [
+      2,
+      25,
+      100,
+      201,
+      233,
+      247,
+      288,
+      493,
+      823,
+      824
+     ],
+     "first": "NEW YORK HERALD TRIBUNE, MON",
+     "n": 409
+    },
+    {
+     "id": "b8",
+     "box": [
+      1256,
+      4833,
+      1855,
+      4955
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Musical Instruments",
+     "n": 3
+    },
+    {
+     "id": "b9",
+     "box": [
+      1857,
+      5656,
+      2464,
+      6206
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      201,
+      511
+     ],
+     "first": "Instruction",
+     "n": 42
+    },
+    {
+     "id": "b10",
+     "box": [
+      2469,
+      106,
+      4312,
+      6213
+     ],
+     "clue_lines": 49,
+     "heading": "DOWN",
+     "numbers": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      47,
+      165,
+      200,
+      297,
+      624
+     ],
+     "first": "DECEMBER 14, 1925",
+     "n": 533
+    },
+    {
+     "id": "b11",
+     "box": [
+      2512,
+      192,
+      3115,
+      495
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Help Wanted Male",
+     "n": 9
+    },
+    {
+     "id": "b12",
+     "box": [
+      2566,
+      506,
+      3057,
+      847
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "An {nt",
+     "n": 14
+    },
+    {
+     "id": "b13",
+     "box": [
+      2502,
+      907,
+      3108,
+      2019
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      181,
+      313
+     ],
+     "first": "MEN-A NATIONAL COMPANY",
+     "n": 43
+    },
+    {
+     "id": "b14",
+     "box": [
+      2500,
+      2098,
+      3071,
+      3169
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      4,
+      10
+     ],
+     "first": "SALESMEN",
+     "n": 37
+    },
+    {
+     "id": "b15",
+     "box": [
+      2477,
+      3278,
+      3095,
+      5330
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      10,
+      624
+     ],
+     "first": "SALESMEN.",
+     "n": 80
+    },
+    {
+     "id": "b16",
+     "box": [
+      2992,
+      4742,
+      3079,
+      4773
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "city,",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      3736,
+      243,
+      4937,
+      733
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Daily Cross-Word Puzzle",
+     "n": 7
+    },
+    {
+     "id": "b18",
+     "box": [
+      3951,
+      1983,
+      4089,
+      2019
+     ],
+     "clue_lines": 0,
+     "heading": "ACROS",
+     "numbers": [],
+     "first": "ACROSS",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      4019,
+      2017,
+      4314,
+      2529
+     ],
+     "clue_lines": 16,
+     "heading": null,
+     "numbers": [
+      32,
+      36,
+      37,
+      39,
+      40,
+      42,
+      43,
+      45,
+      46,
+      47,
+      50,
+      52,
+      53,
+      55,
+      57,
+      58
+     ],
+     "first": "32 Trouble",
+     "n": 18
+    },
+    {
+     "id": "b20",
+     "box": [
+      4302,
+      1981,
+      4920,
+      6227
+     ],
+     "clue_lines": 20,
+     "heading": null,
+     "numbers": [
+      2,
+      11,
+      30,
+      31,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      41,
+      42,
+      48,
+      49,
+      51,
+      54,
+      56,
+      212,
+      575
+     ],
+     "first": "30 Sleep.",
+     "n": 178
+    },
+    {
+     "id": "b21",
+     "box": [
+      4826,
+      105,
+      4899,
+      161
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "29",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      4858,
+      5097,
+      4889,
+      5126
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "N",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "Solutlon of Saturday's",
+     "line": "Solutlon of Saturday's Puzzle",
+     "box": [
+      4380,
+      2248,
+      4862,
+      2291
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

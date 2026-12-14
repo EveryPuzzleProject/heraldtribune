@@ -1,0 +1,160 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-20",
+ "publication": "nyht",
+ "made": "2026-12-14T20:05:48Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 299803,
+ "seconds": 32.3,
+ "usage": {
+  "input": 8,
+  "output": 2806,
+  "cache_read": 252403,
+  "cache_write": 44586
+ },
+ "dollars": 0.3296,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4eb7b79ecdb31890.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:666d1320fdc5bc949a60cf86ff6569bdbc5c64d91cb68b31bc6de7c62ab83e0b"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.35987,
+   "source": "sha256:2a0935aad7fa574a779b6ef7f38d56168cac5e1b9d3bd6368d52bb3905f19b89"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Three Puzzles by Julian Rice",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b2",
+      "b5",
+      "b10",
+      "b11",
+      "b17"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "This box holds two of Julian Rice's crosswords side by side: a large one on the left (Across 1-94 in b2 top, b5, b10, b11; Down 1-11 in b11, 12-88 in b17's left column) and a smaller one on the right (10 wide). The clues above are the left puzzle's. The right puzzle's Across 1-22 sit inside this grid's box with no OCR block; its Across 24-55 and Down 1-13 are in b17's right column; its Down clues past 13 seem to be missing from the page. b2 and b17 are each shared with another puzzle.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "150 of 196 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "Three Puzzles by Julian Rice",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b2",
+      "b6",
+      "b12",
+      "b13",
+      "b14"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Third of the three Julian Rice puzzles. Its Across and Down 1-8 are in the lower part of b2 (b2's upper part is the first puzzle's Across 1-27); Down 9-50 in b6, b12, b13, b14.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "62 of 88 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.83,
+     "share_valid": 0.957,
+     "says": "44 of the grid's 53 clue numbers start OCR lines in the areas named (83%, at least 40%); 44 of the 46 numbers read are start squares of the grid (96%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g3",
+   "kind": "answer grid",
+   "title": "Solution to Last Sunday's Puzzles",
+   "answers": {
+    "quote": "Solution to Last Sunday's Puzzles",
+    "title": ""
+   },
+   "notes": "Grid box looks cut on the right; the filled grid extends a column or two past it.",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g4",
+   "kind": "answer grid",
+   "title": "Solution to Last Sunday's Puzzles",
+   "answers": {
+    "quote": "Solution to Last Sunday's Puzzles",
+    "title": ""
+   },
+   "notes": "Box covers only the left part of this answer grid; its right part (b21 and the columns to the right) lies outside the box.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Grid s0-L000-g1 spans two crosswords side by side: the second Julian Rice puzzle (10 wide, numbers to 55) at the top right is printed with its own grid but has no grid entry of its own."
+  },
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "Answer grid for 'Mr. Thayer's Patternless Puzzle' at the right middle of the page (block b23) is not in the grid list."
+  }
+ ],
+ "notes": "Sunday 'Meeting Place of the Puzzle Makers': three crosswords by Julian Rice (two in g1's box, one in g2) and three answer grids under 'Solution to Last Sunday's Puzzles' (g4, g3, and the missed Patternless one in b23). Clue blocks b2 and b17 each mix two puzzles' clues.",
+ "counts": {
+  "grids": 4,
+  "gridless": 0,
+  "doubts": 2,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 2,
+   "answer grid": 2
+  }
+ }
+}

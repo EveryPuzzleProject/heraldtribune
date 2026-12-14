@@ -1,0 +1,100 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-10",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:38Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 299997,
+ "seconds": 14.7,
+ "usage": {
+  "input": 8,
+  "output": 1161,
+  "cache_read": 254601,
+  "cache_write": 44227
+ },
+ "dollars": 0.2953,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aada1c1df03f5808f.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:7c55ed7542343a36a545f80c97984fcaea75bf5b85d63039644c06f5eeb0b01c"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.2584,
+   "source": "sha256:2bb2b7a99137c45bb051a9da97ed3c59b6cb98862b57568d630aae76759ede3d"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b43",
+      "b44"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline under the title (Reinier Petri Ostrander). b43 is one big block that also runs on into the Situations Wanted ads below the clues; the Across/Down clues are its top part, b44 is the right clue column.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "75 of 404 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.9,
+     "share_valid": 0.887,
+     "says": "63 of the grid's 70 clue numbers start OCR lines in the areas named (90%, at least 40%); 63 of the 71 numbers read are start squares of the grid (89%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Solution of Yesterday's Puzzle",
+   "answers": {
+    "quote": "Solution of Yesterday's",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "notes": "Small filled grid under the clue lists; answers the previous day's Daily Cross-Word Puzzle.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Classified page 43 with the Daily Cross-Word Puzzle and yesterday's solution; one crossword.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

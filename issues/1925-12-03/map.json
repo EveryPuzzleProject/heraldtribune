@@ -1,0 +1,92 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-03",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:33Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 299404,
+ "seconds": 17.2,
+ "usage": {
+  "input": 8,
+  "output": 1196,
+  "cache_read": 219194,
+  "cache_write": 79006
+ },
+ "dollars": 0.4628,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aed757fab737d32e2.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:fa2874d2385c503eac488ec5969fcf696fb3b24aa47263511b6b8349553c426f"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25773,
+   "source": "sha256:0c8dbd5104814c1b15b213cae9c51d5cf12398e3f312d9cdff83b2cd3a86e7d0"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b43"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Byline By R. C. Mathes (b42 heading). b43 also takes in the Situations Wanted columns and the 'Solution of Yesterday's Puzzle' grid below the clues. The solution is presumably in the next day's paper, but this page does not say so.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "64 of 398 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.948,
+     "share_valid": 0.917,
+     "says": "55 of the grid's 58 clue numbers start OCR lines in the areas named (95%, at least 40%); 55 of the 60 numbers read are start squares of the grid (92%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "small filled answer grid 'Solution of Yesterday's Puzzle' under the clue list in the right column (about x 3700-4850, y 2950-3550); answers the previous day's puzzle"
+  }
+ ],
+ "notes": "One classified page with the Daily Cross-Word Puzzle in the right column.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

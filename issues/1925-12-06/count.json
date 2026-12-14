@@ -1,0 +1,207 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-12-06",
+ "publication": "nyht",
+ "made": "2026-12-14T20:05:49Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:29b17a00b74b85bba7e08e33aa38a5bfd621b6a266c5e481fbfd7d52eb0df82a",
+  "map.json": "sha256:87205a61624e93b3ac3c7676789a94c57a7a5c8eec1fe1292d5ed7eb54e4afe2"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "nyht1925-12-06",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "",
+   "grid": "s0-L000-g3",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x13",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Edward Lyndon ('For experts only'), no title. Across in b14+b18, Down 1-38 in b20, Down from 41 in the right column, which OCR merged into b9. Grid's right edge is cut by the finder box (columns 9-10 outside).",
+   "letter_grid": true
+  },
+  {
+   "pid": "nyht1925-12-06b",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "Little Peach",
+   "grid": "s0-L000-g1",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 63 of the grid's 68 clue numbers start OCR lines in the areas named (93%, at least 40%); 63 of the 73 numbers read are start squares of the grid (86%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By F. B. Adams Jr.; title given in the intro line. Across starts in b3; the rest (Across end and Down) is in the left part of b9, a merged OCR block that also holds clues of g3 and g2.",
+   "letter_grid": true
+  },
+  {
+   "pid": "nyht1925-12-06c",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the daily and Sunday crosswords",
+   "title": "",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x14",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 56 of the grid's 65 clue numbers start OCR lines in the areas named (86%, at least 40%); 56 of the 69 numbers read are start squares of the grid (81%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By Paul S. Smith, no title. Across is inside merged block b9 (lower middle); Down in b10 (b16 is a fragment of one Down clue). Finder box may cut the grid's right edge.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g4",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-06",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    109,
+    3702,
+    713,
+    4306
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "Last Sunday's Solutions",
+   "answers": {
+    "quote": "Last Sunday's Solutions",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L000-g5",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-06",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    398,
+    2417,
+    731,
+    3025
+   ],
+   "rows": 13,
+   "cols": 7,
+   "filled": true,
+   "title": "Last Sunday's Solutions",
+   "answers": {
+    "quote": "Last Sunday's Solutions",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L000-g6",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-06",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    121,
+    2603,
+    401,
+    3026
+   ],
+   "rows": 9,
+   "cols": 6,
+   "filled": true,
+   "title": "Last Sunday's Solutions",
+   "answers": {
+    "quote": "Last Sunday's Solutions",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L000-g7",
+   "page": "s0-L000",
+   "scan": "herald-tribune-1925-12-06",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    122,
+    2421,
+    403,
+    2606
+   ],
+   "rows": 4,
+   "cols": 6,
+   "filled": true,
+   "title": "Last Sunday's Solutions",
+   "answers": {
+    "quote": "Last Sunday's Solutions",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid missed",
+   "why": "A third filled solution grid under 'Last Sunday's Solutions', left column between the g5/g6/g7 grid and g4, OCR'd as text block b4; not in the grid list."
+  }
+ ],
+ "counts": {
+  "printed": 3,
+  "by_kind": {
+   "crossword": 3,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0,
+   "arrowword": 0
+  },
+  "in_scope": 3,
+  "letter_grid": 3,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 2,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 4,
+  "not_puzzles": 0,
+  "doubts": 1
+ }
+}

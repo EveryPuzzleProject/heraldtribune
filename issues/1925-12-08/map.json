@@ -1,0 +1,102 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-12-08",
+ "publication": "nyht",
+ "made": "2026-12-14T20:02:36Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/4 sha256:091b23bb1211",
+ "model": "claude-opus-5-5",
+ "tokens": 299565,
+ "seconds": 16.3,
+ "usage": {
+  "input": 8,
+  "output": 1326,
+  "cache_read": 254083,
+  "cache_write": 44148
+ },
+ "dollars": 0.2981,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa0086e1690897ce6.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:1249a70f382e4c865d7a51b0a15e605e9f01ad2645300f8adc16c41dd3f0ae1d"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.25728,
+   "source": "sha256:76a1a4f9a89f02d5f6f0abfb177a342e1df99917e1b6573e6e153e63c98fdaf6"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "crossword",
+   "title": "Daily Cross-Word Puzzle",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b37",
+      "b39"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "By J. A. Campbell (b36). Across and Down clues in b37 and b39 (second column); b37's box also runs down over the Situations Wanted Male classifieds below.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "94 of 364 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.953,
+     "share_valid": 0.871,
+     "says": "61 of the grid's 64 clue numbers start OCR lines in the areas named (95%, at least 40%); 61 of the 70 numbers read are start squares of the grid (87%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "Solution of Yesterday's Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Solution of Yesterday's",
+    "title": "Daily Cross-Word Puzzle"
+   },
+   "notes": "Small filled grid under the clues: solution to the previous day's Daily Cross-Word Puzzle.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Classified page 39; one daily crossword plus yesterday's solution.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

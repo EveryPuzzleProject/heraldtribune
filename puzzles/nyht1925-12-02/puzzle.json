@@ -1,0 +1,90 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyht1925-12-02",
+ "publication": "nyht",
+ "issue": "1925-12-02",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Daily Cross-Word Puzzle",
+ "pages": [
+  {
+   "source": "scan:herald-tribune-1925-12-02",
+   "scan": "herald-tribune-1925-12-02",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    3714,
+    684,
+    4862,
+    1833
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:248c39055517): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:herald-tribune-1925-12-02",
+   "scan": "herald-tribune-1925-12-02",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    3679,
+    1853,
+    4882,
+    6087
+   ],
+   "area_from": "OCR text blocks b44, b45 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b44",
+    "b45"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:c2e92b2a0e09bee8a7e7d48a6a5e91e41682f9a7af08edf16e0f0edef4df6471",
+  "map_json": "sha256:7cf1bd47c1c81fce911ed1faf3c48d5de133d0c36720f78c19f393bd86587f0a",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/4 sha256:091b23bb1211",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-05 herald-tribune-1925-12-05 leaf 0 box [4276, 2024, 4535, 2582], answer-layout, read 13x6 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 9 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1925-12-02/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-14T20:02:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-14T20:06:45Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  }
+ ]
+}
