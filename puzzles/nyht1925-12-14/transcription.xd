@@ -1,0 +1,93 @@
+Feature: Daily Cross-Word Puzzle
+Author: H. G. Latham
+Byline: By H. G. Latham
+
+
+RESTED#ERODES
+INTONE#MARINE
+OCA#DAY#PENCE
+TART#FEW#S#OM
+ESS#LEARN#ARE
+DE#FIN#YELLED
+##AIM###AIL##
+TORRID#IRE#BE
+RUT#TERMS#LEA
+IT#P#NAP#PITS
+ALTAR#GAP#LIT
+DAHLIA#REMADE
+SWEEPS#TRACER
+
+
+A1. Slept ~ RESTED
+A7. Wears away ~ ERODES
+A13. Recite ~ INTONE
+A14. Nautical ~ MARINE
+A15. Peruvian plant ~ OCA
+A16. Time period ~ DAY
+A18. Coins ~ PENCE
+A19. Bitter ~ TART
+A20. Some ~ FEW
+A22. Mystic word ~ OM
+A23. A letter ~ ESS
+A24. Acquire knowledge ~ LEARN
+A26. Measure ~ ARE
+A27. Prefix: of. ~ DE
+A28. Part of a fish ~ FIN
+A29. Howled ~ YELLED
+A31. Direct ~ AIM
+A32. Trouble ~ AIL
+A33. Sultry ~ TORRID
+A36. Anger ~ IRE
+A37. Part of the verb. ~ BE
+A39. Track ~ RUT
+A40. Conditions ~ TERMS
+A42. Meadow ~ LEA
+A43. Pronoun ~ IT
+A45. Short sleep ~ NAP
+A46. Holes ~ PITS
+A47. Communion table ~ ALTAR
+A50. Breach ~ GAP
+A52. Illuminated ~ LIT
+A53. Flower ~ DAHLIA
+A55. Rebuilt ~ REMADE
+A57. Clears away. ~ SWEEPS
+A58. One who traces ~ TRACER
+
+D1. Engaged in an uproar ~ RIOTED
+D2. To inclose ~ ENCASE
+D3. Distant worlds ~ STARS
+D4. Preposition ~ TO
+D5. Termination ~ END
+D6. Deprive of hearing ~ DEAFEN
+D7. Printers' measure ~ EM
+D8. Hit ~ RAP
+D9. Metals ~ ORES
+D10. Racket ~ DIN
+D11. Once more ~ ENCORE
+D12. Appeared ~ SEEMED
+D17. Verily ~ YEA
+D21. Askew ~ WRY
+D24. A check ~ LIMIT
+D25. Approaches ~ NEARS
+D26. Entire ~ ALL
+D28. A tree ~ FIR
+D30. Sleep. ~ LIE
+D31. Skill. ~ ART
+D33. Groups of three. ~ TRIADS
+D34. Bandit. ~ OUTLAW
+D35. Lair. ~ DEN
+D36. To bestow. ~ IMPART
+D37. Befall. ~ BETIDE
+D38. Festival. ~ EASTER
+D41. Fragment. ~ RAG
+D42. A flower. ~ LILAC
+D44. Wan. ~ PALE
+D48. Definite article. ~ THE
+D49. Tear. ~ RIP
+D51. By. ~ PER
+D54. Like. ~ AS
+D56. Parent. ~ MA
+
+
+Settled by a model, from sight: A57
+Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)

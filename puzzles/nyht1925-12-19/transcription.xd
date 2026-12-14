@@ -1,0 +1,109 @@
+Feature: Daily Cross-Word Puzzle
+Author: William B. Dwight
+Byline: By William B. Dwight
+
+
+DAM#ORPHANS#APE
+ATE#RELATES#BAA
+TOTE#DELTA#POTS
+APEX#SNORT#RUSE
+##SHE#ASA#GOT##
+AT#OMAR#CALF#AG
+SHARPLY#TREACLE
+POSTAL###DANITE
+ENHALOS#POMADES
+NG#TETE#ARET#RE
+##TIS#PAL#DIP##
+ECHO#CARAT#ORAL
+THEN#ELITE#NODE
+TAM#PRESENT#SIT
+ARE#MODESTY#EMS
+
+
+A1. Barrier. ~ DAM
+A4. Without parents. ~ ORPHANS
+A11. Monkey. ~ APE
+A14. Goddess of mischief. ~ ATE
+A15. Recites. ~ RELATES
+A16. Sheep's cry. ~ BAA
+A17. Carry. ~ TOTE
+A19. Alluvial land at river's mouth ~ DELTA
+A20. Receptacles. ~ POTS
+A21. Top. ~ APEX
+A22. Pig talk. ~ SNORT
+A23. Strategem. ~ RUSE
+A24. Pronoun. ~ SHE
+A26. Man's name. ~ ASA
+A27. Possessed. ~ GOT
+A28. Near. ~ AT
+A30. Persian poet. ~ OMAR
+A32. Young cow. ~ CALF
+A34. Symbol for silver. ~ AG
+A36. Keenly. ~ SHARPLY
+A38. Molasses. ~ TREACLE
+A40. Pertaining to the mail. ~ POSTAL
+A41. Member of former Mormon secret society. ~ DANITE
+A42. Surrounds with halo. ~ ENHALOS
+A44. Perfumes. ~ POMADES
+A45. No good (abbr.) ~ NG
+A46. The head (Fr.) ~ TETE
+A47. Old word for "to reckon." ~ ARET
+A48. Concerning. ~ RE
+A49. It is (contr.) ~ TIS
+A50. Comrade. ~ PAL
+A52. To immerse. ~ DIP
+A54. Reflected sound. ~ ECHO
+A56. Weight. ~ CARAT
+A58. Vocal. ~ ORAL
+A61. At that time. ~ THEN
+A62. Select society. ~ ELITE
+A63. Knob. ~ NODE
+A64. Head cover. ~ TAM
+A65. At hand. ~ PRESENT
+A67. Rest. ~ SIT
+A68. Part of "to be." ~ ARE
+A69. Shyness. ~ MODESTY
+A70. Printer's measure. ~ EMS
+
+D1. Facts. ~ DATA
+D2. At the top. ~ ATOP
+D3. Measures. ~ METES
+D4. Conjunction. ~ OR
+D5. Radicals. ~ REDS
+D6. Complete; absolute. ~ PLENARY
+D7. Luminous circles. ~ HALOS
+D8. To draw to. ~ ATTRACT
+D9. Tidy. ~ NEAT
+D10. Ocean liner (abbr.) ~ SS
+D11. Around. ~ ABOUT
+D12. Light blows. ~ PATS
+D13. Comfort. ~ EASE
+D18. Admonition. ~ EXHORTATION
+D20. Desecration. ~ PROFANATION
+D25. Surrounds. ~ EMPALES
+D27. Glittered. ~ GLEAMED
+D28. Tree. ~ ASPEN
+D29. Strap of leather. ~ THONG
+D31. Distribute. ~ ALLOT
+D33. Zeal. ~ ARDOR
+D34. Change. ~ ALTER
+D35. Barnyard fowl. ~ GEESE
+D37. Tree. ~ ASH
+D39. Spanish epic poem. ~ CID
+D43. Having leaves. ~ SEPALED
+D44. Roofs of mouths. ~ PALATES
+D49. Doctrine; subject. ~ THEME
+D51. To get up. ~ ARISE
+D53. Unpoetical writing. ~ PROSE
+D54. Girl's name. ~ ETTA
+D55. To burn. ~ CHAR
+D56. Kind of mackerel. ~ CERO
+D57. Portable shelter. ~ TENT
+D59. Dull. ~ ADIM
+D60. Allows. ~ LETS
+D65. Time of day (abbr.) ~ PM
+D66. Nickname of famous baseball player. ~ TY
+
+
+Solved, not read: D54
+Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)

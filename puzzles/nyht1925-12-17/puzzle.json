@@ -89,7 +89,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-14T20:02:51Z",
@@ -116,6 +116,269 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: herald-tribune-1925-12-18 leaf 0"
+  },
+  {
+   "at": "2026-12-14T20:19:34Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T20:21:16Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T20:22:02Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "308 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T20:22:09Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 79, loose 1, page only 0; squares grid loose, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T20:22:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T20:22:09Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: printed grid skips number 31 (30 then 32 in row 6); usual numbering would give 31 to the square printed 32 and shift all later numbers; reading 2: printed grid numbering skips 31 (28,29,30,32); standard numbering would give 31 to EGO; labels follow the print",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: printed grid skips number 31 (30 then 32 in row 6); usual numbering would give 31 to the square printed 32 and shift all later numbers; reading 2: printed grid numbering skips 31 (28,29,30,32); standard numbering would give 31 to EGO; labels follow the print"
+  ],
+  "waits": [
+   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+   "clue:A56: the readings differ (not adjudicated)",
+   "check labels-match: 80 clues for 80 slots; no clue for A31, A36, A38, A40, A47, A49, A52, A60, A65, A68, D33, D37; no slot for A33, A37, A39, A45, A48, A51, A57, A61, A67, A75, D36, D38",
+   "check answers-fit: reading 1: answer not the slot's: A32, A41, A42, A43, A44, A50, A53, A54, A55, A56, A66, A69; reading 2: answer not the slot's: A32, A41, A42, A43, A44, A50, A53, A54, A55, A56, A66, A69"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A56"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(numbering)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed grid skips number 31 (30 then 32 in row 6); usual numbering would give 31 to the square printed 32 and shift all later numbers"
+   },
+   {
+    "value": "clue:A56",
+    "reading": 1,
+    "where": "A56",
+    "wrote": "Point of compass.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Point of compass .",
+    "why": "stray dot with a space before it after compass, and a dot after Point of; taken as specks"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 1,
+    "where": "D46",
+    "wrote": "Furnishes with air.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Furnishes with air:",
+    "why": "final stop looks like a colon; likely a speck above the period"
+   },
+   {
+    "value": "cell:r10c2",
+    "reading": 1,
+    "where": "cell r10c2",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudge in key (FREER)"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "printed numbers (31 skipped)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed grid numbering skips 31 (28,29,30,32); standard numbering would give 31 to EGO; labels follow the print"
+   },
+   {
+    "value": "clue:A56",
+    "reading": 2,
+    "where": "A56",
+    "wrote": "Point of compass.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Point of . compass ,",
+    "why": "stray dot after \"of\" and comma-like mark before final period, likely specks"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 2,
+    "where": "D46",
+    "wrote": "Furnishes with air.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Furnishes with air:",
+    "why": "end mark smudged, looks like colon or period with speck"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "The \"E\" in Q. E. D.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The \"E\" in Q.E.D.",
+    "why": "wide letterspacing in Q. E. D."
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+    "kind": "rule"
+   },
+   {
+    "value": "clue:A56",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c9": 22,
+   "r4c11": 23,
+   "r5c4": 24,
+   "r5c7": 25,
+   "r5c8": 26,
+   "r5c11": 27,
+   "r6c1": 28,
+   "r6c2": 29,
+   "r6c3": 30,
+   "r6c7": 31,
+   "r6c11": 32,
+   "r6c13": 33,
+   "r6c14": 34,
+   "r6c15": 35,
+   "r7c1": 36,
+   "r7c6": 37,
+   "r7c9": 38,
+   "r7c10": 39,
+   "r8c1": 40,
+   "r8c5": 41,
+   "r8c10": 42,
+   "r8c13": 43,
+   "r9c1": 44,
+   "r9c4": 45,
+   "r9c7": 46,
+   "r9c9": 47,
+   "r9c12": 48,
+   "r10c1": 49,
+   "r10c7": 50,
+   "r10c8": 51,
+   "r10c11": 52,
+   "r11c4": 53,
+   "r11c7": 54,
+   "r11c11": 55,
+   "r12c1": 56,
+   "r12c2": 57,
+   "r12c3": 58,
+   "r12c6": 59,
+   "r12c9": 60,
+   "r12c10": 61,
+   "r12c13": 62,
+   "r12c14": 63,
+   "r12c15": 64,
+   "r13c1": 65,
+   "r13c6": 66,
+   "r13c8": 67,
+   "r13c12": 68,
+   "r14c1": 69,
+   "r14c6": 70,
+   "r14c12": 71,
+   "r15c1": 72,
+   "r15c6": 73,
+   "r15c12": 74
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline",
+    "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
+   }
+  ],
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Daily Cross-Word Puzzle",
+   "said": "Daily Cross-Word Puzzle",
+   "as": "Feature",
+   "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+   "decided": null
+  },
+  "transcription": "sha256:17050cda150a9d1d4864a7a6cc4fc020ebb1445935ef65973685ca0e58b10ffa",
+  "inputs": {
+   "readings/1.xd": "sha256:7b5ef5e8b22145fa48558dcbe90f40b4cd2dad6c3f61797f5dd11287e51aa771",
+   "readings/1.doubts.tsv": "sha256:875caf97d1845a41f0f5aaaec5f5ecb28821fc3b96bd4d6443ac96f2b32b2978",
+   "readings/2.xd": "sha256:12b8d638942b4f30cc2d2e4d09c80b1c45b95e3f35a695c8e1789ef66222ea11",
+   "readings/2.doubts.tsv": "sha256:cd357204b5cf540098efcc6b8a8acb159b4ffc28068e45097b81269493483253",
+   "compare.json": "sha256:767b7b2139f566ee713a4460f7fc5c8e95086103f18dad4f2f883719c5ae043b",
+   "trace.json": "sha256:87bca6d5a5c2cd4163d2c4643859252279d7e2cb072838231991588f4bfd8aaa",
+   "checks.json": "sha256:92a7b2d14d3d2bd117a55ef419accb6a25c38813060718d4541ed36e2b55dfb0",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+  }
+ }
 }

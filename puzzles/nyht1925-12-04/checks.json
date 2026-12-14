@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-14T20:21:31Z",
+ "inputs": {
+  "readings/1.xd": "sha256:0880078d4fd7a138e33d5dfcea4bca16b74be74e292adbbd7890b78eb3c8d5ee",
+  "readings/2.xd": "sha256:0880078d4fd7a138e33d5dfcea4bca16b74be74e292adbbd7890b78eb3c8d5ee",
+  "compare.json": "sha256:a616bbae2e12783c621db781aa5377f3ea5d54add8d366cf92450cbe15e4c19c",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:f0cbb5e3dbfc4fe2b5e7eb0ef49e6ca60f1e20d1779ab6136b72a74ff08cf497",
+  "trace.json": "sha256:c631e5a4552e33f6d9cdf5f2d50a605afadde83e1c685768defb2f20cd451e6c"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 5,
+ "failed": 1,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "64 clues for 64 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Fall in drops.” at A23, A43"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Title"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Fall in drops.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Fall in drops.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

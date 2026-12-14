@@ -1,0 +1,88 @@
+Feature: Daily Cross-Word Puzzle
+Author: Bernard Josephson
+Byline: By Bernard Josephson
+
+
+OPTICS#TREADS
+FROTHY#IAMBIC
+FIE#ALONG#EVA
+IS#ADVISES#IR
+COIL#ALE#ARNE
+ENSIGN#LADIES
+##AGO###INA##
+GRANTS#AMENDS
+LACE#ELL#STEW
+AT#DIVIDES#GO
+NIL#DETER#ERR
+COALER#RIFLED
+ENCASE#SNAKES
+
+
+A1. Science of vision. ~ OPTICS
+A7. Steps. ~ TREADS
+A13. Foamy. ~ FROTHY
+A14. A poetical rhythm. ~ IAMBIC
+A15. Expression of shaming. ~ FIE
+A16. Onward. ~ ALONG
+A18. Girl's name. ~ EVA
+A19. Exists. ~ IS
+A20. Counsels. ~ ADVISES
+A22. Prefix: not. ~ IR
+A23. To wind spirally. ~ COIL
+A25. A drink. ~ ALE
+A26. Wrote the music of "Rule Brittania." ~ ARNE
+A28. A flag. ~ ENSIGN
+A30. Gentlewomen. ~ LADIES
+A32. Gone by. ~ AGO
+A33. Girl's name. ~ INA
+A34. Allows. ~ GRANTS
+A37. Corrects. ~ AMENDS
+A40. To lash. ~ LACE
+A41. A cloth measure. ~ ELL
+A43. To cook slowly. ~ STEW
+A44. Preposition. ~ AT
+A45. Parts. ~ DIVIDES
+A48. To proceed. ~ GO
+A49. Nothing. ~ NIL
+A51. To prevent. ~ DETER
+A52. To do wrong. ~ ERR
+A53. A fuel transporter. ~ COALER
+A55. Pillaged. ~ RIFLED
+A57. To box up. ~ ENCASE
+A58. Reptiles. ~ SNAKES
+
+D1. Clerical department. ~ OFFICE
+D2. Jail. ~ PRISON
+D3. A digit. ~ TOE
+D4. Pronoun. ~ IT
+D5. African lake. ~ CHAD
+D6. Rustic. ~ SYLVAN
+D7. A spangled fabric. ~ TINSEL
+D8. To fume. ~ RAGE
+D9. Type measure. ~ EM
+D10. Man's nickname. ~ ABE
+D11. Superhuman. ~ DIVINE
+D12. Alarms. ~ SCARES
+D17. To lubricate. ~ OIL
+D20. Formed in line. ~ ALIGNED
+D21. Sorrow. ~ SADNESS
+D24. Son of Abraham. ~ ISAAC
+D27. Laughing. ~ RIANT
+D29. Received. ~ GOT
+D31. A purpose. ~ AIM
+D34. A glimpse. ~ GLANCE
+D35. An allowance. ~ RATION
+D36. Strict. ~ SEVERE
+D37. Small trees. ~ ALDERS
+D38. A grade. ~ DEGREE
+D39. Metal weapons. ~ SWORDS
+D42. Alighted. ~ LIT
+D46. Roman time reckoning. ~ IDES
+D47. British island. ~ ERIN
+D50. Gum. ~ LAC
+D52. Large deer. ~ ELK
+D54. Tone of the scale. ~ LA
+D56. Tone of the scale. ~ FA
+
+
+Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b97bbad4060132400e8ae8a460553a6b474362b04cda5d6b195a52e7697f2a52",
+  "s2-leaf0000": "sha256:42ee6e4bf2cbc0e0982cd9e12edd590410a85465ebfb520b3860a3e0a01b3438"
+ },
+ "tokens": 1133888,
+ "seconds": 89.8,
+ "made": "2026-12-14T20:19:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c7e5d904244715ba16e48331d8ff737aaaab8a64a8e0cda8e7f538402728ec1f",
+ "doubts": "sha256:bb29097561b2d31d7c3d2c00bb625ff55313fd386afca9f61120f307dedfa3a1",
+ "notes": "# NY Herald Tribune, Saturday 1925-12-19, Daily Cross-Word Puzzle, by William B. Dwight\n\nGRID: 15x15 (counted on the puzzle grid on leaf0000; 15 columns and 15 rows of squares).\n\n- Solution used: \"Solution of Saturday's Puzzle\" on s2-leaf0000 (Monday 1925-12-21), the grid outlined in s2-leaf0000_where.jpg. It is this puzzle's: its black-square pattern matches the puzzle grid square for square, and its entries fit the clues (1 Barrier DAM, 4 ORPHANS, 11 APE, 14 ATE, 16 BAA). The other key on leaf0000 (\"Solution of Yesterday's Puzzle\") is a different puzzle and was not used.\n- Headers: \"Daily Cross-Word Puzzle\" is the daily feature heading, so it is Feature, not Title; no title of its own is printed. Header also notes Ruth von Phul solved it in a \"bogey\" time of nine minutes (not transcribed).\n- Black squares are printed hatched/shaded; they are the lattice blacks (#). No circled or shaded letter squares.\n- Every grid word has a printed clue.\n- Clues are in four narrow columns under the grid; Down continues from the bottom of columns 1-2 into columns 3-4 (25 Down onward).\n- Print issues: D54 first word badly broken (\"Girl's\"); D49 \"Doctrine\" has a faint o; A23 printed \"Strategem\" (kept as printed).\n\nSELF-CHECK: script over out.xd: grid 15x15, all rows equal length; 44 across slots / 44 across clues, 38 down slots / 38 down clues; clue numbers match the grid's numbering exactly; every answer taken from the grid so lengths match slots. OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 8399,
+  "cache_read": 1060410,
+  "cache_write": 65053
+ },
+ "dollars": 0.7054,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a28626afb1690ade6.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,2805 @@
+{
+ "format": "run-results/1",
+ "publication": "nyht",
+ "made": "2026-12-14T20:23:21Z",
+ "tool": "blitz 0.1.0",
+ "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
+ "batches": [
+  {
+   "batch": "nyht-1925-12",
+   "puzzles": 27,
+   "missing": [],
+   "began": "2026-12-14",
+   "issues": [
+    {
+     "issue": "1925-12-01",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298348,
+     "map_seconds": 15.8,
+     "map_dollars": 0.4578,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-02",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 300302,
+     "map_seconds": 16.7,
+     "map_dollars": 0.4661,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-03",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 299404,
+     "map_seconds": 17.2,
+     "map_dollars": 0.4628,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-04",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 301416,
+     "map_seconds": 16.2,
+     "map_dollars": 0.4663,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-05",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 300605,
+     "map_seconds": 16.9,
+     "map_dollars": 0.2992,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-07",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298897,
+     "map_seconds": 16.4,
+     "map_dollars": 0.2953,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-08",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 299565,
+     "map_seconds": 16.3,
+     "map_dollars": 0.2981,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-09",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 299416,
+     "map_seconds": 21.7,
+     "map_dollars": 0.307,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-10",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 299997,
+     "map_seconds": 14.7,
+     "map_dollars": 0.2953,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-11",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298340,
+     "map_seconds": 13.6,
+     "map_dollars": 0.2913,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-12",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298965,
+     "map_seconds": 16.8,
+     "map_dollars": 0.2973,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-14",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 459495,
+     "map_seconds": 29.1,
+     "map_dollars": 0.357,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-15",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 301425,
+     "map_seconds": 16.7,
+     "map_dollars": 0.3016,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-16",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 300970,
+     "map_seconds": 13.8,
+     "map_dollars": 0.2959,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-17",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298831,
+     "map_seconds": 14.0,
+     "map_dollars": 0.2909,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-18",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 297030,
+     "map_seconds": 13.2,
+     "map_dollars": 0.2869,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-19",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298458,
+     "map_seconds": 18.1,
+     "map_dollars": 0.3016,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-21",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 297897,
+     "map_seconds": 14.6,
+     "map_dollars": 0.2917,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-22",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 539007,
+     "map_seconds": 27.0,
+     "map_dollars": 0.369,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-23",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298683,
+     "map_seconds": 17.1,
+     "map_dollars": 0.2994,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-24",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 539404,
+     "map_seconds": 25.6,
+     "map_dollars": 0.3692,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-25",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 297744,
+     "map_seconds": 14.5,
+     "map_dollars": 0.2925,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-26",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 299020,
+     "map_seconds": 18.5,
+     "map_dollars": 0.3028,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-28",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 298277,
+     "map_seconds": 12.6,
+     "map_dollars": 0.2892,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-29",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 296065,
+     "map_seconds": 12.6,
+     "map_dollars": 0.2864,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-30",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 297247,
+     "map_seconds": 15.4,
+     "map_dollars": 0.2929,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    },
+    {
+     "issue": "1925-12-31",
+     "printed": 1,
+     "in_scope": 1,
+     "out": 0,
+     "map_tokens": 300338,
+     "map_seconds": 18.7,
+     "map_dollars": 0.3097,
+     "map_measured": true,
+     "mapped": true,
+     "map_unmeasured_attempts": 0,
+     "counted": true
+    }
+   ],
+   "printed": {
+    "issues": 27,
+    "printed": 27,
+    "in_scope": 27,
+    "out": 0
+   },
+   "states": {
+    "counted": 0,
+    "located": 0,
+    "read": 0,
+    "settled": 0,
+    "shipped": 0,
+    "waiting": 13,
+    "held": 14,
+    "out": 0
+   },
+   "shipped_by_grade": {},
+   "held_by_reason": {
+    "pages (solution)": 13,
+    "shape": 1
+   },
+   "reopened": [],
+   "accuracy": {
+    "audited_values": 0,
+    "wrong": 0,
+    "puzzles": 0,
+    "says": "no audit yet"
+   },
+   "cost": {
+    "model": {
+     "tokens": 38121835,
+     "seconds": 2902.9,
+     "readings": 28,
+     "adjudicator_tokens": 283620,
+     "dollars": 21.79,
+     "measured": 29,
+     "hours": 0.81,
+     "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
+    },
+    "harvest_map": {
+     "tokens": 8715146,
+     "seconds": 463.8,
+     "hours": 0.13,
+     "dollars": 8.87,
+     "from": "issues/<issue>/map.json tokens and seconds, shared evenly among each issue's puzzles in scope"
+    },
+    "operating": {
+     "tokens": 0,
+     "hours": 0.05,
+     "owner_messages": 0,
+     "rows": [
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "nyht 1925-12-01 1925-12-02 1925-12-03 1925-12-04 1925-12-05 1925-12-07 1925-12-08 1925-12-09 1925-12-10 1925-12-11 1925-12-12 1925-12-14 1925-12-15 1925-12-16 1925-12-17 1925-12-18 1925-12-19 1925-12-21 1925-12-22 1925-12-23 1925-12-24 1925-12-25 1925-12-26 1925-12-28 1925-12-29 1925-12-30 1925-12-31: blitz drive, stages harvest, map, pair",
+       "tokens": "0",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 27 map the session ran as subagents ($8.87 from their transcripts, counted in their records, not here); wall clock 0.8 min; 0 exception(s); summary nyht-1925-12-20261214T150312.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "nyht 1925-12-01 1925-12-02 1925-12-03 1925-12-04 1925-12-05 1925-12-07 1925-12-08 1925-12-09 1925-12-10 1925-12-11 1925-12-12 1925-12-14 1925-12-15 1925-12-16 1925-12-17 1925-12-18 1925-12-19 1925-12-21 1925-12-22 1925-12-23 1925-12-24 1925-12-25 1925-12-26 1925-12-28 1925-12-29 1925-12-30 1925-12-31: blitz drive, stages harvest, map, pair, batch, read",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 7 read the session ran as subagents ($5.25 from their transcripts, counted in their records, not here); wall clock 0.3 min; 0 exception(s); summary nyht-1925-12-20261214T151148.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "nyht 1925-12-01 1925-12-02 1925-12-03 1925-12-04 1925-12-05 1925-12-07 1925-12-08 1925-12-09 1925-12-10 1925-12-11 1925-12-12 1925-12-14 1925-12-15 1925-12-16 1925-12-17 1925-12-18 1925-12-19 1925-12-21 1925-12-22 1925-12-23 1925-12-24 1925-12-25 1925-12-26 1925-12-28 1925-12-29 1925-12-30 1925-12-31: blitz drive, stages read",
+       "tokens": "0",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 2 read the session ran as subagents ($1.60 from their transcripts, counted in their records, not here); wall clock 0.4 min; 0 exception(s); summary nyht-1925-12-20261214T151327.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "nyht 1925-12-01 1925-12-02 1925-12-03 1925-12-04 1925-12-05 1925-12-07 1925-12-08 1925-12-09 1925-12-10 1925-12-11 1925-12-12 1925-12-14 1925-12-15 1925-12-16 1925-12-17 1925-12-18 1925-12-19 1925-12-21 1925-12-22 1925-12-23 1925-12-24 1925-12-25 1925-12-26 1925-12-28 1925-12-29 1925-12-30 1925-12-31: blitz drive, stages read",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 15 read the session ran as subagents ($11.47 from their transcripts, counted in their records, not here); wall clock 0.2 min; 0 exception(s); summary nyht-1925-12-20261214T151941.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "nyht 1925-12-01 1925-12-02 1925-12-03 1925-12-04 1925-12-05 1925-12-07 1925-12-08 1925-12-09 1925-12-10 1925-12-11 1925-12-12 1925-12-14 1925-12-15 1925-12-16 1925-12-17 1925-12-18 1925-12-19 1925-12-21 1925-12-22 1925-12-23 1925-12-24 1925-12-25 1925-12-26 1925-12-28 1925-12-29 1925-12-30 1925-12-31: blitz drive, stages read, settle, adjudicate",
+       "tokens": "0",
+       "hours": "0.03",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 4 read the session ran as subagents ($3.23 from their transcripts, counted in their records, not here); wall clock 1.5 min; 0 exception(s); summary nyht-1925-12-20261214T152246.json"
+      }
+     ],
+     "dollars": 0.0,
+     "from": "batches/nyht-1925-12.cost.tsv"
+    },
+    "development": {
+     "tokens": 0,
+     "hours": 0,
+     "owner_messages": 0,
+     "dollars": 0,
+     "rows": [],
+     "from": "no development rows"
+    },
+    "tokens": 46836981,
+    "hours": 0.99,
+    "owner_messages": 0,
+    "dollars": 30.67,
+    "measured": {
+     "tasks": 56,
+     "measured": 56,
+     "unmeasured_attempts": 0,
+     "floor": false,
+     "says": "dollars measured for all 56 model tasks (from each task's own usage)"
+    },
+    "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
+    "per_shipped": {
+     "tokens": null,
+     "hours": null,
+     "owner_messages": null,
+     "dollars": null
+    }
+   },
+   "boxes": {
+    "puzzles": 14,
+    "values": {
+     "clues": {
+      "tight": 934,
+      "loose": 17,
+      "page": 1
+     },
+     "headers": {
+      "tight": 38,
+      "loose": 4,
+      "page": 0
+     }
+    },
+    "tight": 972,
+    "of": 994,
+    "share": 0.9779,
+    "squares": {
+     "grid": {
+      "tight": 7,
+      "loose": 7
+     },
+     "solution": {
+      "loose": 11,
+      "none": 3
+     }
+    },
+    "difficulty": {
+     "tight": 0,
+     "loose": 0,
+     "page": 0,
+     "not traced": 0
+    },
+    "from": "each puzzle's trace.json counts (clue lines and headers) and its squares; Difficulty from the value itself, for each transcription that has one"
+   },
+   "waits": [
+    {
+     "pid": "nyht1925-12-01",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-01",
+      "leaf": 0,
+      "area": [
+       3676,
+       879,
+       4811,
+       2037
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:643230ada79a): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-01&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-02",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-05 herald-tribune-1925-12-05 leaf 0 box [4276, 2024, 4535, 2582], answer-layout, read 13x6 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 9 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-02",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-02",
+      "leaf": 0,
+      "area": [
+       3714,
+       684,
+       4862,
+       1833
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:248c39055517): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-03",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-05 herald-tribune-1925-12-05 leaf 0 box [4276, 2024, 4535, 2582], answer-layout, read 13x6 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 12 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-03",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-03",
+      "leaf": 0,
+      "area": [
+       3707,
+       709,
+       4848,
+       1859
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:58f5c9edbf98): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-04",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-04",
+      "leaf": 0,
+      "area": [
+       3667,
+       844,
+       4817,
+       2002
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:56f1d7219b40): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-04&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-04",
+     "title": "",
+     "value": "clue:A7",
+     "why": "reading 2 proposes 'Venom' be corrected to 'Venom.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-04",
+      "leaf": 0,
+      "area": [
+       3667,
+       844,
+       4817,
+       2002
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:56f1d7219b40): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-04&v=clue:A7",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "nyht1925-12-04",
+     "title": "",
+     "value": "clue:D9",
+     "why": "reading 2 proposes 'out' be corrected to 'out.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-04",
+      "leaf": 0,
+      "area": [
+       3667,
+       844,
+       4817,
+       2002
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:56f1d7219b40): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-04&v=clue:D9",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "nyht1925-12-05",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-05",
+      "leaf": 0,
+      "area": [
+       3676,
+       653,
+       4812,
+       1794
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:8e91d7c4b37b): its quad's bounding box, grid s0-L000-g1 11x11"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-05&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-07",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-07",
+      "leaf": 0,
+      "area": [
+       3708,
+       699,
+       4868,
+       1861
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bc38e2c555db): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-07&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-07",
+     "title": "",
+     "value": "clue:A26",
+     "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-07",
+      "leaf": 0,
+      "area": [
+       3708,
+       699,
+       4868,
+       1861
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bc38e2c555db): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-07&v=clue:A26",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "nyht1925-12-08",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-08 herald-tribune-1925-12-08 leaf 0 box [4271, 2643, 4826, 3197], answer-layout, read 13x13 against the puzzle's 16x16; its squares on the puzzle's, where it lies inside it: 38 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-08",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-08",
+      "leaf": 0,
+      "area": [
+       3675,
+       783,
+       4845,
+       1947
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:db113478f17a): its quad's bounding box, grid s0-L000-g1 16x16"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-09",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-15 herald-tribune-1925-12-15 leaf 0 box [4364, 2685, 4898, 3251], answer-layout, read 13x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 35 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-09",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-09",
+      "leaf": 0,
+      "area": [
+       3670,
+       783,
+       4812,
+       1931
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fc8058f7ef88): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-10",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-15 herald-tribune-1925-12-15 leaf 0 box [4364, 2685, 4898, 3251], answer-layout, read 13x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 35 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-10",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-10",
+      "leaf": 0,
+      "area": [
+       3676,
+       708,
+       4860,
+       1880
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:7914bd5baddb): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-11",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-15 herald-tribune-1925-12-15 leaf 0 box [4364, 2685, 4898, 3251], answer-layout, read 13x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 34 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-11",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-11",
+      "leaf": 0,
+      "area": [
+       3743,
+       836,
+       4926,
+       2006
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e533c3078b62): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-12",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-12",
+      "leaf": 0,
+      "area": [
+       3735,
+       790,
+       4904,
+       1955
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9f9ac74681b3): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-12&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-14",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-14",
+      "leaf": 0,
+      "area": [
+       3732,
+       776,
+       4902,
+       1966
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:840128e6d719): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-14&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-14",
+     "title": "",
+     "value": "clue:A23",
+     "why": "the readings differ (the text's box is loose)",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-14",
+      "leaf": 0,
+      "area": [
+       3732,
+       776,
+       4902,
+       1966
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:840128e6d719): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-14&v=clue:A23",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyht1925-12-14",
+     "title": "",
+     "value": "clue:D8",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-14",
+      "leaf": 0,
+      "area": [
+       3732,
+       776,
+       4902,
+       1966
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:840128e6d719): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-14&v=clue:D8",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "nyht1925-12-15",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-15",
+      "leaf": 0,
+      "area": [
+       3774,
+       1000,
+       4956,
+       2169
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:96bef281ffdb): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-15&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-16",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-16 herald-tribune-1925-12-16 leaf 0 box [4513, 2248, 4860, 2805], answer-layout, read 13x8 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 25 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-16",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-16",
+      "leaf": 0,
+      "area": [
+       3714,
+       696,
+       4886,
+       1837
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:7bfd07f42d88): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-17",
+     "title": "",
+     "value": "",
+     "why": "held: shape: reading 1: printed grid skips number 31 (30 then 32 in row 6); usual numbering would give 31 to the square printed 32 and shift all later numbers; reading 2: printed grid numbering skips 31 (28,29,30,32); standard numbering would give 31 to EGO; labels follow the print",
+     "link": "/review/puzzle/?p=nyht1925-12-17",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-17",
+      "leaf": 0,
+      "area": [
+       3716,
+       793,
+       4874,
+       1960
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fc3407ea9c57): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
+    },
+    {
+     "pid": "nyht1925-12-18",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-18",
+      "leaf": 0,
+      "area": [
+       3681,
+       741,
+       4842,
+       1892
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0884ac4b4624): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-18&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-19",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-19",
+      "leaf": 0,
+      "area": [
+       3730,
+       720,
+       4875,
+       1874
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e6937df69fa8): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-19&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-21",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-12-24 herald-tribune-1925-12-24 leaf 0 box [4259, 2409, 4745, 2943], answer-layout: 47 squares disagree, at most 21 for a fit)",
+     "link": "/review/puzzle/?p=nyht1925-12-21",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-21",
+      "leaf": 0,
+      "area": [
+       3731,
+       885,
+       4892,
+       2047
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a8f2867220b2): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-22",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-22",
+      "leaf": 0,
+      "area": [
+       3737,
+       821,
+       4904,
+       1980
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:66e320731469): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-22&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-23",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-23",
+      "leaf": 0,
+      "area": [
+       3757,
+       788,
+       4922,
+       1951
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:10f8c2451385): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-23&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-24",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-24",
+      "leaf": 0,
+      "area": [
+       3665,
+       786,
+       4842,
+       1945
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5c6aca07cc51): its quad's bounding box, grid s0-L000-g1 14x14"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-24&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-24",
+     "title": "",
+     "value": "cell:r4c12",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-24",
+      "leaf": 0,
+      "area": [
+       3665,
+       786,
+       4842,
+       1945
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5c6aca07cc51): its quad's bounding box, grid s0-L000-g1 14x14"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-24&v=cell:r4c12",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyht1925-12-24",
+     "title": "",
+     "value": "clue:A50",
+     "why": "reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-24",
+      "leaf": 0,
+      "area": [
+       3665,
+       786,
+       4842,
+       1945
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5c6aca07cc51): its quad's bounding box, grid s0-L000-g1 14x14"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-24&v=clue:A50",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "nyht1925-12-25",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): the issue its key would print in (1926-01-01) is not saved, and no key in the issues searched fits (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout, read 13x13 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 63 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-25",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-25",
+      "leaf": 0,
+      "area": [
+       3715,
+       714,
+       4900,
+       1890
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:73971df9f8e6): its quad's bounding box, grid s0-L000-g1 15x15"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-26",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): the issue its key would print in (1926-01-01, 1926-01-02) is not saved, and no key in the issues searched fits (nearest: 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout: 26 squares disagree, at most 21 for a fit)",
+     "link": "/review/puzzle/?p=nyht1925-12-26",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-26",
+      "leaf": 0,
+      "area": [
+       3698,
+       814,
+       4867,
+       1976
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ffa154c8319d): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-28",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): the issue its key would print in (1926-01-01, 1926-01-02, 1926-01-03, 1926-01-04) is not saved, and no key in the issues searched fits (nearest: 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout: 39 squares disagree, at most 21 for a fit)",
+     "link": "/review/puzzle/?p=nyht1925-12-28",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-28",
+      "leaf": 0,
+      "area": [
+       3767,
+       785,
+       4944,
+       1940
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5aadf98a25ce): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-29",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): the issue its key would print in (1926-01-01, 1926-01-02, 1926-01-03, 1926-01-04, 1926-01-05) is not saved, and no key in the issues searched fits (nearest: 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout: 25 squares disagree, at most 21 for a fit)",
+     "link": "/review/puzzle/?p=nyht1925-12-29",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-29",
+      "leaf": 0,
+      "area": [
+       3777,
+       817,
+       4956,
+       1986
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3f037fdd65ce): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    },
+    {
+     "pid": "nyht1925-12-30",
+     "title": "",
+     "value": "header:Title",
+     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-30",
+      "leaf": 0,
+      "area": [
+       3760,
+       793,
+       4928,
+       1951
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b31d3763bc76): its quad's bounding box, grid s0-L000-g1 13x13"
+     },
+     "link": "/review/puzzle/?p=nyht1925-12-30&v=header:Title",
+     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
+    },
+    {
+     "pid": "nyht1925-12-31",
+     "title": "Daily Cross-Word Puzzle",
+     "value": "",
+     "why": "held: pages (solution): the issue its key would print in (1926-01-01, 1926-01-02, 1926-01-03, 1926-01-04, 1926-01-05, 1926-01-06, 1926-01-07) is not saved, and no key in the issues searched fits (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout, read 13x13 against the puzzle's 14x14; its squares on the puzzle's, where it lies inside it: 45 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)",
+     "link": "/review/puzzle/?p=nyht1925-12-31",
+     "thumb": {
+      "scan": "herald-tribune-1925-12-31",
+      "leaf": 0,
+      "area": [
+       3740,
+       709,
+       4923,
+       1861
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:145b38d4d7ea): its quad's bounding box, grid s0-L000-g1 14x14"
+     },
+     "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
+    }
+   ],
+   "rows": [
+    {
+     "pid": "nyht1925-12-01",
+     "issue": "1925-12-01",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2435963,
+      "seconds": 231.4,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5535,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-01",
+      "leaf": 0,
+      "area": [
+       3676,
+       879,
+       4811,
+       2037
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:643230ada79a): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-02",
+     "issue": "1925-12-02",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-05 herald-tribune-1925-12-05 leaf 0 box [4276, 2024, 4535, 2582], answer-layout, read 13x6 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 9 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-02",
+      "leaf": 0,
+      "area": [
+       3714,
+       684,
+       4862,
+       1833
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:248c39055517): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-03",
+     "issue": "1925-12-03",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-05 herald-tribune-1925-12-05 leaf 0 box [4276, 2024, 4535, 2582], answer-layout, read 13x6 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 12 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-03",
+      "leaf": 0,
+      "area": [
+       3707,
+       709,
+       4848,
+       1859
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:58f5c9edbf98): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-04",
+     "issue": "1925-12-04",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      },
+      {
+       "value": "clue:A7",
+       "why": "reading 2 proposes 'Venom' be corrected to 'Venom.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      },
+      {
+       "value": "clue:D9",
+       "why": "reading 2 proposes 'out' be corrected to 'out.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+      "clue:A7: reading 2 proposes 'Venom' be corrected to 'Venom.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+      "clue:D9: reading 2 proposes 'out' be corrected to 'out.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2882920,
+      "seconds": 196.5,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4824,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-04",
+      "leaf": 0,
+      "area": [
+       3667,
+       844,
+       4817,
+       2002
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:56f1d7219b40): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-05",
+     "issue": "1925-12-05",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2068198,
+      "seconds": 143.3,
+      "adjudicator_tokens": 0,
+      "dollars": 1.2155,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-05",
+      "leaf": 0,
+      "area": [
+       3676,
+       653,
+       4812,
+       1794
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:8e91d7c4b37b): its quad's bounding box, grid s0-L000-g1 11x11"
+     }
+    },
+    {
+     "pid": "nyht1925-12-07",
+     "issue": "1925-12-07",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      },
+      {
+       "value": "clue:A26",
+       "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+      "clue:A26: reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2614264,
+      "seconds": 171.2,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4467,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-07",
+      "leaf": 0,
+      "area": [
+       3708,
+       699,
+       4868,
+       1861
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:bc38e2c555db): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-08",
+     "issue": "1925-12-08",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-08 herald-tribune-1925-12-08 leaf 0 box [4271, 2643, 4826, 3197], answer-layout, read 13x13 against the puzzle's 16x16; its squares on the puzzle's, where it lies inside it: 38 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-08",
+      "leaf": 0,
+      "area": [
+       3675,
+       783,
+       4845,
+       1947
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:db113478f17a): its quad's bounding box, grid s0-L000-g1 16x16"
+     }
+    },
+    {
+     "pid": "nyht1925-12-09",
+     "issue": "1925-12-09",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-15 herald-tribune-1925-12-15 leaf 0 box [4364, 2685, 4898, 3251], answer-layout, read 13x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 35 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-09",
+      "leaf": 0,
+      "area": [
+       3670,
+       783,
+       4812,
+       1931
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fc8058f7ef88): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-10",
+     "issue": "1925-12-10",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-15 herald-tribune-1925-12-15 leaf 0 box [4364, 2685, 4898, 3251], answer-layout, read 13x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 35 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-10",
+      "leaf": 0,
+      "area": [
+       3676,
+       708,
+       4860,
+       1880
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:7914bd5baddb): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-11",
+     "issue": "1925-12-11",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-15 herald-tribune-1925-12-15 leaf 0 box [4364, 2685, 4898, 3251], answer-layout, read 13x12 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 34 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-11",
+      "leaf": 0,
+      "area": [
+       3743,
+       836,
+       4926,
+       2006
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e533c3078b62): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-12",
+     "issue": "1925-12-12",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2211919,
+      "seconds": 198.0,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4211,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-12",
+      "leaf": 0,
+      "area": [
+       3735,
+       790,
+       4904,
+       1955
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:9f9ac74681b3): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-14",
+     "issue": "1925-12-14",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      },
+      {
+       "value": "clue:A23",
+       "why": "the readings differ (the text's box is loose)",
+       "kind": "differ"
+      },
+      {
+       "value": "clue:D8",
+       "why": "no box on the page",
+       "kind": "nobox"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+      "clue:A23: the readings differ (the text's box is loose)",
+      "no box on the page for 1 clue(s): D8"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2649721,
+      "seconds": 203.8,
+      "adjudicator_tokens": 283620,
+      "dollars": 1.7367,
+      "tasks": 3,
+      "measured": 3,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-14",
+      "leaf": 0,
+      "area": [
+       3732,
+       776,
+       4902,
+       1966
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:840128e6d719): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-15",
+     "issue": "1925-12-15",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3875366,
+      "seconds": 236.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.8396,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-15",
+      "leaf": 0,
+      "area": [
+       3774,
+       1000,
+       4956,
+       2169
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:96bef281ffdb): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-16",
+     "issue": "1925-12-16",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-16 herald-tribune-1925-12-16 leaf 0 box [4513, 2248, 4860, 2805], answer-layout, read 13x8 against the puzzle's 13x13; its squares on the puzzle's, where it lies inside it: 25 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-16",
+      "leaf": 0,
+      "area": [
+       3714,
+       696,
+       4886,
+       1837
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:7bfd07f42d88): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-17",
+     "issue": "1925-12-17",
+     "title": "",
+     "state": "held",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "shape"
+     ],
+     "held_why": [
+      "shape: reading 1: printed grid skips number 31 (30 then 32 in row 6); usual numbering would give 31 to the square printed 32 and shift all later numbers; reading 2: printed grid numbering skips 31 (28,29,30,32); standard numbering would give 31 to EGO; labels follow the print"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2918158,
+      "seconds": 241.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.7008,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-17",
+      "leaf": 0,
+      "area": [
+       3716,
+       793,
+       4874,
+       1960
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:fc3407ea9c57): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-18",
+     "issue": "1925-12-18",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [
+      {
+       "value": "clue:D29",
+       "printed": "Metalic",
+       "meant": "Metallic",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 2939059,
+      "seconds": 214.2,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5812,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-18",
+      "leaf": 0,
+      "area": [
+       3681,
+       741,
+       4842,
+       1892
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:0884ac4b4624): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-19",
+     "issue": "1925-12-19",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [
+      {
+       "value": "clue:A23",
+       "printed": "Strategem.",
+       "meant": "Stratagem.",
+       "by": "reading 1",
+       "class": "letters"
+      }
+     ],
+     "model": {
+      "readings": 2,
+      "tokens": 2592611,
+      "seconds": 186.8,
+      "adjudicator_tokens": 0,
+      "dollars": 1.4697,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-19",
+      "leaf": 0,
+      "area": [
+       3730,
+       720,
+       4875,
+       1874
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:e6937df69fa8): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-21",
+     "issue": "1925-12-21",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-12-24 herald-tribune-1925-12-24 leaf 0 box [4259, 2409, 4745, 2943], answer-layout: 47 squares disagree, at most 21 for a fit)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-21",
+      "leaf": 0,
+      "area": [
+       3731,
+       885,
+       4892,
+       2047
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:a8f2867220b2): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-22",
+     "issue": "1925-12-22",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2428075,
+      "seconds": 207.9,
+      "adjudicator_tokens": 0,
+      "dollars": 1.5205,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-22",
+      "leaf": 0,
+      "area": [
+       3737,
+       821,
+       4904,
+       1980
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:66e320731469): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-23",
+     "issue": "1925-12-23",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3120290,
+      "seconds": 214.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.6605,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-23",
+      "leaf": 0,
+      "area": [
+       3757,
+       788,
+       4922,
+       1951
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:10f8c2451385): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-24",
+     "issue": "1925-12-24",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      },
+      {
+       "value": "cell:r4c12",
+       "why": "the readings differ (not adjudicated)",
+       "kind": "differ"
+      },
+      {
+       "value": "clue:A50",
+       "why": "reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+       "kind": "correction"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+      "cell:r4c12: the readings differ (not adjudicated)",
+      "clue:A50: reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 3271617,
+      "seconds": 292.1,
+      "adjudicator_tokens": 0,
+      "dollars": 1.8624,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-24",
+      "leaf": 0,
+      "area": [
+       3665,
+       786,
+       4842,
+       1945
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5c6aca07cc51): its quad's bounding box, grid s0-L000-g1 14x14"
+     }
+    },
+    {
+     "pid": "nyht1925-12-25",
+     "issue": "1925-12-25",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): the issue its key would print in (1926-01-01) is not saved, and no key in the issues searched fits (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout, read 13x13 against the puzzle's 15x15; its squares on the puzzle's, where it lies inside it: 63 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-25",
+      "leaf": 0,
+      "area": [
+       3715,
+       714,
+       4900,
+       1890
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:73971df9f8e6): its quad's bounding box, grid s0-L000-g1 15x15"
+     }
+    },
+    {
+     "pid": "nyht1925-12-26",
+     "issue": "1925-12-26",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): the issue its key would print in (1926-01-01, 1926-01-02) is not saved, and no key in the issues searched fits (nearest: 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout: 26 squares disagree, at most 21 for a fit)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-26",
+      "leaf": 0,
+      "area": [
+       3698,
+       814,
+       4867,
+       1976
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:ffa154c8319d): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-28",
+     "issue": "1925-12-28",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): the issue its key would print in (1926-01-01, 1926-01-02, 1926-01-03, 1926-01-04) is not saved, and no key in the issues searched fits (nearest: 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout: 39 squares disagree, at most 21 for a fit)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-28",
+      "leaf": 0,
+      "area": [
+       3767,
+       785,
+       4944,
+       1940
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:5aadf98a25ce): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-29",
+     "issue": "1925-12-29",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): the issue its key would print in (1926-01-01, 1926-01-02, 1926-01-03, 1926-01-04, 1926-01-05) is not saved, and no key in the issues searched fits (nearest: 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout: 25 squares disagree, at most 21 for a fit)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-29",
+      "leaf": 0,
+      "area": [
+       3777,
+       817,
+       4956,
+       1986
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:3f037fdd65ce): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-30",
+     "issue": "1925-12-30",
+     "title": "",
+     "state": "waiting",
+     "publication": "nyht",
+     "rule_proposed": {
+      "rule": "standing_headings",
+      "name": "Daily Cross-Word Puzzle",
+      "said": "Daily Cross-Word Puzzle",
+      "as": "Feature",
+      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+      "decided": null
+     },
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [],
+     "held_why": [],
+     "out": null,
+     "waits_on": [
+      {
+       "value": "header:Title",
+       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+       "kind": "rule"
+      }
+     ],
+     "waits": [
+      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+     ],
+     "unconfirmed": [],
+     "model": {
+      "readings": 2,
+      "tokens": 2113674,
+      "seconds": 166.4,
+      "adjudicator_tokens": 0,
+      "dollars": 1.3031,
+      "tasks": 2,
+      "measured": 2,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-30",
+      "leaf": 0,
+      "area": [
+       3760,
+       793,
+       4928,
+       1951
+      ],
+      "from": "grid page, the grid finder (layout stage, record sha256:b31d3763bc76): its quad's bounding box, grid s0-L000-g1 13x13"
+     }
+    },
+    {
+     "pid": "nyht1925-12-31",
+     "issue": "1925-12-31",
+     "title": "Daily Cross-Word Puzzle",
+     "state": "held",
+     "publication": "nyht",
+     "grade": null,
+     "xdid": "",
+     "shipped_before": false,
+     "held": [
+      "pages (solution)"
+     ],
+     "held_why": [
+      "pages (solution): the issue its key would print in (1926-01-01, 1926-01-02, 1926-01-03, 1926-01-04, 1926-01-05, 1926-01-06, 1926-01-07) is not saved, and no key in the issues searched fits (nearest: a key headed “Solution of Yesterday's Puzzle”, 1925-12-31 herald-tribune-1925-12-31 leaf 0 box [4342, 2410, 4907, 2965], answer-layout, read 13x13 against the puzzle's 14x14; its squares on the puzzle's, where it lies inside it: 45 disagree: a size misread, the key's or the grid's; not paired, since a key of another size is never taken: pin it (rules/pins.tsv) once a person has checked it)"
+     ],
+     "out": null,
+     "waits_on": [],
+     "waits": [],
+     "unconfirmed": [],
+     "model": {
+      "readings": 0,
+      "tokens": 0,
+      "seconds": 0.0,
+      "adjudicator_tokens": 0,
+      "dollars": 0.0,
+      "tasks": 0,
+      "measured": 0,
+      "unmeasured_attempts": 0
+     },
+     "audit": {
+      "values": 0,
+      "wrong": 0
+     },
+     "thumb": {
+      "scan": "herald-tribune-1925-12-31",
+      "leaf": 0,
+      "area": [
+       3740,
+       709,
+       4923,
+       1861
+      ],
+      "from": "grid page, the grid finder (answer-layout stage, record sha256:145b38d4d7ea): its quad's bounding box, grid s0-L000-g1 14x14"
+     }
+    }
+   ],
+   "line": "27 puzzles: 0 shipped, 13 waiting, 14 held",
+   "repeats_out": [],
+   "parts_out": [],
+   "rules_proposed": [
+    {
+     "pub": "nyht",
+     "rule": "standing_headings",
+     "name": "Daily Cross-Word Puzzle",
+     "as": "Feature",
+     "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+     "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+     "pids": [
+      "nyht1925-12-01",
+      "nyht1925-12-04",
+      "nyht1925-12-05",
+      "nyht1925-12-07",
+      "nyht1925-12-12",
+      "nyht1925-12-14",
+      "nyht1925-12-15",
+      "nyht1925-12-17",
+      "nyht1925-12-18",
+      "nyht1925-12-19",
+      "nyht1925-12-22",
+      "nyht1925-12-23",
+      "nyht1925-12-24",
+      "nyht1925-12-30"
+     ]
+    }
+   ],
+   "audit": null,
+   "stop_rules": [
+    {
+     "rule": "any grid error in the audit",
+     "value": "no audit drawn",
+     "threshold": "0 grids wrong",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "an error bound clearly worse than about 1 in 70 (clue lines and headers, scored as B section 2)",
+     "value": "no audit drawn",
+     "threshold": "the bound's low end above 1 in 70",
+     "met": null,
+     "on": "no audit sample"
+    },
+    {
+     "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
+     "value": "13 of 26 = 50%",
+     "threshold": "4 in 5 (80%)",
+     "met": true,
+     "on": "0 shipped + 13 waiting on at most 3 calls, of 27 counted less 1 held for shape"
+    },
+    {
+     "rule": "tight boxes under 90% of the clues",
+     "value": "97.8%",
+     "threshold": "90%",
+     "met": false,
+     "on": "972 tight of 994 clue lines and headers, as the traces recorded them"
+    },
+    {
+     "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
+     "value": "nothing shipped",
+     "threshold": "$15",
+     "met": null,
+     "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
+    },
+    {
+     "rule": "more than one owner message per five shipped puzzles",
+     "value": "nothing shipped",
+     "threshold": "1 per five",
+     "met": null,
+     "on": "the operating rows' owner_messages"
+    }
+   ],
+   "unconfirmed": [
+    {
+     "pid": "nyht1925-12-18",
+     "title": "",
+     "state": "waiting",
+     "value": "clue:D29",
+     "printed": "Metalic",
+     "meant": "Metallic",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=nyht1925-12-18&v=clue:D29"
+    },
+    {
+     "pid": "nyht1925-12-19",
+     "title": "",
+     "state": "waiting",
+     "value": "clue:A23",
+     "printed": "Strategem.",
+     "meant": "Stratagem.",
+     "by": "reading 1",
+     "class": "letters",
+     "link": "/review/puzzle/?p=nyht1925-12-19&v=clue:A23"
+    }
+   ],
+   "editions": {
+    "published": null,
+    "rows": {},
+    "shipped_in": [],
+    "shipped_in_published": {}
+   }
+  }
+ ],
+ "over_time": [
+  {
+   "batch": "nyht-1925-12",
+   "began": "2026-12-14",
+   "puzzles": 27,
+   "shipped": 0,
+   "waiting": 13,
+   "held": 14,
+   "tokens": 46836981,
+   "dollars": 30.67,
+   "dollars_per_shipped": null,
+   "dollars_floor": false,
+   "owner_messages": 0,
+   "accuracy": "no audit yet"
+  }
+ ],
+ "whole": {
+  "puzzles": 37,
+  "states": {
+   "counted": 5,
+   "located": 4,
+   "read": 0,
+   "settled": 0,
+   "shipped": 0,
+   "waiting": 13,
+   "held": 15,
+   "out": 0
+  },
+  "shipped_by_grade": {},
+  "held_by_reason": {
+   "pages (solution)": 13,
+   "shape": 2
+  },
+  "reopened": [],
+  "accuracy": {
+   "audited_values": 0,
+   "wrong": 0,
+   "puzzles": 0,
+   "says": "no audit yet"
+  },
+  "line": "37 puzzles: 0 shipped, 13 waiting, 15 held",
+  "cost": {
+   "tokens": 48109687,
+   "hours": 0.97,
+   "dollars": 31.98,
+   "per_shipped": {
+    "tokens": null,
+    "hours": null,
+    "owner_messages": null,
+    "dollars": null
+   },
+   "measured": {
+    "tasks": 60,
+    "measured": 60,
+    "unmeasured_attempts": 0,
+    "floor": false,
+    "says": "dollars measured for all 60 model tasks (from each task's own usage)"
+   }
+  }
+ }
+}

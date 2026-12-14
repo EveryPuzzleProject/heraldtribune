@@ -1,0 +1,90 @@
+Feature: Daily Cross-Word Puzzle
+Author: Alfred M. Larson
+Byline: By Alfred M. Larson
+
+
+ANIMAL#SUPINE
+CASTLE#OPENED
+OR#SUP#DOT#TI
+RRR#MELON#ETC
+NOON#RIM#COLT
+SWEAT#K#HONES
+###TREATED###
+SPRAY#B#REWET
+PAIL#PLY#DONE
+ORB#DREAM#ERN
+RE#HIE#RED#AS
+ENTERS#DREDGE
+STONES#SENDER
+
+
+A1. Beast. ~ ANIMAL
+A7. Inactive. ~ SUPINE
+A13. Fortress. ~ CASTLE
+A14. Unlocked. ~ OPENED
+A15. Alternative ~ OR
+A16. Sip. ~ SUP
+A17. Speck. ~ DOT
+A18. Polynesian tree. ~ TI
+A19. Readin', 'ritin', 'rithmetic. ~ RRR
+A21. Plant of the gourd family. ~ MELON
+A23. And so forth. ~ ETC
+A24. Mid-day. ~ NOON
+A26. Edge. ~ RIM
+A27. Young horse. ~ COLT
+A28. Perspire. ~ SWEAT
+A30. Sharpens. ~ HONES
+A31. Negotiated. ~ TREATED
+A32. Sea foam. ~ SPRAY
+A35. To moisten again. ~ REWET
+A39. A container. ~ PAIL
+A40. To be busy. ~ PLY
+A42. Finished. ~ DONE
+A43. Sphere. ~ ORB
+A44. Meditate. ~ DREAM
+A46. Sea eagle. ~ ERN
+A47. Concerning. ~ RE
+A48. Hurry. ~ HIE
+A49. Color. ~ RED
+A51. While. ~ AS
+A52. Penetrates. ~ ENTERS
+A54. Appliance for bringing up mud from under water. ~ DREDGE
+A56. Small rocks. ~ STONES
+A57. Dispatcher. ~ SENDER
+
+D1. Fruit of the oak. ~ ACORNS
+D2. Limited. ~ NARROW
+D3. Part of "to be." ~ IS
+D4. High hills (abbr) ~ MTS
+D5. An astringent mineral salt. ~ ALUM
+D6. Outcast. ~ LEPER
+D7. A wicked Biblical city. ~ SODOM
+D8. On. ~ UPON
+D9. Favorite. ~ PET
+D10. Into. ~ IN
+D11. Irritate. ~ NETTLE
+D12. Proclamations. ~ EDICTS
+D20. Spawn of fish. ~ ROE
+D22. Enjoyable. ~ LIKABLE
+D23. An age. ~ EON
+D25. Pertaining to birth. ~ NATAL
+D27. Put into cipher. ~ CODED
+D29. Attempt. ~ TRY
+D30. Possessive pronoun. ~ HER
+D32. Germs in plants. ~ SPORES
+D33. Father or mother. ~ PARENT
+D34. What Eve was made out of. ~ RIB
+D36. Sorrow. ~ WOE
+D37. Exasperate. ~ ENRAGE
+D38. Stretched tighter. ~ TENSER
+D40. To crush. ~ PRESS
+D41. Enclosures. ~ YARDS
+D44. Terrible. ~ DIRE
+D45. Nothing but. ~ MERE
+D48. Female fowl. ~ HEN
+D50. Lair. ~ DEN
+D53. Toward. ~ TO
+D55. Theological degree. ~ DD
+
+
+Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)

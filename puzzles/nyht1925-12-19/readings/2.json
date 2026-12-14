@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b97bbad4060132400e8ae8a460553a6b474362b04cda5d6b195a52e7697f2a52",
+  "s2-leaf0000": "sha256:42ee6e4bf2cbc0e0982cd9e12edd590410a85465ebfb520b3860a3e0a01b3438"
+ },
+ "tokens": 1458723,
+ "seconds": 97.0,
+ "made": "2026-12-14T20:21:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c7e5d904244715ba16e48331d8ff737aaaab8a64a8e0cda8e7f538402728ec1f",
+ "doubts": "sha256:7b1680342d6051137a013057b00bddd050b8235371318015ddaaf53ba5733767",
+ "notes": "# Notes\n\nGRID: 15x15 (across by down), counted on the puzzle grid on leaf0000 (top of the right-hand column, \"Daily Cross-Word Puzzle\", By William B. Dwight). 82 slots: 44 across, 38 down.\n\nSolution used: the \"Solution of Saturday's Puzzle\" grid on s2-leaf0000 (Herald Tribune, Monday Dec. 21, 1925), the one outlined in s2-leaf0000_where.jpg. Its black-square pattern matches this grid exactly, and entries fit the clues (DANITE for the Mormon society clue, ENHALOS, POMADES, TREACLE).\n\nHeaders: \"Daily Cross-Word Puzzle\" is the feature name; no puzzle title of its own. The \"Ruth von Phul ... bogey time of Nine Minutes\" line and the Julian Rice note are not transcribed.\n\nNo circled or shaded letter squares. No unclued words.\n\nHard spots: D54 clue's first word is broken type (\"Gi..s name.\"), written as \"Girl's name.\" from the visible traces. A23 printed \"Strategem.\" kept as printed. D59 \"Dull.\" key reads ADIM (A, D, I, M all clear in the key), kept as printed.\n\nSELF-CHECK: script over out.xd: 44 across clues = 44 across slots, 38 down clues = 38 down slots, clue numbers match grid numbering, every answer taken from the grid so lengths match slots; all rows 15 wide. OK.\n",
+ "usage": {
+  "input": 34,
+  "output": 8372,
+  "cache_read": 1386419,
+  "cache_write": 63898
+ },
+ "dollars": 0.7643,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab258b1a9b0d78739.jsonl): every model call's usage, at list prices"
+}

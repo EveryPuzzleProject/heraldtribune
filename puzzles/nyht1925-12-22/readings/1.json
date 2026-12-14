@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:71d1d2c526e2671729565e121818ca004f92edbc0315dd61703cac6e2884bcb2",
+  "s2-leaf0000": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0"
+ },
+ "tokens": 1319958,
+ "seconds": 93.9,
+ "made": "2026-12-14T20:21:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c8da881ee4aff8abe0c6bcc66c6876a57c0c8fb34679f1eb9f029e255957b9a6",
+ "doubts": "sha256:9c5813f68d3b4daafee454511d320e85b407edb33ceb4d65da8878b9d93ef2f1",
+ "notes": "GRID: 15x15 (across by down), symmetric; 41 across, 41 down clues.\n\n- Puzzle: New York Herald Tribune, Tuesday, December 22, 1925, p. 35, \"Daily Cross-Word Puzzle\" by Morris Landstein (headnote: Ruth von Phul solved it in a \"bogey\" time of Nine Minutes; paragraph about R. E. Thayer's \"Words Without Music\").\n- \"Daily Cross-Word Puzzle\" is the recurring feature name; no separate puzzle title printed.\n- Solution used: \"Solution of Yesterday's Puzzle\" on s2-leaf0000 (Wednesday, December 23, 1925, p. 31), the grid outlined in s2-leaf0000_where.jpg. Its black-square pattern matches this grid exactly and its words fit the clues (EMU, JAPAN, NEPTUNE, ANISE), so it is this puzzle's key.\n- The Down list continues from the bottom of the second clue column (to 32 Plan.) to the top of the third column (33 onward), beside the Across list.\n- No circled/shaded letter squares; every word has a printed clue.\n- Key row 13 \"OPINE\": the O has a blot under it (looks like Q); read as O.\n\nSELF-CHECK: script over out.xd: grid 15x15, all rows equal length; 41 across slots = 41 across clues, 41 down slots = 41 down clues, clue numbers match the grid numbering exactly, every answer length matches its slot.\n",
+ "usage": {
+  "input": 30,
+  "output": 8773,
+  "cache_read": 1243100,
+  "cache_write": 68055
+ },
+ "dollars": 0.7645,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aaf8bad6e90ad4a31.jsonl): every model call's usage, at list prices"
+}

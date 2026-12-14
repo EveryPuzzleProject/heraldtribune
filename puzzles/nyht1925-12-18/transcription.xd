@@ -1,0 +1,83 @@
+Feature: Daily Cross-Word Puzzle
+Author: R. E. Thayer
+Byline: By R. E. Thayer
+
+
+SOBERS#CRIMEA
+IBERIA#LAVERS
+REGION#ARYANS
+ERG#TERSE#GEE
+NOEL#RAP#MESS
+ENDED#R#PARTS
+###ARTISTS###
+CRASS#T#STRAP
+LOSE#BAA#SIZE
+ASS#LENDS#VOL
+NEARER#DESERT
+GRIEVE#EASTER
+SYLVIA#DRESSY
+
+
+A1. Steadies. ~ SOBERS
+A7. Russian peninsula. ~ CRIMEA
+A13. Old name for Spain. ~ IBERIA
+A14. Church vessels. ~ LAVERS
+A15. District. ~ REGION
+A16. Supposed European parent race. ~ ARYANS
+A17. Unit of work. ~ ERG
+A18. Brief. ~ TERSE
+A20. Exclamation to a horse. ~ GEE
+A21. Christmas in France. ~ NOEL
+A23. Blow. ~ RAP
+A24. Disorder. ~ MESS
+A25. Ceased. ~ ENDED
+A27. Separates. ~ PARTS
+A28. Portrait painters. ~ ARTISTS
+A29. Coarse. ~ CRASS
+A32. Narrow leather band. ~ STRAP
+A36. To be beaten in sport. ~ LOSE
+A37. Bleat. ~ BAA
+A39. Dimension. ~ SIZE
+A40. Donkey. ~ ASS
+A41. Grants, expecting return. ~ LENDS
+A43. Two wings joined, in heraldry. ~ VOL
+A44. Closer. ~ NEARER
+A46. Quit without leave. ~ DESERT
+A48. Mourn. ~ GRIEVE
+A49. Movable church feast. ~ EASTER
+A50. Girl's name. ~ SYLVIA
+A51. Showy in attire. ~ DRESSY
+
+D1. Alluring woman. ~ SIRENE
+D2. Fairy king. ~ OBERON
+D3. Pleaded. ~ BEGGED
+D4. Prefix: very much. ~ ERI
+D5. Tumult. ~ RIOT
+D6. More rational. ~ SANER
+D7. Embrace. ~ CLASP
+D8. Unusual. ~ RARE
+D9. Clinging vine. ~ IVY
+D10. Poor. ~ MEAGER
+D11. Man's name. ~ ERNEST
+D12. Lay a tax. ~ ASSESS
+D19. New Jersey river. ~ RARITAN
+D22. To rent. ~ LEASE
+D24. Parts of sailing vessels. ~ MASTS
+D26. Physicians. ~ DRS
+D27. Pints (Abbr.). ~ PTS
+D29. Metalic sounds. ~ CLANGS
+D30. Rose garden. ~ ROSERY
+D31. Attack. ~ ASSAIL
+D33. Metal bolts clinched. ~ RIVETS
+D34. Portuguese islands. ~ AZORES
+D35. Animal skins. ~ PELTRY
+D37. Ohio town. ~ BEREA
+D38. Augmented. ~ ADDED
+D41. Man's name. ~ LEVI
+D42. Burn. ~ SEAR
+D45. Clergyman's title. ~ REV
+D47. Compass direction. ~ SSE
+
+
+Solved, not read: Feature
+Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)

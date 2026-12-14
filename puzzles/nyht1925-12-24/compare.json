@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-14T20:22:35Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:d06cf9bf3e9bc77ea351164e68b50dded24833e5d922479b402b6bf70257adee",
+  "readings/2.xd": "sha256:a993deeb7f6b4cbd3e9907776360a2da7589363af70ebab59cba456670c4c60a"
+ },
+ "counts": {
+  "values": 276,
+  "agreed": 275,
+  "differ": 1,
+  "agreement": 0.9964,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 196,
+    "agreed": 195
+   },
+   "clue": {
+    "values": 76,
+    "agreed": 76
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r4c12",
+   "kind": "cell",
+   "values": {
+    "1": "F",
+    "2": "E"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the solution square's box is loose"
+   }
+  }
+ ]
+}

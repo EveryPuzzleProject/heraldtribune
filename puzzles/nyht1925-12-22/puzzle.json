@@ -88,7 +88,7 @@
   }
  },
  "batches": [],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-14T20:02:51Z",
@@ -115,6 +115,208 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: herald-tribune-1925-12-23 leaf 0"
+  },
+  {
+   "at": "2026-12-14T20:21:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-14T20:21:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T20:22:22Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "311 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-14T20:22:28Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 81, loose 1, page only 0; squares grid loose, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T20:22:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T20:22:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r13c11",
+    "reading": 1,
+    "where": "cell r13c11",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Q",
+    "why": "blot below the O in the key makes it look like Q"
+   },
+   {
+    "value": "cell:r13c11",
+    "reading": 2,
+    "where": "cell r13c11",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Q",
+    "why": "key letter has a stray tail at the bottom (damaged type)"
+   },
+   {
+    "value": "cell:r13c12",
+    "reading": 2,
+    "where": "cell r13c12",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter broken, bowl partly missing"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
+    "kind": "rule"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c7": 15,
+   "r2c11": 16,
+   "r3c1": 17,
+   "r3c7": 18,
+   "r3c11": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c6": 22,
+   "r4c10": 23,
+   "r4c13": 24,
+   "r5c1": 25,
+   "r5c4": 26,
+   "r5c10": 27,
+   "r5c12": 28,
+   "r6c4": 29,
+   "r6c8": 30,
+   "r6c9": 31,
+   "r7c1": 32,
+   "r7c2": 33,
+   "r7c3": 34,
+   "r7c6": 35,
+   "r7c7": 36,
+   "r7c11": 37,
+   "r7c13": 38,
+   "r7c14": 39,
+   "r7c15": 40,
+   "r8c1": 41,
+   "r8c6": 42,
+   "r8c10": 43,
+   "r8c12": 44,
+   "r9c1": 45,
+   "r9c5": 46,
+   "r9c7": 47,
+   "r9c12": 48,
+   "r10c4": 49,
+   "r10c6": 50,
+   "r10c10": 51,
+   "r10c11": 52,
+   "r11c1": 53,
+   "r11c2": 54,
+   "r11c3": 55,
+   "r11c9": 56,
+   "r11c13": 57,
+   "r11c14": 58,
+   "r11c15": 59,
+   "r12c1": 60,
+   "r12c5": 61,
+   "r12c7": 62,
+   "r12c8": 63,
+   "r12c13": 64,
+   "r13c1": 65,
+   "r13c4": 66,
+   "r13c7": 67,
+   "r13c11": 68,
+   "r13c12": 69,
+   "r14c1": 70,
+   "r14c7": 71,
+   "r14c11": 72,
+   "r15c1": 73,
+   "r15c7": 74,
+   "r15c11": 75
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline",
+    "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
+   }
+  ],
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Daily Cross-Word Puzzle",
+   "said": "Daily Cross-Word Puzzle",
+   "as": "Feature",
+   "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+   "decided": null
+  },
+  "transcription": "sha256:5ac7fe7c8664be437191f2d00ffcb4e9526272280eb43c769991ab9d4fbe9657",
+  "inputs": {
+   "readings/1.xd": "sha256:c8da881ee4aff8abe0c6bcc66c6876a57c0c8fb34679f1eb9f029e255957b9a6",
+   "readings/1.doubts.tsv": "sha256:9c5813f68d3b4daafee454511d320e85b407edb33ceb4d65da8878b9d93ef2f1",
+   "readings/2.xd": "sha256:c8da881ee4aff8abe0c6bcc66c6876a57c0c8fb34679f1eb9f029e255957b9a6",
+   "readings/2.doubts.tsv": "sha256:a27b919d61444b897717c7b8a9bf04acbc2308f6b927030f8175bd6b4257fee7",
+   "compare.json": "sha256:ac830a13455a9cdc4bc99131204b548a6def55e9b3b13392c0f4638e2458f3f8",
+   "trace.json": "sha256:c2de9ba0b5fb31f85c8a37b77ba6b8016eb00e67eaaac5f8722ea80c38d071f2",
+   "checks.json": "sha256:a5dea4b3278152cf447f4303075978bebb9ba05750e22aead2a7dce9fc88ba1c",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+  }
+ }
 }

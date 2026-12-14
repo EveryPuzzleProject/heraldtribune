@@ -1,0 +1,3595 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.1.0",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/4",
+ "made": "2026-12-14T20:21:55Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:a8f87ab1fac5544a9475a2e19af94ba83e65646803fa224c1759c7ae6dd93ae5",
+  "readings/2.xd": "sha256:8b597e0e110317423735413187dcadfd166b114aee578bbae603d931572b0cc1",
+  "puzzle.json#pages": "sha256:1a1efb701dc114afc35267ccb0711527fb50ed2ac9d00397c9bec20d8b4d718d",
+  "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+ },
+ "grid_settings": {
+  "shaded_blocks": true
+ },
+ "pages": {
+  "herald-tribune-1925-12-14/0": "ocr record ocr/4 d9c6b483349b"
+ },
+ "counts": {
+  "clues": {
+   "tight": 65,
+   "loose": 2,
+   "page": 1
+  },
+  "headers": {
+   "tight": 2,
+   "loose": 1,
+   "page": 0
+  },
+  "squares": {
+   "grid": "tight",
+   "solution": "loose"
+  }
+ },
+ "seconds": 5.76,
+ "values": {
+  "clue:A1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.385,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3738,
+      2014,
+      3854,
+      2055
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1 Slept",
+   "aligned_text": "1 Slept",
+   "tightness": "tight"
+  },
+  "clue:A7": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.182,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3735,
+      2039,
+      3954,
+      2087
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7 Wears away",
+   "aligned_text": "7 Wears away",
+   "tightness": "tight"
+  },
+  "clue:A13": {
+   "status": "high",
+   "score": 0.933,
+   "margin": 0.308,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3730,
+      2068,
+      3866,
+      2108
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "_3 Recite",
+   "aligned_text": "13 Recite",
+   "tightness": "tight"
+  },
+  "clue:A14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3721,
+      2096,
+      3897,
+      2135
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14 Nautical",
+   "aligned_text": "14 Nautical",
+   "tightness": "tight"
+  },
+  "clue:A15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.684,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3719,
+      2123,
+      4000,
+      2168
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15 Peruvian plant",
+   "aligned_text": "15 Peruvian plant",
+   "tightness": "tight"
+  },
+  "clue:A16": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.647,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3719,
+      2152,
+      3946,
+      2195
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16 Time period",
+   "aligned_text": "16 Time period",
+   "tightness": "tight"
+  },
+  "clue:A18": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3723,
+      2183,
+      3856,
+      2219
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18 Coins",
+   "aligned_text": "18 Coins",
+   "tightness": "tight"
+  },
+  "clue:A19": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.545,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3719,
+      2206,
+      3861,
+      2248
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19 Bitter",
+   "aligned_text": "19 Bitter",
+   "tightness": "tight"
+  },
+  "clue:A20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3716,
+      2231,
+      3852,
+      2276
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20 Some",
+   "aligned_text": "20 Some",
+   "tightness": "tight"
+  },
+  "clue:A22": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3716,
+      2260,
+      3954,
+      2305
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22 Mystic word",
+   "aligned_text": "22 Mystic word",
+   "tightness": "tight"
+  },
+  "clue:A23": {
+   "status": "doubtful",
+   "score": 0.7,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      511,
+      6027,
+      768,
+      6081
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Alhert | Terms.",
+   "aligned_text": "23 A letter",
+   "tightness": "loose"
+  },
+  "clue:A24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3718,
+      2314,
+      4009,
+      2391
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24 Acquire knowl- | edge",
+   "aligned_text": "24 Acquire knowledge",
+   "tightness": "tight"
+  },
+  "clue:A26": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.571,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3713,
+      2372,
+      3891,
+      2418
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26 Measure",
+   "aligned_text": "26 Measure",
+   "tightness": "tight"
+  },
+  "clue:A27": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3714,
+      2403,
+      3924,
+      2442
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "27 Prefix: of.",
+   "aligned_text": "27 Prefix: of.",
+   "tightness": "tight"
+  },
+  "clue:A28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3711,
+      2428,
+      3977,
+      2471
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28 Part of a fish",
+   "aligned_text": "28 Part of a fish",
+   "tightness": "tight"
+  },
+  "clue:A29": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3714,
+      2461,
+      3874,
+      2497
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29 Howled",
+   "aligned_text": "29 Howled",
+   "tightness": "tight"
+  },
+  "clue:A31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3714,
+      2488,
+      3859,
+      2524
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31 Direct",
+   "aligned_text": "31 Direct",
+   "tightness": "tight"
+  },
+  "clue:A32": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.571,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4026,
+      2017,
+      4193,
+      2056
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32 Trouble",
+   "aligned_text": "32 Trouble",
+   "tightness": "tight"
+  },
+  "clue:A33": {
+   "status": "none",
+   "score": 0.4,
+   "margin": 0.036,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4024,
+      2056,
+      4193,
+      2095
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "33",
+   "aligned_text": "33 Sultry",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A36": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4024,
+      2070,
+      4171,
+      2116
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36 Anger",
+   "aligned_text": "36 Anger",
+   "tightness": "tight"
+  },
+  "clue:A37": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4022,
+      2099,
+      4307,
+      2142
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37 Part of the verb.",
+   "aligned_text": "37 Part of the verb.",
+   "tightness": "tight"
+  },
+  "clue:A39": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4022,
+      2128,
+      4162,
+      2168
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "39 Track",
+   "aligned_text": "39 Track",
+   "tightness": "tight"
+  },
+  "clue:A40": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.238,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4024,
+      2156,
+      4232,
+      2195
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40 Conditions",
+   "aligned_text": "40 Conditions",
+   "tightness": "tight"
+  },
+  "clue:A42": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.412,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4024,
+      2183,
+      4191,
+      2223
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42 Meadow",
+   "aligned_text": "42 Meadow",
+   "tightness": "tight"
+  },
+  "clue:A43": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4022,
+      2211,
+      4196,
+      2250
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "43 Pronoun",
+   "aligned_text": "43 Pronoun",
+   "tightness": "tight"
+  },
+  "clue:A45": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4022,
+      2236,
+      4249,
+      2281
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "45 Short sleep",
+   "aligned_text": "45 Short sleep",
+   "tightness": "tight"
+  },
+  "clue:A46": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4026,
+      2269,
+      4159,
+      2305
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46 Holes",
+   "aligned_text": "46 Holes",
+   "tightness": "tight"
+  },
+  "clue:A47": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.619,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4021,
+      2293,
+      4246,
+      2363
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "47 Communion | table",
+   "aligned_text": "47 Communion table",
+   "tightness": "tight"
+  },
+  "clue:A50": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4022,
+      2353,
+      4171,
+      2389
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "50 Breach",
+   "aligned_text": "50 Breach",
+   "tightness": "tight"
+  },
+  "clue:A52": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4019,
+      2379,
+      4240,
+      2418
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "52 Illuminated",
+   "aligned_text": "52 Illuminated",
+   "tightness": "tight"
+  },
+  "clue:A53": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.294,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4019,
+      2406,
+      4172,
+      2445
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "53 Flower",
+   "aligned_text": "53 Flower",
+   "tightness": "tight"
+  },
+  "clue:A55": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4019,
+      2433,
+      4179,
+      2473
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "55 Rebuilt",
+   "aligned_text": "55 Rebuilt",
+   "tightness": "tight"
+  },
+  "clue:A57": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.182,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4021,
+      2461,
+      4268,
+      2502
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57 Clears away.",
+   "aligned_text": "57 Clears away",
+   "tightness": "tight"
+  },
+  "clue:A58": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.579,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4021,
+      2492,
+      4314,
+      2529
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "58 One who traces",
+   "aligned_text": "58 One who traces",
+   "tightness": "tight"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 0.9,
+   "margin": 0.438,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3733,
+      2565,
+      4125,
+      2632
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1 Engaged in an · 8Hit | uproar",
+   "aligned_text": "1 Engaged in an uproar",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3728,
+      2619,
+      3927,
+      2661
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2 To inclose",
+   "aligned_text": "2 To inclose",
+   "tightness": "tight"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 0.929,
+   "margin": 0.407,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3728,
+      2648,
+      3995,
+      2691
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8 Distant worlds",
+   "aligned_text": "3 Distant worlds",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3731,
+      2679,
+      3937,
+      2718
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4 Preposition",
+   "aligned_text": "4 Preposition",
+   "tightness": "tight"
+  },
+  "clue:D5": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3730,
+      2706,
+      3948,
+      2745
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5 Termination",
+   "aligned_text": "5 Termination",
+   "tightness": "tight"
+  },
+  "clue:D6": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3728,
+      2732,
+      4017,
+      2802
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6 Deprive of hear- | ing",
+   "aligned_text": "6 Deprive of hearing",
+   "tightness": "tight"
+  },
+  "clue:D7": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3731,
+      2786,
+      4024,
+      2858
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7 Printers' meas- | ure",
+   "aligned_text": "7 Printers' measure",
+   "tightness": "tight"
+  },
+  "clue:D8": {
+   "status": "none",
+   "score": 0.4,
+   "margin": 0.025,
+   "boxes": [],
+   "ocr": "8",
+   "aligned_text": "8 Hit",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D9": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4033,
+      2596,
+      4169,
+      2632
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9 Metals",
+   "aligned_text": "9 Metals",
+   "tightness": "tight"
+  },
+  "clue:D10": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.655,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4021,
+      2622,
+      4174,
+      2661
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10 Racket",
+   "aligned_text": "10 Racket",
+   "tightness": "tight"
+  },
+  "clue:D11": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.478,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4017,
+      2651,
+      4230,
+      2691
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11 Once more",
+   "aligned_text": "11 Once more",
+   "tightness": "tight"
+  },
+  "clue:D12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.478,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4017,
+      2679,
+      4208,
+      2721
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12 Appeared",
+   "aligned_text": "12 Appeared",
+   "tightness": "tight"
+  },
+  "clue:D17": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4016,
+      2704,
+      4162,
+      2749
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17 Verily",
+   "aligned_text": "17 Verily",
+   "tightness": "tight"
+  },
+  "clue:D21": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4014,
+      2735,
+      4164,
+      2774
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21 Askew",
+   "aligned_text": "21 Askew",
+   "tightness": "tight"
+  },
+  "clue:D24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4019,
+      2762,
+      4183,
+      2802
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24 A check",
+   "aligned_text": "24 A check",
+   "tightness": "tight"
+  },
+  "clue:D25": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.391,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4016,
+      2795,
+      4237,
+      2829
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25 Approaches",
+   "aligned_text": "25 Approaches",
+   "tightness": "tight"
+  },
+  "clue:D26": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.684,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4019,
+      2819,
+      4164,
+      2858
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26 Entire",
+   "aligned_text": "26 Entire",
+   "tightness": "tight"
+  },
+  "clue:D28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4017,
+      2848,
+      4164,
+      2888
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28 A tree",
+   "aligned_text": "28 A tree",
+   "tightness": "tight"
+  },
+  "clue:D30": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.286,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4332,
+      1981,
+      4470,
+      2026
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30 Sleep.",
+   "aligned_text": "30 Sleep.",
+   "tightness": "tight"
+  },
+  "clue:D31": {
+   "status": "high",
+   "score": 0.857,
+   "margin": 0.413,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4334,
+      2014,
+      4465,
+      2050
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31 Skilf.",
+   "aligned_text": "31 Skill.",
+   "tightness": "tight"
+  },
+  "clue:D33": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.765,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4329,
+      2039,
+      4648,
+      2084
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "33 Groups of three.",
+   "aligned_text": "33 Groups of three.",
+   "tightness": "tight"
+  },
+  "clue:D34": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.474,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4329,
+      2068,
+      4491,
+      2108
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "34 Bandit.",
+   "aligned_text": "34 Bandit.",
+   "tightness": "tight"
+  },
+  "clue:D35": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4331,
+      2099,
+      4453,
+      2135
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "35 Lair.",
+   "aligned_text": "35 Lair.",
+   "tightness": "tight"
+  },
+  "clue:D36": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4329,
+      2127,
+      4540,
+      2164
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36 To bestow.",
+   "aligned_text": "36 To bestow.",
+   "tightness": "tight"
+  },
+  "clue:D37": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4331,
+      2158,
+      4480,
+      2192
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37 Befall.",
+   "aligned_text": "37 Befall.",
+   "tightness": "tight"
+  },
+  "clue:D38": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4329,
+      2182,
+      4504,
+      2221
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "38 Festival.",
+   "aligned_text": "38 Festival.",
+   "tightness": "tight"
+  },
+  "clue:D41": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.52,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4632,
+      1986,
+      4829,
+      2029
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "41 Fragment,",
+   "aligned_text": "41 Fragment.",
+   "tightness": "tight"
+  },
+  "clue:D42": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.294,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4629,
+      2014,
+      4816,
+      2058
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42 A flower.",
+   "aligned_text": "42 A flower.",
+   "tightness": "tight"
+  },
+  "clue:D44": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4648,
+      2039,
+      4760,
+      2084
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "44 Wan.",
+   "aligned_text": "44 Wan.",
+   "tightness": "tight"
+  },
+  "clue:D48": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.789,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4629,
+      2070,
+      4910,
+      2113
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "48 Definite article.",
+   "aligned_text": "48 Definite article.",
+   "tightness": "tight"
+  },
+  "clue:D49": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4630,
+      2103,
+      4758,
+      2139
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "49 Tear.",
+   "aligned_text": "49 Tear.",
+   "tightness": "tight"
+  },
+  "clue:D51": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4627,
+      2128,
+      4734,
+      2170
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "51 By.",
+   "aligned_text": "51 By.",
+   "tightness": "tight"
+  },
+  "clue:D54": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4629,
+      2159,
+      4753,
+      2195
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "54 Like.",
+   "aligned_text": "54 Like.",
+   "tightness": "tight"
+  },
+  "clue:D56": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.25,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4627,
+      2185,
+      4785,
+      2224
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "56 Parent.",
+   "aligned_text": "56 Parent.",
+   "tightness": "tight"
+  },
+  "header:Feature": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.589,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      3948,
+      243,
+      4736,
+      339
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Daily Cross-Word Puzzle",
+   "aligned_text": "Daily Cross-Word Puzzle",
+   "tightness": "tight"
+  },
+  "header:Author": {
+   "status": "doubtful",
+   "score": 0.706,
+   "margin": -0.183,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      58,
+      5884,
+      209,
+      5940
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Chatham, or",
+   "aligned_text": "H. G. Latham",
+   "tightness": "loose"
+  },
+  "header:Byline": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "herald-tribune-1925-12-14/0",
+     "box": [
+      4167,
+      591,
+      4503,
+      648
+     ],
+     "scan": "herald-tribune-1925-12-14",
+     "leaf": 0
+    }
+   ],
+   "ocr": "By H. G. Latham",
+   "aligned_text": "By H. G. Latham",
+   "tightness": "tight"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "tight",
+   "page": {
+    "scan": "herald-tribune-1925-12-14",
+    "leaf": 0
+   },
+   "black_mismatches": 0,
+   "from": "the grid finder (layout stage layout/11 840128e6d719): grid 13x13, every black square where the readings have one",
+   "cells": {
+    "r1c1": [
+     3749,
+     783,
+     3839,
+     874
+    ],
+    "r1c2": [
+     3837,
+     784,
+     3927,
+     875
+    ],
+    "r1c3": [
+     3926,
+     785,
+     4016,
+     875
+    ],
+    "r1c4": [
+     4014,
+     785,
+     4104,
+     876
+    ],
+    "r1c5": [
+     4103,
+     786,
+     4193,
+     877
+    ],
+    "r1c6": [
+     4191,
+     787,
+     4281,
+     877
+    ],
+    "r1c7": [
+     4280,
+     787,
+     4370,
+     878
+    ],
+    "r1c8": [
+     4368,
+     788,
+     4458,
+     879
+    ],
+    "r1c9": [
+     4457,
+     789,
+     4546,
+     879
+    ],
+    "r1c10": [
+     4545,
+     789,
+     4635,
+     880
+    ],
+    "r1c11": [
+     4634,
+     790,
+     4723,
+     881
+    ],
+    "r1c12": [
+     4722,
+     791,
+     4812,
+     881
+    ],
+    "r1c13": [
+     4811,
+     791,
+     4900,
+     882
+    ],
+    "r2c1": [
+     3747,
+     873,
+     3837,
+     964
+    ],
+    "r2c2": [
+     3836,
+     874,
+     3926,
+     965
+    ],
+    "r2c3": [
+     3924,
+     875,
+     4014,
+     965
+    ],
+    "r2c4": [
+     4013,
+     875,
+     4103,
+     966
+    ],
+    "r2c5": [
+     4101,
+     876,
+     4191,
+     967
+    ],
+    "r2c6": [
+     4190,
+     877,
+     4280,
+     967
+    ],
+    "r2c7": [
+     4279,
+     877,
+     4368,
+     968
+    ],
+    "r2c8": [
+     4367,
+     878,
+     4457,
+     969
+    ],
+    "r2c9": [
+     4456,
+     879,
+     4545,
+     969
+    ],
+    "r2c10": [
+     4544,
+     879,
+     4634,
+     970
+    ],
+    "r2c11": [
+     4633,
+     880,
+     4722,
+     971
+    ],
+    "r2c12": [
+     4721,
+     881,
+     4811,
+     971
+    ],
+    "r2c13": [
+     4810,
+     881,
+     4899,
+     972
+    ],
+    "r3c1": [
+     3745,
+     963,
+     3836,
+     1054
+    ],
+    "r3c2": [
+     3834,
+     964,
+     3924,
+     1055
+    ],
+    "r3c3": [
+     3923,
+     965,
+     4013,
+     1055
+    ],
+    "r3c4": [
+     4011,
+     965,
+     4101,
+     1056
+    ],
+    "r3c5": [
+     4100,
+     966,
+     4190,
+     1057
+    ],
+    "r3c6": [
+     4189,
+     967,
+     4279,
+     1057
+    ],
+    "r3c7": [
+     4277,
+     967,
+     4367,
+     1058
+    ],
+    "r3c8": [
+     4366,
+     968,
+     4456,
+     1059
+    ],
+    "r3c9": [
+     4454,
+     969,
+     4544,
+     1059
+    ],
+    "r3c10": [
+     4543,
+     969,
+     4633,
+     1060
+    ],
+    "r3c11": [
+     4632,
+     970,
+     4721,
+     1061
+    ],
+    "r3c12": [
+     4720,
+     971,
+     4810,
+     1061
+    ],
+    "r3c13": [
+     4809,
+     971,
+     4898,
+     1062
+    ],
+    "r4c1": [
+     3744,
+     1054,
+     3834,
+     1144
+    ],
+    "r4c2": [
+     3832,
+     1054,
+     3923,
+     1145
+    ],
+    "r4c3": [
+     3921,
+     1055,
+     4011,
+     1146
+    ],
+    "r4c4": [
+     4010,
+     1055,
+     4100,
+     1146
+    ],
+    "r4c5": [
+     4099,
+     1056,
+     4189,
+     1147
+    ],
+    "r4c6": [
+     4187,
+     1057,
+     4277,
+     1148
+    ],
+    "r4c7": [
+     4276,
+     1057,
+     4366,
+     1148
+    ],
+    "r4c8": [
+     4365,
+     1058,
+     4454,
+     1149
+    ],
+    "r4c9": [
+     4453,
+     1059,
+     4543,
+     1150
+    ],
+    "r4c10": [
+     4542,
+     1059,
+     4632,
+     1150
+    ],
+    "r4c11": [
+     4631,
+     1060,
+     4720,
+     1151
+    ],
+    "r4c12": [
+     4719,
+     1061,
+     4809,
+     1152
+    ],
+    "r4c13": [
+     4808,
+     1061,
+     4897,
+     1152
+    ],
+    "r5c1": [
+     3742,
+     1144,
+     3832,
+     1235
+    ],
+    "r5c2": [
+     3831,
+     1144,
+     3921,
+     1236
+    ],
+    "r5c3": [
+     3920,
+     1145,
+     4010,
+     1236
+    ],
+    "r5c4": [
+     4008,
+     1146,
+     4099,
+     1237
+    ],
+    "r5c5": [
+     4097,
+     1146,
+     4187,
+     1237
+    ],
+    "r5c6": [
+     4186,
+     1147,
+     4276,
+     1238
+    ],
+    "r5c7": [
+     4275,
+     1148,
+     4365,
+     1239
+    ],
+    "r5c8": [
+     4363,
+     1148,
+     4453,
+     1239
+    ],
+    "r5c9": [
+     4452,
+     1149,
+     4542,
+     1240
+    ],
+    "r5c10": [
+     4541,
+     1150,
+     4631,
+     1241
+    ],
+    "r5c11": [
+     4629,
+     1150,
+     4719,
+     1241
+    ],
+    "r5c12": [
+     4718,
+     1151,
+     4808,
+     1242
+    ],
+    "r5c13": [
+     4807,
+     1152,
+     4896,
+     1243
+    ],
+    "r6c1": [
+     3740,
+     1234,
+     3831,
+     1325
+    ],
+    "r6c2": [
+     3829,
+     1235,
+     3920,
+     1326
+    ],
+    "r6c3": [
+     3918,
+     1236,
+     4008,
+     1327
+    ],
+    "r6c4": [
+     4007,
+     1236,
+     4097,
+     1327
+    ],
+    "r6c5": [
+     4096,
+     1237,
+     4186,
+     1328
+    ],
+    "r6c6": [
+     4184,
+     1237,
+     4275,
+     1329
+    ],
+    "r6c7": [
+     4273,
+     1238,
+     4363,
+     1329
+    ],
+    "r6c8": [
+     4362,
+     1239,
+     4452,
+     1330
+    ],
+    "r6c9": [
+     4451,
+     1239,
+     4541,
+     1330
+    ],
+    "r6c10": [
+     4540,
+     1240,
+     4629,
+     1331
+    ],
+    "r6c11": [
+     4628,
+     1241,
+     4718,
+     1332
+    ],
+    "r6c12": [
+     4717,
+     1241,
+     4807,
+     1332
+    ],
+    "r6c13": [
+     4806,
+     1242,
+     4895,
+     1333
+    ],
+    "r7c1": [
+     3739,
+     1325,
+     3829,
+     1416
+    ],
+    "r7c2": [
+     3827,
+     1325,
+     3918,
+     1417
+    ],
+    "r7c3": [
+     3916,
+     1326,
+     4007,
+     1417
+    ],
+    "r7c4": [
+     4005,
+     1327,
+     4096,
+     1418
+    ],
+    "r7c5": [
+     4094,
+     1327,
+     4184,
+     1419
+    ],
+    "r7c6": [
+     4183,
+     1328,
+     4273,
+     1419
+    ],
+    "r7c7": [
+     4272,
+     1329,
+     4362,
+     1420
+    ],
+    "r7c8": [
+     4361,
+     1329,
+     4451,
+     1420
+    ],
+    "r7c9": [
+     4450,
+     1330,
+     4540,
+     1421
+    ],
+    "r7c10": [
+     4538,
+     1330,
+     4628,
+     1422
+    ],
+    "r7c11": [
+     4627,
+     1331,
+     4717,
+     1422
+    ],
+    "r7c12": [
+     4716,
+     1332,
+     4806,
+     1423
+    ],
+    "r7c13": [
+     4805,
+     1332,
+     4895,
+     1424
+    ],
+    "r8c1": [
+     3737,
+     1415,
+     3827,
+     1507
+    ],
+    "r8c2": [
+     3826,
+     1416,
+     3916,
+     1507
+    ],
+    "r8c3": [
+     3915,
+     1417,
+     4005,
+     1508
+    ],
+    "r8c4": [
+     4004,
+     1417,
+     4094,
+     1509
+    ],
+    "r8c5": [
+     4093,
+     1418,
+     4183,
+     1509
+    ],
+    "r8c6": [
+     4182,
+     1419,
+     4272,
+     1510
+    ],
+    "r8c7": [
+     4271,
+     1419,
+     4361,
+     1511
+    ],
+    "r8c8": [
+     4359,
+     1420,
+     4450,
+     1511
+    ],
+    "r8c9": [
+     4448,
+     1420,
+     4538,
+     1512
+    ],
+    "r8c10": [
+     4537,
+     1421,
+     4627,
+     1512
+    ],
+    "r8c11": [
+     4626,
+     1422,
+     4716,
+     1513
+    ],
+    "r8c12": [
+     4715,
+     1422,
+     4805,
+     1514
+    ],
+    "r8c13": [
+     4804,
+     1423,
+     4894,
+     1514
+    ],
+    "r9c1": [
+     3735,
+     1506,
+     3826,
+     1598
+    ],
+    "r9c2": [
+     3824,
+     1507,
+     3915,
+     1598
+    ],
+    "r9c3": [
+     3913,
+     1507,
+     4004,
+     1599
+    ],
+    "r9c4": [
+     4002,
+     1508,
+     4093,
+     1600
+    ],
+    "r9c5": [
+     4091,
+     1509,
+     4182,
+     1600
+    ],
+    "r9c6": [
+     4180,
+     1509,
+     4271,
+     1601
+    ],
+    "r9c7": [
+     4269,
+     1510,
+     4359,
+     1601
+    ],
+    "r9c8": [
+     4358,
+     1511,
+     4448,
+     1602
+    ],
+    "r9c9": [
+     4447,
+     1511,
+     4537,
+     1603
+    ],
+    "r9c10": [
+     4536,
+     1512,
+     4626,
+     1603
+    ],
+    "r9c11": [
+     4625,
+     1512,
+     4715,
+     1604
+    ],
+    "r9c12": [
+     4714,
+     1513,
+     4804,
+     1605
+    ],
+    "r9c13": [
+     4803,
+     1514,
+     4893,
+     1605
+    ],
+    "r10c1": [
+     3733,
+     1597,
+     3824,
+     1689
+    ],
+    "r10c2": [
+     3823,
+     1598,
+     3913,
+     1689
+    ],
+    "r10c3": [
+     3912,
+     1598,
+     4002,
+     1690
+    ],
+    "r10c4": [
+     4001,
+     1599,
+     4091,
+     1691
+    ],
+    "r10c5": [
+     4090,
+     1600,
+     4180,
+     1691
+    ],
+    "r10c6": [
+     4179,
+     1600,
+     4269,
+     1692
+    ],
+    "r10c7": [
+     4268,
+     1601,
+     4358,
+     1692
+    ],
+    "r10c8": [
+     4357,
+     1601,
+     4447,
+     1693
+    ],
+    "r10c9": [
+     4446,
+     1602,
+     4536,
+     1694
+    ],
+    "r10c10": [
+     4535,
+     1603,
+     4625,
+     1694
+    ],
+    "r10c11": [
+     4624,
+     1603,
+     4714,
+     1695
+    ],
+    "r10c12": [
+     4713,
+     1604,
+     4803,
+     1696
+    ],
+    "r10c13": [
+     4802,
+     1605,
+     4892,
+     1696
+    ],
+    "r11c1": [
+     3732,
+     1688,
+     3823,
+     1780
+    ],
+    "r11c2": [
+     3821,
+     1689,
+     3912,
+     1781
+    ],
+    "r11c3": [
+     3910,
+     1689,
+     4001,
+     1781
+    ],
+    "r11c4": [
+     3999,
+     1690,
+     4090,
+     1782
+    ],
+    "r11c5": [
+     4088,
+     1691,
+     4179,
+     1782
+    ],
+    "r11c6": [
+     4177,
+     1691,
+     4268,
+     1783
+    ],
+    "r11c7": [
+     4267,
+     1692,
+     4357,
+     1784
+    ],
+    "r11c8": [
+     4356,
+     1692,
+     4446,
+     1784
+    ],
+    "r11c9": [
+     4445,
+     1693,
+     4535,
+     1785
+    ],
+    "r11c10": [
+     4534,
+     1694,
+     4624,
+     1785
+    ],
+    "r11c11": [
+     4623,
+     1694,
+     4713,
+     1786
+    ],
+    "r11c12": [
+     4712,
+     1695,
+     4802,
+     1787
+    ],
+    "r11c13": [
+     4801,
+     1696,
+     4891,
+     1787
+    ],
+    "r12c1": [
+     3730,
+     1779,
+     3821,
+     1871
+    ],
+    "r12c2": [
+     3819,
+     1780,
+     3910,
+     1872
+    ],
+    "r12c3": [
+     3908,
+     1781,
+     3999,
+     1872
+    ],
+    "r12c4": [
+     3998,
+     1781,
+     4088,
+     1873
+    ],
+    "r12c5": [
+     4087,
+     1782,
+     4177,
+     1874
+    ],
+    "r12c6": [
+     4176,
+     1782,
+     4267,
+     1874
+    ],
+    "r12c7": [
+     4265,
+     1783,
+     4356,
+     1875
+    ],
+    "r12c8": [
+     4354,
+     1784,
+     4445,
+     1875
+    ],
+    "r12c9": [
+     4444,
+     1784,
+     4534,
+     1876
+    ],
+    "r12c10": [
+     4533,
+     1785,
+     4623,
+     1877
+    ],
+    "r12c11": [
+     4622,
+     1785,
+     4712,
+     1877
+    ],
+    "r12c12": [
+     4711,
+     1786,
+     4801,
+     1878
+    ],
+    "r12c13": [
+     4800,
+     1787,
+     4890,
+     1878
+    ],
+    "r13c1": [
+     3728,
+     1871,
+     3819,
+     1963
+    ],
+    "r13c2": [
+     3818,
+     1871,
+     3908,
+     1963
+    ],
+    "r13c3": [
+     3907,
+     1872,
+     3998,
+     1964
+    ],
+    "r13c4": [
+     3996,
+     1872,
+     4087,
+     1964
+    ],
+    "r13c5": [
+     4085,
+     1873,
+     4176,
+     1965
+    ],
+    "r13c6": [
+     4175,
+     1874,
+     4265,
+     1966
+    ],
+    "r13c7": [
+     4264,
+     1874,
+     4354,
+     1966
+    ],
+    "r13c8": [
+     4353,
+     1875,
+     4444,
+     1967
+    ],
+    "r13c9": [
+     4442,
+     1875,
+     4533,
+     1967
+    ],
+    "r13c10": [
+     4531,
+     1876,
+     4622,
+     1968
+    ],
+    "r13c11": [
+     4621,
+     1877,
+     4711,
+     1969
+    ],
+    "r13c12": [
+     4710,
+     1877,
+     4800,
+     1969
+    ],
+    "r13c13": [
+     4799,
+     1878,
+     4889,
+     1970
+    ]
+   },
+   "area": [
+    3728,
+    783,
+    4900,
+    1970
+   ],
+   "area_from": "the bounds of its squares' boxes"
+  },
+  "solution": {
+   "tightness": "loose",
+   "page": {
+    "scan": "herald-tribune-1925-12-15",
+    "leaf": 0
+   },
+   "black_mismatches": 34,
+   "from": "the key finder's outline (puzzle.json pages[].area), divided evenly; the finder's 13x13 lattice has 34 square(s) black where the readings' are not, or not where they are",
+   "cells": {
+    "r1c1": [
+     4359,
+     2694,
+     4401,
+     2736
+    ],
+    "r1c2": [
+     4401,
+     2694,
+     4444,
+     2736
+    ],
+    "r1c3": [
+     4444,
+     2694,
+     4486,
+     2736
+    ],
+    "r1c4": [
+     4486,
+     2694,
+     4528,
+     2736
+    ],
+    "r1c5": [
+     4528,
+     2694,
+     4571,
+     2736
+    ],
+    "r1c6": [
+     4571,
+     2694,
+     4613,
+     2736
+    ],
+    "r1c7": [
+     4613,
+     2694,
+     4655,
+     2736
+    ],
+    "r1c8": [
+     4655,
+     2694,
+     4697,
+     2736
+    ],
+    "r1c9": [
+     4697,
+     2694,
+     4740,
+     2736
+    ],
+    "r1c10": [
+     4740,
+     2694,
+     4782,
+     2736
+    ],
+    "r1c11": [
+     4782,
+     2694,
+     4824,
+     2736
+    ],
+    "r1c12": [
+     4824,
+     2694,
+     4867,
+     2736
+    ],
+    "r1c13": [
+     4867,
+     2694,
+     4909,
+     2736
+    ],
+    "r2c1": [
+     4359,
+     2736,
+     4401,
+     2779
+    ],
+    "r2c2": [
+     4401,
+     2736,
+     4444,
+     2779
+    ],
+    "r2c3": [
+     4444,
+     2736,
+     4486,
+     2779
+    ],
+    "r2c4": [
+     4486,
+     2736,
+     4528,
+     2779
+    ],
+    "r2c5": [
+     4528,
+     2736,
+     4571,
+     2779
+    ],
+    "r2c6": [
+     4571,
+     2736,
+     4613,
+     2779
+    ],
+    "r2c7": [
+     4613,
+     2736,
+     4655,
+     2779
+    ],
+    "r2c8": [
+     4655,
+     2736,
+     4697,
+     2779
+    ],
+    "r2c9": [
+     4697,
+     2736,
+     4740,
+     2779
+    ],
+    "r2c10": [
+     4740,
+     2736,
+     4782,
+     2779
+    ],
+    "r2c11": [
+     4782,
+     2736,
+     4824,
+     2779
+    ],
+    "r2c12": [
+     4824,
+     2736,
+     4867,
+     2779
+    ],
+    "r2c13": [
+     4867,
+     2736,
+     4909,
+     2779
+    ],
+    "r3c1": [
+     4359,
+     2779,
+     4401,
+     2821
+    ],
+    "r3c2": [
+     4401,
+     2779,
+     4444,
+     2821
+    ],
+    "r3c3": [
+     4444,
+     2779,
+     4486,
+     2821
+    ],
+    "r3c4": [
+     4486,
+     2779,
+     4528,
+     2821
+    ],
+    "r3c5": [
+     4528,
+     2779,
+     4571,
+     2821
+    ],
+    "r3c6": [
+     4571,
+     2779,
+     4613,
+     2821
+    ],
+    "r3c7": [
+     4613,
+     2779,
+     4655,
+     2821
+    ],
+    "r3c8": [
+     4655,
+     2779,
+     4697,
+     2821
+    ],
+    "r3c9": [
+     4697,
+     2779,
+     4740,
+     2821
+    ],
+    "r3c10": [
+     4740,
+     2779,
+     4782,
+     2821
+    ],
+    "r3c11": [
+     4782,
+     2779,
+     4824,
+     2821
+    ],
+    "r3c12": [
+     4824,
+     2779,
+     4867,
+     2821
+    ],
+    "r3c13": [
+     4867,
+     2779,
+     4909,
+     2821
+    ],
+    "r4c1": [
+     4359,
+     2821,
+     4401,
+     2863
+    ],
+    "r4c2": [
+     4401,
+     2821,
+     4444,
+     2863
+    ],
+    "r4c3": [
+     4444,
+     2821,
+     4486,
+     2863
+    ],
+    "r4c4": [
+     4486,
+     2821,
+     4528,
+     2863
+    ],
+    "r4c5": [
+     4528,
+     2821,
+     4571,
+     2863
+    ],
+    "r4c6": [
+     4571,
+     2821,
+     4613,
+     2863
+    ],
+    "r4c7": [
+     4613,
+     2821,
+     4655,
+     2863
+    ],
+    "r4c8": [
+     4655,
+     2821,
+     4697,
+     2863
+    ],
+    "r4c9": [
+     4697,
+     2821,
+     4740,
+     2863
+    ],
+    "r4c10": [
+     4740,
+     2821,
+     4782,
+     2863
+    ],
+    "r4c11": [
+     4782,
+     2821,
+     4824,
+     2863
+    ],
+    "r4c12": [
+     4824,
+     2821,
+     4867,
+     2863
+    ],
+    "r4c13": [
+     4867,
+     2821,
+     4909,
+     2863
+    ],
+    "r5c1": [
+     4359,
+     2863,
+     4401,
+     2906
+    ],
+    "r5c2": [
+     4401,
+     2863,
+     4444,
+     2906
+    ],
+    "r5c3": [
+     4444,
+     2863,
+     4486,
+     2906
+    ],
+    "r5c4": [
+     4486,
+     2863,
+     4528,
+     2906
+    ],
+    "r5c5": [
+     4528,
+     2863,
+     4571,
+     2906
+    ],
+    "r5c6": [
+     4571,
+     2863,
+     4613,
+     2906
+    ],
+    "r5c7": [
+     4613,
+     2863,
+     4655,
+     2906
+    ],
+    "r5c8": [
+     4655,
+     2863,
+     4697,
+     2906
+    ],
+    "r5c9": [
+     4697,
+     2863,
+     4740,
+     2906
+    ],
+    "r5c10": [
+     4740,
+     2863,
+     4782,
+     2906
+    ],
+    "r5c11": [
+     4782,
+     2863,
+     4824,
+     2906
+    ],
+    "r5c12": [
+     4824,
+     2863,
+     4867,
+     2906
+    ],
+    "r5c13": [
+     4867,
+     2863,
+     4909,
+     2906
+    ],
+    "r6c1": [
+     4359,
+     2906,
+     4401,
+     2948
+    ],
+    "r6c2": [
+     4401,
+     2906,
+     4444,
+     2948
+    ],
+    "r6c3": [
+     4444,
+     2906,
+     4486,
+     2948
+    ],
+    "r6c4": [
+     4486,
+     2906,
+     4528,
+     2948
+    ],
+    "r6c5": [
+     4528,
+     2906,
+     4571,
+     2948
+    ],
+    "r6c6": [
+     4571,
+     2906,
+     4613,
+     2948
+    ],
+    "r6c7": [
+     4613,
+     2906,
+     4655,
+     2948
+    ],
+    "r6c8": [
+     4655,
+     2906,
+     4697,
+     2948
+    ],
+    "r6c9": [
+     4697,
+     2906,
+     4740,
+     2948
+    ],
+    "r6c10": [
+     4740,
+     2906,
+     4782,
+     2948
+    ],
+    "r6c11": [
+     4782,
+     2906,
+     4824,
+     2948
+    ],
+    "r6c12": [
+     4824,
+     2906,
+     4867,
+     2948
+    ],
+    "r6c13": [
+     4867,
+     2906,
+     4909,
+     2948
+    ],
+    "r7c1": [
+     4359,
+     2948,
+     4401,
+     2990
+    ],
+    "r7c2": [
+     4401,
+     2948,
+     4444,
+     2990
+    ],
+    "r7c3": [
+     4444,
+     2948,
+     4486,
+     2990
+    ],
+    "r7c4": [
+     4486,
+     2948,
+     4528,
+     2990
+    ],
+    "r7c5": [
+     4528,
+     2948,
+     4571,
+     2990
+    ],
+    "r7c6": [
+     4571,
+     2948,
+     4613,
+     2990
+    ],
+    "r7c7": [
+     4613,
+     2948,
+     4655,
+     2990
+    ],
+    "r7c8": [
+     4655,
+     2948,
+     4697,
+     2990
+    ],
+    "r7c9": [
+     4697,
+     2948,
+     4740,
+     2990
+    ],
+    "r7c10": [
+     4740,
+     2948,
+     4782,
+     2990
+    ],
+    "r7c11": [
+     4782,
+     2948,
+     4824,
+     2990
+    ],
+    "r7c12": [
+     4824,
+     2948,
+     4867,
+     2990
+    ],
+    "r7c13": [
+     4867,
+     2948,
+     4909,
+     2990
+    ],
+    "r8c1": [
+     4359,
+     2990,
+     4401,
+     3032
+    ],
+    "r8c2": [
+     4401,
+     2990,
+     4444,
+     3032
+    ],
+    "r8c3": [
+     4444,
+     2990,
+     4486,
+     3032
+    ],
+    "r8c4": [
+     4486,
+     2990,
+     4528,
+     3032
+    ],
+    "r8c5": [
+     4528,
+     2990,
+     4571,
+     3032
+    ],
+    "r8c6": [
+     4571,
+     2990,
+     4613,
+     3032
+    ],
+    "r8c7": [
+     4613,
+     2990,
+     4655,
+     3032
+    ],
+    "r8c8": [
+     4655,
+     2990,
+     4697,
+     3032
+    ],
+    "r8c9": [
+     4697,
+     2990,
+     4740,
+     3032
+    ],
+    "r8c10": [
+     4740,
+     2990,
+     4782,
+     3032
+    ],
+    "r8c11": [
+     4782,
+     2990,
+     4824,
+     3032
+    ],
+    "r8c12": [
+     4824,
+     2990,
+     4867,
+     3032
+    ],
+    "r8c13": [
+     4867,
+     2990,
+     4909,
+     3032
+    ],
+    "r9c1": [
+     4359,
+     3032,
+     4401,
+     3075
+    ],
+    "r9c2": [
+     4401,
+     3032,
+     4444,
+     3075
+    ],
+    "r9c3": [
+     4444,
+     3032,
+     4486,
+     3075
+    ],
+    "r9c4": [
+     4486,
+     3032,
+     4528,
+     3075
+    ],
+    "r9c5": [
+     4528,
+     3032,
+     4571,
+     3075
+    ],
+    "r9c6": [
+     4571,
+     3032,
+     4613,
+     3075
+    ],
+    "r9c7": [
+     4613,
+     3032,
+     4655,
+     3075
+    ],
+    "r9c8": [
+     4655,
+     3032,
+     4697,
+     3075
+    ],
+    "r9c9": [
+     4697,
+     3032,
+     4740,
+     3075
+    ],
+    "r9c10": [
+     4740,
+     3032,
+     4782,
+     3075
+    ],
+    "r9c11": [
+     4782,
+     3032,
+     4824,
+     3075
+    ],
+    "r9c12": [
+     4824,
+     3032,
+     4867,
+     3075
+    ],
+    "r9c13": [
+     4867,
+     3032,
+     4909,
+     3075
+    ],
+    "r10c1": [
+     4359,
+     3075,
+     4401,
+     3117
+    ],
+    "r10c2": [
+     4401,
+     3075,
+     4444,
+     3117
+    ],
+    "r10c3": [
+     4444,
+     3075,
+     4486,
+     3117
+    ],
+    "r10c4": [
+     4486,
+     3075,
+     4528,
+     3117
+    ],
+    "r10c5": [
+     4528,
+     3075,
+     4571,
+     3117
+    ],
+    "r10c6": [
+     4571,
+     3075,
+     4613,
+     3117
+    ],
+    "r10c7": [
+     4613,
+     3075,
+     4655,
+     3117
+    ],
+    "r10c8": [
+     4655,
+     3075,
+     4697,
+     3117
+    ],
+    "r10c9": [
+     4697,
+     3075,
+     4740,
+     3117
+    ],
+    "r10c10": [
+     4740,
+     3075,
+     4782,
+     3117
+    ],
+    "r10c11": [
+     4782,
+     3075,
+     4824,
+     3117
+    ],
+    "r10c12": [
+     4824,
+     3075,
+     4867,
+     3117
+    ],
+    "r10c13": [
+     4867,
+     3075,
+     4909,
+     3117
+    ],
+    "r11c1": [
+     4359,
+     3117,
+     4401,
+     3159
+    ],
+    "r11c2": [
+     4401,
+     3117,
+     4444,
+     3159
+    ],
+    "r11c3": [
+     4444,
+     3117,
+     4486,
+     3159
+    ],
+    "r11c4": [
+     4486,
+     3117,
+     4528,
+     3159
+    ],
+    "r11c5": [
+     4528,
+     3117,
+     4571,
+     3159
+    ],
+    "r11c6": [
+     4571,
+     3117,
+     4613,
+     3159
+    ],
+    "r11c7": [
+     4613,
+     3117,
+     4655,
+     3159
+    ],
+    "r11c8": [
+     4655,
+     3117,
+     4697,
+     3159
+    ],
+    "r11c9": [
+     4697,
+     3117,
+     4740,
+     3159
+    ],
+    "r11c10": [
+     4740,
+     3117,
+     4782,
+     3159
+    ],
+    "r11c11": [
+     4782,
+     3117,
+     4824,
+     3159
+    ],
+    "r11c12": [
+     4824,
+     3117,
+     4867,
+     3159
+    ],
+    "r11c13": [
+     4867,
+     3117,
+     4909,
+     3159
+    ],
+    "r12c1": [
+     4359,
+     3159,
+     4401,
+     3202
+    ],
+    "r12c2": [
+     4401,
+     3159,
+     4444,
+     3202
+    ],
+    "r12c3": [
+     4444,
+     3159,
+     4486,
+     3202
+    ],
+    "r12c4": [
+     4486,
+     3159,
+     4528,
+     3202
+    ],
+    "r12c5": [
+     4528,
+     3159,
+     4571,
+     3202
+    ],
+    "r12c6": [
+     4571,
+     3159,
+     4613,
+     3202
+    ],
+    "r12c7": [
+     4613,
+     3159,
+     4655,
+     3202
+    ],
+    "r12c8": [
+     4655,
+     3159,
+     4697,
+     3202
+    ],
+    "r12c9": [
+     4697,
+     3159,
+     4740,
+     3202
+    ],
+    "r12c10": [
+     4740,
+     3159,
+     4782,
+     3202
+    ],
+    "r12c11": [
+     4782,
+     3159,
+     4824,
+     3202
+    ],
+    "r12c12": [
+     4824,
+     3159,
+     4867,
+     3202
+    ],
+    "r12c13": [
+     4867,
+     3159,
+     4909,
+     3202
+    ],
+    "r13c1": [
+     4359,
+     3202,
+     4401,
+     3244
+    ],
+    "r13c2": [
+     4401,
+     3202,
+     4444,
+     3244
+    ],
+    "r13c3": [
+     4444,
+     3202,
+     4486,
+     3244
+    ],
+    "r13c4": [
+     4486,
+     3202,
+     4528,
+     3244
+    ],
+    "r13c5": [
+     4528,
+     3202,
+     4571,
+     3244
+    ],
+    "r13c6": [
+     4571,
+     3202,
+     4613,
+     3244
+    ],
+    "r13c7": [
+     4613,
+     3202,
+     4655,
+     3244
+    ],
+    "r13c8": [
+     4655,
+     3202,
+     4697,
+     3244
+    ],
+    "r13c9": [
+     4697,
+     3202,
+     4740,
+     3244
+    ],
+    "r13c10": [
+     4740,
+     3202,
+     4782,
+     3244
+    ],
+    "r13c11": [
+     4782,
+     3202,
+     4824,
+     3244
+    ],
+    "r13c12": [
+     4824,
+     3202,
+     4867,
+     3244
+    ],
+    "r13c13": [
+     4867,
+     3202,
+     4909,
+     3244
+    ]
+   },
+   "area": [
+    4359,
+    2694,
+    4909,
+    3244
+   ],
+   "area_from": "the bounds of its squares' boxes"
+  }
+ }
+}

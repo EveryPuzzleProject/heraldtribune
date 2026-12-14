@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:0a61cec054477302d12280150dc51e13a1204a4f403dc11bda9d83c39ab7451c",
+  "s2-leaf0000": "sha256:76a1a4f9a89f02d5f6f0abfb177a342e1df99917e1b6573e6e153e63c98fdaf6"
+ },
+ "tokens": 901035,
+ "seconds": 64.6,
+ "made": "2026-12-14T20:19:29Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de",
+ "doubts": "sha256:57cadc8c4961fded0ccb225c899b0c56f9e6845d243d47aa075a77da6dd461cf",
+ "notes": "# NY Herald Tribune, Saturday, December 5, 1925: Daily Cross-Word Puzzle\n\nGRID: 11x11 (across by down), counted from the puzzle grid on leaf0000; 22 across and 22 down clues.\n\nKey used: none. The only key offered (s2-leaf0000, \"Solution of Yesterday's Puzzle\" on the Tuesday, December 8, 1925 page) is a 13x13 grid (first row OPTICS#TREADS), which does not match this 11x11 grid (rows 5#5 at top) and so is the solution of a different puzzle (Monday Dec 7's). Every letter square is written as `.`; nothing was solved and no answers are given.\n\nHeaders: printed under the feature heading \"Daily Cross-Word Puzzle\"; no puzzle title of its own. Byline \"By Charles M. H. Atherton\". Also printed (not in the xd headers): \"Ruth von Phul / Cross-Word Puzzle Champion, solved this Puzzle in a \"bogey\" time of / Five Minutes\" and the author's quote \"Just a time killer,\" says the author, \"that can be done without a dictionary while going to business in the morning.\"\n\nSpecial squares: none (black squares are cross-hatched; no circles or shading on letter squares).\n\nClues: D26 printed \"Encounters\" with a smudged last letter and a stray blot that looks like a second period; transcribed as \"Encounters.\". The \"Solution of Yesterday's Puzzle\" printed on leaf0000 below the clues belongs to another puzzle and was ignored.\n\nSELF-CHECK: grid 11x11, all rows equal length; numbering from the grid gives 22 across and 22 down slots, matching the printed clue numbers exactly; no answers to check (no key).\n",
+ "usage": {
+  "input": 22,
+  "output": 5647,
+  "cache_read": 838439,
+  "cache_write": 56927
+ },
+ "dollars": 0.5654,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a853e7154bf57a7c3.jsonl): every model call's usage, at list prices"
+}

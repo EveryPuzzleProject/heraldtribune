@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:84d6d4ea228906f7f1bd347d43fb1c3e6eff097314ce5ad0596ac33bfed207f0",
+  "s2-leaf0000": "sha256:95e6be87dd1ecbb6b70690acd7bb973fcf984bc3d57386b757bc76b462d07756"
+ },
+ "tokens": 1826598,
+ "seconds": 127.7,
+ "made": "2026-12-14T20:19:38Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6b475bb3fbb27020c464b7fddbd410fddd75577bc47150aee71c3aa022067903",
+ "doubts": "sha256:b861307d3bbce20728755a8e62da219b2617b1b377f64e19647a033800301283",
+ "notes": "GRID: 15x15 (counted from the puzzle grid on leaf0000; 15 squares across, 15 down; symmetric).\n\nSolution: the \"Solution of Yesterday's Puzzle\" box on s2-leaf0000 (Herald Tribune, Thursday Dec. 24, 1925), outlined in s2-leaf0000_where.jpg. It is this puzzle's key: its black-square pattern matches the Dec. 23 grid exactly and every slot length and clue number agrees (e.g. KRAAL = Hottentot village, RESAY = Recite again).\n\nHeaders: the box is headed \"Daily Cross-Word Puzzle\" (used as Feature), then a note that Ruth von Phul solved it in a \"bogey\" time of Nine and One-half Minutes, then \"By Lloyd M. Keesling\", then a short intro paragraph. No puzzle-specific title printed.\n\nNo circled or shaded letter squares. All words have clues.\n\nThe key's rightmost column (col 15) is printed faintly at the page edge; letters are traceable but light (doubts on the faintest).\n\nSELF-CHECK: script over out.xd grid: 41 across slots / 41 across clues, 41 down slots / 41 down clues, all clue numbers match grid numbering, all answer lengths match their slots (answers are taken from the grid).\n",
+ "usage": {
+  "input": 42,
+  "output": 11876,
+  "cache_read": 1748419,
+  "cache_write": 66261
+ },
+ "dollars": 0.9187,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa1b2ef98cf4eda88.jsonl): every model call's usage, at list prices"
+}
