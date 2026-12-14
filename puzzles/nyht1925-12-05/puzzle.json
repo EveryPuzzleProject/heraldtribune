@@ -45,6 +45,20 @@
     "b60"
    ],
    "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "ia:herald-tribune-1925-12-07",
+   "scan": "herald-tribune-1925-12-07",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    4290,
+    2198,
+    4862,
+    2786
+   ],
+   "area_from": "pinned in rules/pins.tsv",
+   "how": "said which key this is (a pin) by Claude (the Tribune Dec 1925 run), at the PM's request after the blitz reviewer's review of heraldtribune #2: 2026-12-14: 12-05 (11x11) has its key on Monday 12-07, 'Solution of Saturday's Puzzle', 11x11 (right column, above Situations Wanted); the grid finder missed it, and pairing offered a 13x13 key. Box checked by eye on the page"
   }
  ],
  "located_by": {
@@ -68,27 +82,9 @@
    "by": "Claude (Tribune Dec 1925 run, an agent)",
    "at": "2026-12-14T20:11:13Z"
   },
-  "solution_candidates": [
-   {
-    "issue": "1925-12-08",
-    "scan": "herald-tribune-1925-12-08",
-    "leaf": 0,
-    "box": [
-     4271,
-     2643,
-     4826,
-     3197
-    ],
-    "by": "grid finder",
-    "mismatches": 12,
-    "relation": "later issue",
-    "pointer": false,
-    "title_match": true
-   }
-  ],
   "pairing": {
    "version": "pair/2",
-   "decision": "choose",
+   "decision": "pinned",
    "pairing_json": "issues/1925-12-05/pairing.json"
   }
  },
@@ -158,6 +154,63 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-14T23:53:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution pinned after the waiting step: herald-tribune-1925-12-07 leaf 0 [4290, 2198, 4862, 2786] (was none: 1 candidate(s) left for the readers to choose); trace runs again"
+  },
+  {
+   "at": "2026-12-14T23:53:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "reading(s) 1, 2 made on other pages than the pinned key: held and read again (they stay in readings/): read on another key: reading(s) 1, 2 made before the pin to herald-tribune-1925-12-07 leaf 0 (rules/pins.tsv): read again",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-14T23:55:49Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-14T23:55:50Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "read again on the pinned key in place of reading(s) 1, 2: the hold 'read on another key' lifted"
+  },
+  {
+   "at": "2026-12-14T23:55:50Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-14T23:55:51Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "169 values agreed, 0 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-14T23:55:57Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 42, loose 2, page only 0; squares grid tight, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-14T23:55:57Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-14T23:55:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -168,7 +221,9 @@
   "waits": [
    "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
   ],
-  "solved_not_read": [],
+  "solved_not_read": [
+   "clue:D26"
+  ],
   "settled_by_model": [],
   "called_by_person": [],
   "typed": [],
@@ -181,23 +236,23 @@
   "doubts": [
    {
     "value": "clue:D26",
-    "reading": 1,
+    "reading": 3,
     "where": "D26",
     "wrote": "Encounters.",
     "confidence": "likely",
-    "how": "sight",
-    "alternative": "Encounters..",
-    "why": "last letter blotted/damaged, an extra dot-like mark after it"
+    "how": "context",
+    "alternative": "Encountera.",
+    "why": "final letter blotted"
    },
    {
     "value": "clue:D26",
-    "reading": 2,
+    "reading": 4,
     "where": "D26",
     "wrote": "Encounters.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "Encounters..",
-    "why": "smudged final s; an extra dot-like blot before the period"
+    "why": "ink blot after final s looks like a second period"
    }
   ],
   "waits_on": [
@@ -266,17 +321,21 @@
    "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
    "decided": null
   },
-  "transcription": "sha256:77bd0e72d9f4ce29dce00ba7a4313f47a2a8cf9486e5d4c77aa675d983df17ba",
+  "transcription": "sha256:23d9696af1661e21ac74f450a51cd366746da92562832ec3a3acc919d869beb5",
   "inputs": {
-   "readings/1.xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de",
-   "readings/1.doubts.tsv": "sha256:3f2e5e73837e90b5b1a9e0073a3dfc1df462f88111efc45ceb210e105dc6c5cc",
-   "readings/2.xd": "sha256:6b1b3b06472829aec4b8cba854ed990852b9a1b621c01053399f568b5672c7de",
-   "readings/2.doubts.tsv": "sha256:57cadc8c4961fded0ccb225c899b0c56f9e6845d243d47aa075a77da6dd461cf",
-   "compare.json": "sha256:6729330c7caa9bf98cebe5be121954be1f1a595403e51ffbb77fcf78b4226308",
-   "trace.json": "sha256:dd3198788ef1a9172292e66a23c2c68c25344a3e4116bdfee27adfa5cf7ba952",
-   "checks.json": "sha256:b04912c8cf2876050a782761019ce62a36f95d42792bfeea6ac95f6546f6c04c",
+   "readings/3.xd": "sha256:6d8686e078f5f791b50edc26db05f30d3be4627ea13c05cac882b230487055ad",
+   "readings/3.doubts.tsv": "sha256:34adaa346c61fc84515dc0e76b5c5eabe6707124a54eeec6502e809b391b313e",
+   "readings/4.xd": "sha256:6d8686e078f5f791b50edc26db05f30d3be4627ea13c05cac882b230487055ad",
+   "readings/4.doubts.tsv": "sha256:912ac6467366badb52dc44409aa25d9f0a35d5ff1cc32fd9ccad8dddd9b8b6d3",
+   "compare.json": "sha256:8a749e50b1651973e957aa47d78b7ca80a71c6d2dbb1fad723d134d9c9912c5e",
+   "trace.json": "sha256:bac0673aef29de7b41777c3164e3ede823b0389880e746f61ea789040c51e863",
+   "checks.json": "sha256:26f66eef08c6ace12b3e11015de254271f3049dd17f822a9ebd3377b157c6942",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
   }
- }
+ },
+ "voting": [
+  3,
+  4
+ ]
 }
