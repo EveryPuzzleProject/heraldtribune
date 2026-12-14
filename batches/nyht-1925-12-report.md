@@ -58,17 +58,23 @@ or `counted`.
    OCR makes one block from the clue column and the whole ad column below it, sometimes the columns beside it too.
    The share of lines that start with a clue number then drops under the check's bar, so count held the puzzle as
    `counted`. A checker subagent looked at every page with the blocks drawn on it. In all 16, the named blocks hold
-   the whole clue list. One (12-09) also names a block of ads only. The 16 links were confirmed with
-   `blitz harvest confirm-link` **by "Claude (Tribune Dec 1925 run, an agent)", not the owner**, each with a note
-   (issues/<date>/decisions.jsonl). The fix belongs in the layout stage. **The ship gate would not hold these 16:**
-   decide holds only on `located_by.held`, and a confirmed link is not a hold. They need the owner's confirmation,
-   or a layout fix and re-run, before any ship.
+   the whole clue list. One (12-09) also names a block of ads only. The 16 links were first confirmed with
+   `blitz harvest confirm-link` by "Claude (Tribune Dec 1925 run, an agent)", so they could be read. That same day
+   the owner answered, relayed by the PM session: "yes confirm the 16 links". All 16 were then recorded again
+   **by "Claude for the owner"**, with his words and the day in the note. The latest decision stands
+   (issues/<date>/decisions.jsonl), and count.json names it. The fix still belongs in the layout stage.
+   - **A recording gap:** count leaves a puzzle folder alone once it is past `located`. So the 6 waiting puzzles
+     among the 16 (12-05, 07, 12, 15, 19, 22) still name the agent label in `puzzle.json` → `located_by`. The
+     owner's decision is in decisions.jsonl and count.json but not in their folders. The 10 held ones were
+     rewritten. A blitz fix is needed for this, which is outside this lane.
+   - The ship gate doesn't look at who confirmed a link: decide holds only on `located_by.held`.
 2. **Harvest, grid finder: the small filled key grid is missed or cut short.** 16 of 27 daily pages have no
    "Solution of Yesterday's Puzzle" grid listed (the mappers logged each as "grid missed"). Several others are boxed
    in part (13x6, 13x8, 13x12 of a 13x13 or 15x15). The pattern fit still found 8 keys with no grid listed (`fit:`
    keys). For 8 puzzles whose key is printed in the scans, it found none.
 3. **Pair: daily black patterns repeat, so a blacks-only fit takes another puzzle's key.** 12-04 and 12-07 share a
-   pattern, and 12-04 was offered 12-08's key (12-07's). 12-12 was paired to Sunday 12-13's solutions box (21
+   pattern, and 12-04 was offered 12-08's key (12-07's). After the count was re-run it was paired to that key
+   outright, where before the choice was left open. 12-12 was paired to Sunday 12-13's solutions box (21
    mismatches, at the limit). 12-05 (11x11) was offered a 13x13 key. All six readers saw the key was wrong and left
    the grid unsolved. **These three now settle as `unsolved` and wait only on the header**, so the owner's yes on the
    Feature would leave them ready with no answers, although their keys are printed. They should be held (pin the

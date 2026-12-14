@@ -3,12 +3,12 @@
  "version": "count/2",
  "issue": "1925-12-19",
  "publication": "nyht",
- "made": "2026-12-14T20:11:58Z",
+ "made": "2026-12-14T20:25:42Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:509dd0facab8e60af65c67aea9e0d8925447850ce459785357ea8f387d7bcbec",
   "map.json": "sha256:43de5eaaa9d6175a1b802f2080afa952a1384dffdec33eb13c904191ad3b80fe",
-  "decisions.jsonl": "sha256:59ed5412769802b7fabc1fa2880efe68f9385c3a7f685f6be6c456ebe6eb84c4"
+  "decisions.jsonl": "sha256:0cc299ad7ec48de53730d7f5fb463bdab4c523bea84c6d0dbc63b77a1403bd3c"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -26,7 +26,7 @@
    "state": "located",
    "held": [],
    "doubts": [
-    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-19/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-19); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-19/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
     "clues-text: 86 of 363 OCR lines start with a clue number"
    ],
    "solution_pointer": {
@@ -35,7 +35,8 @@
     "where": "not said"
    },
    "notes": "Byline William B. Dwight; Across/Down clues under the grid in three columns (b22 left and middle, b24 and b25 right). b22 and b25 run on into classified ads below the clues. Solution presumably in the next day's 'Solution of Yesterday's Puzzle'.",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (waiting, located by the harvest's issue map (blitz harvest count)): left as it is"
   }
  ],
  "answer_grids": [],

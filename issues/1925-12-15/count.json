@@ -3,12 +3,12 @@
  "version": "count/2",
  "issue": "1925-12-15",
  "publication": "nyht",
- "made": "2026-12-14T20:11:57Z",
+ "made": "2026-12-14T20:25:42Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:b0981db6ca941733b7437763bed855973f82a464137175e66f1a37b6542c07d9",
   "map.json": "sha256:366fa8972899b1eb2925590c024a91b817517daf5737ddc2893a71b5d1322a63",
-  "decisions.jsonl": "sha256:10af5e6f25acb63c8be546ae3d9102ffe623ba3c6f9b1b972347161571f4f4f8"
+  "decisions.jsonl": "sha256:cb35249cb611711dfb5010922f3bd708911c09a9ed3a2ee5d2b7a1ae85d68bc1"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -26,7 +26,7 @@
    "state": "located",
    "held": [],
    "doubts": [
-    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-15/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-15); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-15/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
     "numbers-fit: 45 of the grid's 54 clue numbers start OCR lines in the areas named (83%, at least 40%); 45 of the 56 numbers read are start squares of the grid (80%, at least 90%)"
    ],
    "solution_pointer": {
@@ -35,7 +35,8 @@
     "where": "not said"
    },
    "notes": "Left Across column and start of Down sit inside b39, a large OCR block merged with the Help Wanted columns; b53 holds Across 22-86, b52 the rest of Down. Solution presumably in the next day's paper.",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (waiting, located by the harvest's issue map (blitz harvest count)): left as it is"
   }
  ],
  "answer_grids": [

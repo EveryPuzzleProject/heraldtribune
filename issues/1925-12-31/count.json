@@ -3,12 +3,12 @@
  "version": "count/2",
  "issue": "1925-12-31",
  "publication": "nyht",
- "made": "2026-12-14T20:11:58Z",
+ "made": "2026-12-14T20:25:43Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:034f8c8dc4685f7677d8e7abb7afb1ebd6135c9a90a0106e347174e5ef969d08",
   "map.json": "sha256:be2f1739ea59f6d08030bddd1962dadab977857ba8c5e341b326c590d64980df",
-  "decisions.jsonl": "sha256:7bee4bbb05533aa7d295ee0c23e39a80a79dfbd0b882813dcc5dd3ae76d15dec"
+  "decisions.jsonl": "sha256:7795dc9c9b0d6031589212dae222df7f1d0fed760d6c9b80a2f49e39977fcc19"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -26,7 +26,7 @@
    "state": "located",
    "held": [],
    "doubts": [
-    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-31/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-31); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-31/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
     "numbers-fit: 49 of the grid's 53 clue numbers start OCR lines in the areas named (92%, at least 40%); 49 of the 55 numbers read are start squares of the grid (89%, at least 90%)"
    ],
    "solution_pointer": {

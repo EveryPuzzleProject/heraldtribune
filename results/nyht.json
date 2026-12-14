@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "nyht",
- "made": "2026-12-14T20:23:21Z",
+ "made": "2026-12-14T20:26:07Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -468,6 +468,17 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 4 read the session ran as subagents ($3.23 from their transcripts, counted in their records, not here); wall clock 1.5 min; 0 exception(s); summary nyht-1925-12-20261214T152246.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "nyht 1925-12-01 1925-12-02 1925-12-03 1925-12-04 1925-12-05 1925-12-07 1925-12-08 1925-12-09 1925-12-10 1925-12-11 1925-12-12 1925-12-14 1925-12-15 1925-12-16 1925-12-17 1925-12-18 1925-12-19 1925-12-21 1925-12-22 1925-12-23 1925-12-24 1925-12-25 1925-12-26 1925-12-28 1925-12-29 1925-12-30 1925-12-31: blitz drive, stages settle, adjudicate, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 1 adjudicate the session ran as subagents ($0.25 from their transcripts, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary nyht-1925-12-20261214T152321.json"
       }
      ],
      "dollars": 0.0,

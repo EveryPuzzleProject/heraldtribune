@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1925-12-05",
- "made": "2026-12-14T20:12:42Z",
+ "made": "2026-12-14T20:26:03Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -66,7 +66,8 @@
    ],
    "decision": "choose",
    "level": 3,
-   "conflict": "the key 1925-12-08/s0-L000-g2 fits 3 puzzles equally: nyht1925-12-04, nyht1925-12-05, nyht1925-12-07"
+   "conflict": "the key 1925-12-08/s0-L000-g2 fits 3 puzzles equally: nyht1925-12-04, nyht1925-12-05, nyht1925-12-07",
+   "carried": "a folder already worked on: its pairing of 2026-12-14T20:12:42Z stands (not paired again)"
   }
  ],
  "counts": {
@@ -77,14 +78,14 @@
   "none": 0
  },
  "inputs": {
-  "1925-12-05/count.json": "sha256:b5007853dd5d3dffc4fe8564269469ba451b29ad76fccfcec490e96d61d585c2",
+  "1925-12-05/count.json": "sha256:c5b1c014b668b846c3cc9e42de03f003e0ed97ca58d99ccfe66cd52e82ed0759",
   "1925-12-06/count.json": "sha256:f7b52dfed7518e0fb66a2686bcc41899e67eac38d70ef2668c18f94a6fc166e7",
-  "1925-12-07/count.json": "sha256:586a863f8548fcd59770c78700412f84bf0ad1f225d70c578695ef1ad17cd243",
-  "1925-12-08/count.json": "sha256:8bf341d4a7616c34201703ff1498378e19ecf57251f9b84a975d34b9cf709fc1",
-  "1925-12-09/count.json": "sha256:c48c3bd1f5ea0340d7064071f478e6ab9a39756dff365509cf8522faa7b830ae",
-  "1925-12-10/count.json": "sha256:8eb5395905d3a43971eb6ef5b74cf3aafd0c8f023935fdb5e36ef3904081f997",
-  "1925-12-11/count.json": "sha256:137fdc1e9dc0d7a5a9e4e307701f3d4f528206a86f17928b9f147a5da660eacf",
-  "1925-12-12/count.json": "sha256:83ad5fb25da5deb67b260a5e085007ca1d25a5f4733edf8b4a2c20b50c539473",
+  "1925-12-07/count.json": "sha256:5526cb310c1f671581d0cb1cddef4f73d67fcfca2f808029feba813a6ccfde52",
+  "1925-12-08/count.json": "sha256:5a572922e92d4bdcc966184e5dadd4b056a67234db3f9b08806a577aea719d9a",
+  "1925-12-09/count.json": "sha256:9a79bb4fac5c43f109cc51c7ecf856159a5a6195d8dec8fcd1104ca7ed9518b7",
+  "1925-12-10/count.json": "sha256:e47ffd733deeb793286deb81667d6490fc730283b442b1927b58e728bdab43fd",
+  "1925-12-11/count.json": "sha256:082142637d23d8215cd43451f18694105a93631538a91e5f8d4d3b91208ee99d",
+  "1925-12-12/count.json": "sha256:88477842dd1508b9af3b0cd04f73a57e899685d7e87721b5c61d23ba3345c2eb",
   "1925-12-05/pages.json": "sha256:f6befe3b6e08af1033184f0d5b6b2691dce3b937804b6805051fc63b3eb78a1f",
   "1925-12-06/pages.json": "sha256:29b17a00b74b85bba7e08e33aa38a5bfd621b6a266c5e481fbfd7d52eb0df82a",
   "1925-12-07/pages.json": "sha256:11656a8ed63bb026fb8ae43ce6c171cbb401f86a20c52fe524811b317f77af36",

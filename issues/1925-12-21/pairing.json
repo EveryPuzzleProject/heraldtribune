@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1925-12-21",
- "made": "2026-12-14T20:12:42Z",
+ "made": "2026-12-14T20:26:03Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -50,12 +50,12 @@
   "none": 1
  },
  "inputs": {
-  "1925-12-21/count.json": "sha256:f483a4565ba964490d5ae3b06fd6928d425a0373769c04bbbf821872c46955fc",
-  "1925-12-22/count.json": "sha256:8752a0db09587421d09c179e3fbb3a73f09dd54716dde55f46c2be36d7e915f7",
+  "1925-12-21/count.json": "sha256:84e9fe749d086222a578a5b94ac84d11f515ac18d3c1601c5da42b2d1fd6d0a0",
+  "1925-12-22/count.json": "sha256:44ec7dc5f4150e7f77f2860f8b4554925f445f7bacd9108c6b038f9a52b9135d",
   "1925-12-23/count.json": "sha256:c0574d3a1af5984f8cc83b90baaae6b5dadbba33967a5d577beaa0ba74d4cc59",
   "1925-12-24/count.json": "sha256:de96397c19507575b466adb2a2a9fcb0b6c727e898e6d5fd19c1a5a6e730f546",
-  "1925-12-25/count.json": "sha256:db9a1ca4de3a4c654586982b8dbae03b20b21e4859db40de38d03ce01b20bd8c",
-  "1925-12-26/count.json": "sha256:596acac311db2319ba184e763750875f3178902c5ec428782109858971ac4c9f",
+  "1925-12-25/count.json": "sha256:02794d2843292e0c82c9928c6daf2aed71ca3bceb5527c57d7176c9ee5f2b951",
+  "1925-12-26/count.json": "sha256:816b33cd422d77fbf0d91c48e68e53dae8bb75fe70cdee70e33fc4173dcb91bd",
   "1925-12-27/count.json": "sha256:e3dcff9b27d1f857615e942afe54a40236b8042843a8844c6fa5d527172bda20",
   "1925-12-28/count.json": "sha256:ae899e206c18e8cd870e5ce5c30d0e9bf1fe24fcd58708ec2869c25f74cedbaf",
   "1925-12-21/pages.json": "sha256:4b34654d14e1ef28df29df86116edab56aa5d5cdae7d38b076295615afa36fd6",

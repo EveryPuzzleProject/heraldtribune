@@ -3,12 +3,12 @@
  "version": "count/2",
  "issue": "1925-12-12",
  "publication": "nyht",
- "made": "2026-12-14T20:11:57Z",
+ "made": "2026-12-14T20:25:42Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:b8436084315411f1ba3f20ed69736379dcb7a65bfcb0a46f68a95e7369a0bb84",
   "map.json": "sha256:cf5f793bc66eaafcec455091b11f6e2bba2f330e3916403aa34f1b2d603737b0",
-  "decisions.jsonl": "sha256:60b38b14d99972c5d4cdbc48b6f73d3874103a7c9e2a84283aaa87117891f9dd"
+  "decisions.jsonl": "sha256:0870fd95797db5c30366fdc7fd45668f02b774d12de0dec54030c0f8b2107796"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -26,7 +26,7 @@
    "state": "located",
    "held": [],
    "doubts": [
-    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-12/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-12); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-12/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
     "numbers-fit: 48 of the grid's 58 clue numbers start OCR lines in the areas named (83%, at least 40%); 48 of the 60 numbers read are start squares of the grid (80%, at least 90%)"
    ],
    "solution_pointer": {
@@ -35,7 +35,8 @@
     "where": "not said"
    },
    "notes": "By Charles Kuhls. Across clues start in b31 (which also holds Help Wanted ads); b35 carries the rest of the Across and Down columns. Irregular outline with stippled blacks.",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (waiting, located by the harvest's issue map (blitz harvest count)): left as it is"
   }
  ],
  "answer_grids": [],

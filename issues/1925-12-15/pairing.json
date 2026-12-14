@@ -2,7 +2,7 @@
  "format": "issue-pairing/1",
  "version": "pair/2",
  "issue": "1925-12-15",
- "made": "2026-12-14T20:12:42Z",
+ "made": "2026-12-14T20:26:03Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -108,7 +108,8 @@
     "relation": "next issue",
     "pointer": false,
     "title_match": false
-   }
+   },
+   "carried": "a folder already worked on: its pairing of 2026-12-14T20:12:42Z stands (not paired again)"
   }
  ],
  "counts": {
@@ -119,14 +120,14 @@
   "none": 0
  },
  "inputs": {
-  "1925-12-15/count.json": "sha256:8fda987295cfd9a758a074f4438456d5608844c4ae4d821e9491ad7629b637f6",
-  "1925-12-16/count.json": "sha256:c8c8b96e870e9472a2ad5ca71239cbc6f5f56d6d0fb6f817b395598205e95966",
-  "1925-12-17/count.json": "sha256:156c9e123ac541dbd90619988b9480441eb02c632830122f4e2cd48f9d7d03ba",
+  "1925-12-15/count.json": "sha256:7240a0edf01c22f70a652637a12d0430092e55d88b45323340ac615d9a2e2121",
+  "1925-12-16/count.json": "sha256:13c3b415414abcfe08b7161689af4ce810e88f0e0510bc60d1e7d3348ee38738",
+  "1925-12-17/count.json": "sha256:3d16c269dd8a71db0e7516eade7162b6064a5a74bcd7286efb5bcae3e3be59f4",
   "1925-12-18/count.json": "sha256:c600e9ae1cab23e6db9c555acb8abda41984d30bffa15d36ed90c3fbaa4a1ce9",
-  "1925-12-19/count.json": "sha256:06a5ca614600dc31ed5076562f1662320cad45d82fdd11cca7f20e0de305cfb5",
+  "1925-12-19/count.json": "sha256:2376938798b2e91e4954699590d3710cb9b948b23c5c04d895a3b428bbabf752",
   "1925-12-20/count.json": "sha256:ec40daa51cbeca9cfaca4eeb9bce87a6ced49aadabf32300366da095199b3c9a",
-  "1925-12-21/count.json": "sha256:f483a4565ba964490d5ae3b06fd6928d425a0373769c04bbbf821872c46955fc",
-  "1925-12-22/count.json": "sha256:8752a0db09587421d09c179e3fbb3a73f09dd54716dde55f46c2be36d7e915f7",
+  "1925-12-21/count.json": "sha256:84e9fe749d086222a578a5b94ac84d11f515ac18d3c1601c5da42b2d1fd6d0a0",
+  "1925-12-22/count.json": "sha256:44ec7dc5f4150e7f77f2860f8b4554925f445f7bacd9108c6b038f9a52b9135d",
   "1925-12-15/pages.json": "sha256:b0981db6ca941733b7437763bed855973f82a464137175e66f1a37b6542c07d9",
   "1925-12-16/pages.json": "sha256:aced0e5cca7be10ddecbab882f37af8130c8fff0954a206db9775bb3d9033b7f",
   "1925-12-17/pages.json": "sha256:fffb49c1778711bfaac0b0ad3f7f23fd048fb176427efef24cbd0130837e6634",

@@ -3,12 +3,12 @@
  "version": "count/2",
  "issue": "1925-12-05",
  "publication": "nyht",
- "made": "2026-12-14T20:11:57Z",
+ "made": "2026-12-14T20:25:42Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:f6befe3b6e08af1033184f0d5b6b2691dce3b937804b6805051fc63b3eb78a1f",
   "map.json": "sha256:088aa830848ffee548a7eb72240b9be036ae39070efb46da110f38b0991334ae",
-  "decisions.jsonl": "sha256:13f5b5dbb9c67061b845bc62d2c1114418072dad4c306bdde52d045e74ddabcf"
+  "decisions.jsonl": "sha256:e6a4810fb57f9700df2a6c73dc984ca33285fcbf078d2d1621171546250d0776"
  },
  "repeats_confirmed": [],
  "parts_confirmed": [],
@@ -26,7 +26,7 @@
    "state": "located",
    "held": [],
    "doubts": [
-    "link confirmed by Claude (Tribune Dec 1925 run, an agent) 2026-12-14 over the failed checks below (issues/1925-12-05/decisions.jsonl): checked by an agent, not the owner: grid s0-L000-g1 and the map's clue blocks against the page image (runs/harvest/nyht/map/1925-12-05); the blocks hold the whole Across and Down list, the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Needs the owner's confirmation or a layout fix before any ship.",
+    "link confirmed by Claude for the owner 2026-12-14 over the failed checks below (issues/1925-12-05/decisions.jsonl): The owner, 2026-12-14, relayed by the PM session (Blitz work resumption plan): \"yes confirm the 16 links\". Checked before by this session's checker subagent: grid s0-L000-g1 and the map's clue blocks drawn on the page image; the blocks hold the whole Across and Down list; the clue-text check failed because the OCR joined the clue column with the classified ads under it (a layout failure). Replaces the agent-only confirmation recorded earlier the same day.",
     "clues-text: 42 of 225 OCR lines start with a clue number",
     "numbers-fit: 30 of the grid's 40 clue numbers start OCR lines in the areas named (75%, at least 40%); 30 of the 35 numbers read are start squares of the grid (86%, at least 90%)"
    ],
@@ -36,7 +36,8 @@
     "where": "not said"
    },
    "notes": "Across/Down clues in b57 with the last column in b60; b57's box runs on down the column into classified ads. Solution presumably in the next issue's 'Solution of Yesterday's Puzzle', but not stated.",
-   "letter_grid": true
+   "letter_grid": true,
+   "kept": "a folder already worked on (waiting, located by the harvest's issue map (blitz harvest count)): left as it is"
   }
  ],
  "answer_grids": [
