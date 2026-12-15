@@ -1,5 +1,5 @@
 {
- "_about": "DRAFT (first look 2026-12-14): the Herald Tribune's run rules (blitz run/decide.py). headers_not_printed: a header the paper did not print, so its absence is no reason to wait. standing_headings: a heading printed over every daily, proposed (no `decided`) until the owner answers it. Rules carry from/until dates where they hold for part of the run.",
+ "_about": "DRAFT (first look 2026-12-14): the Herald Tribune's run rules (blitz run/decide.py). headers_not_printed: a header the paper did not print, so its absence is no reason to wait. standing_headings: a heading printed over every daily, proposed (no `decided`) until the owner answers it; 'Daily Cross-Word Puzzle' decided by the owner 2026-12-14. Rules carry from/until dates where they hold for part of the run.",
  "headers_not_printed": [
   {
    "header": "Title",
@@ -14,7 +14,14 @@
    "as": "Feature",
    "from": "1924-11-10",
    "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14"
+   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+   "decided": {
+    "by": "owner",
+    "at": "2026-12-14",
+    "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+    "question": "Is 'Daily Cross-Word Puzzle' the dailies' Feature, leaving them with no Title?",
+    "words": "that seems right"
+   }
   }
  ]
 }

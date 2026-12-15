@@ -10,6 +10,27 @@ The four Sundays (12-06, 12-13, 12-20, 12-27) were harvested and mapped, but not
 7-issue window takes them in, so pair waits until they are mapped. Their puzzle folders are here in state `located`
 or `counted`.
 
+## Update 2026-12-14: the Feature decided
+
+The owner was asked "Is 'Daily Cross-Word Puzzle' the dailies' Feature, leaving them with no Title?" and answered
+"that seems right" (relayed by the PM session). This is recorded as `decided` on the standing_headings rule in
+rules/run.json, by hand in the same form as the Richmond Planet run's: `blitz puzzle take-rules` reads only answers
+given on the results page, and no tool takes relayed words for a rule. Then trace, checks and decide ran again on
+every folder with a trace, since the rules file is one of their inputs.
+
+- **10 settled, ready to ship (not shipped):** 12-01, 04, 05, 12, 15, 18, 19, 22, 23, 30. The publication id is
+  still provisional, so nothing ships until the owner decides it.
+- **3 waiting on a person's call:**
+  - 12-07, clue A26: reading 1 proposes correcting "Rule Brittania." to "Britannia". A misprint call corrects it;
+    a reading call keeps the print.
+  - 12-14, clue A23: the readings differ, "A letter" against "A letter.", and the text's box is loose. One reading
+    call picks one. D8 has no recorded box on the page, which is a trace gap, not a call.
+  - 12-24, square r4c12: the readings differ, F against E, on a blot in the key. A reading call picks one. Clue A50
+    "refusal.." takes a misprint or a reading call.
+- **14 held**, as before: 12 keys missed by the grid finder, 12-31's key in January 1926, and 12-17's shape.
+
+The tables below are from before this decision.
+
 ## Numbers
 
 | | |

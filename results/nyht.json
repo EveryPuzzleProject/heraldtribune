@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "nyht",
- "made": "2026-12-14T23:56:04Z",
+ "made": "2026-12-15T00:44:39Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -373,9 +373,9 @@
     "counted": 0,
     "located": 0,
     "read": 0,
-    "settled": 0,
+    "settled": 10,
     "shipped": 0,
-    "waiting": 13,
+    "waiting": 3,
     "held": 14,
     "out": 0
    },
@@ -479,6 +479,17 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 1 adjudicate the session ran as subagents ($0.25 from their transcripts, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary nyht-1925-12-20261214T152321.json"
+      },
+      {
+       "at": "2026-12-14",
+       "kind": "operating",
+       "what": "nyht 1925-12-01 1925-12-02 1925-12-03 1925-12-04 1925-12-05 1925-12-07 1925-12-08 1925-12-09 1925-12-10 1925-12-11 1925-12-12 1925-12-14 1925-12-15 1925-12-16 1925-12-17 1925-12-18 1925-12-19 1925-12-21 1925-12-22 1925-12-23 1925-12-24 1925-12-25 1925-12-26 1925-12-28 1925-12-29 1925-12-30 1925-12-31: blitz drive, stages read, settle, adjudicate, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 4 read the session ran as subagents ($3.67 from their transcripts, counted in their records, not here); wall clock 0.3 min; 0 exception(s); summary nyht-1925-12-20261214T185604.json"
       }
      ],
      "dollars": 0.0,
@@ -548,25 +559,6 @@
    },
    "waits": [
     {
-     "pid": "nyht1925-12-01",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-01",
-      "leaf": 0,
-      "area": [
-       3676,
-       879,
-       4811,
-       2037
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:643230ada79a): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-01&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
      "pid": "nyht1925-12-02",
      "title": "Daily Cross-Word Puzzle",
      "value": "",
@@ -603,63 +595,6 @@
       "from": "grid page, the grid finder (layout stage, record sha256:58f5c9edbf98): its quad's bounding box, grid s0-L000-g1 13x13"
      },
      "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
-    },
-    {
-     "pid": "nyht1925-12-04",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-04",
-      "leaf": 0,
-      "area": [
-       3667,
-       844,
-       4817,
-       2002
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:56f1d7219b40): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-04&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
-     "pid": "nyht1925-12-05",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-05",
-      "leaf": 0,
-      "area": [
-       3676,
-       653,
-       4812,
-       1794
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:8e91d7c4b37b): its quad's bounding box, grid s0-L000-g1 11x11"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-05&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
-     "pid": "nyht1925-12-07",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-07",
-      "leaf": 0,
-      "area": [
-       3708,
-       699,
-       4868,
-       1861
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:bc38e2c555db): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-07&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
     },
     {
      "pid": "nyht1925-12-07",
@@ -757,44 +692,6 @@
      "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
     },
     {
-     "pid": "nyht1925-12-12",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-12",
-      "leaf": 0,
-      "area": [
-       3735,
-       790,
-       4904,
-       1955
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:9f9ac74681b3): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-12&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
-     "pid": "nyht1925-12-14",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-14",
-      "leaf": 0,
-      "area": [
-       3732,
-       776,
-       4902,
-       1966
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:840128e6d719): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-14&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
      "pid": "nyht1925-12-14",
      "title": "",
      "value": "clue:A23",
@@ -831,25 +728,6 @@
      },
      "link": "/review/puzzle/?p=nyht1925-12-14&v=clue:D8",
      "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
-    },
-    {
-     "pid": "nyht1925-12-15",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-15",
-      "leaf": 0,
-      "area": [
-       3774,
-       1000,
-       4956,
-       2169
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:96bef281ffdb): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-15&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
     },
     {
      "pid": "nyht1925-12-16",
@@ -890,44 +768,6 @@
      "ask": "a reader said the file cannot hold this puzzle's form. Open it: if the grid as read holds the puzzle, press the grid's reading on its call (that overrules the hold); if not, it waits for a new xd form."
     },
     {
-     "pid": "nyht1925-12-18",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-18",
-      "leaf": 0,
-      "area": [
-       3681,
-       741,
-       4842,
-       1892
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:0884ac4b4624): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-18&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
-     "pid": "nyht1925-12-19",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-19",
-      "leaf": 0,
-      "area": [
-       3730,
-       720,
-       4875,
-       1874
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:e6937df69fa8): its quad's bounding box, grid s0-L000-g1 15x15"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-19&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
      "pid": "nyht1925-12-21",
      "title": "Daily Cross-Word Puzzle",
      "value": "",
@@ -945,63 +785,6 @@
       "from": "grid page, the grid finder (layout stage, record sha256:a8f2867220b2): its quad's bounding box, grid s0-L000-g1 13x13"
      },
      "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
-    },
-    {
-     "pid": "nyht1925-12-22",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-22",
-      "leaf": 0,
-      "area": [
-       3737,
-       821,
-       4904,
-       1980
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:66e320731469): its quad's bounding box, grid s0-L000-g1 15x15"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-22&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
-     "pid": "nyht1925-12-23",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-23",
-      "leaf": 0,
-      "area": [
-       3757,
-       788,
-       4922,
-       1951
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:10f8c2451385): its quad's bounding box, grid s0-L000-g1 15x15"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-23&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
-     "pid": "nyht1925-12-24",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-24",
-      "leaf": 0,
-      "area": [
-       3665,
-       786,
-       4842,
-       1945
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:5c6aca07cc51): its quad's bounding box, grid s0-L000-g1 14x14"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-24&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
     },
     {
      "pid": "nyht1925-12-24",
@@ -1118,25 +901,6 @@
      "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
     },
     {
-     "pid": "nyht1925-12-30",
-     "title": "",
-     "value": "header:Title",
-     "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-30",
-      "leaf": 0,
-      "area": [
-       3760,
-       793,
-       4928,
-       1951
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:b31d3763bc76): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-30&v=header:Title",
-     "ask": "a publication rule the run proposes, not yet decided, would answer this (rules/run.json standing_headings): every puzzle it covers waits on the same question, asked once under “Publication rules waiting for a decision”. The owner answers it on the live results page, signed in; blitz puzzle take-rules records the answer in the rule (account, when), and the puzzles take it in at their next decide."
-    },
-    {
      "pid": "nyht1925-12-31",
      "title": "Daily Cross-Word Puzzle",
      "value": "",
@@ -1161,33 +925,16 @@
      "pid": "nyht1925-12-01",
      "issue": "1925-12-01",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 2,
@@ -1309,33 +1056,16 @@
      "pid": "nyht1925-12-04",
      "issue": "1925-12-04",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 4,
@@ -1367,33 +1097,16 @@
      "pid": "nyht1925-12-05",
      "issue": "1925-12-05",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 4,
@@ -1427,15 +1140,6 @@
      "title": "",
      "state": "waiting",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
@@ -1444,18 +1148,12 @@
      "out": null,
      "waits_on": [
       {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      },
-      {
        "value": "clue:A26",
        "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
        "kind": "correction"
       }
      ],
      "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
       "clue:A26: reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
      ],
      "unconfirmed": [],
@@ -1669,33 +1367,16 @@
      "pid": "nyht1925-12-12",
      "issue": "1925-12-12",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 4,
@@ -1729,15 +1410,6 @@
      "title": "",
      "state": "waiting",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
@@ -1745,11 +1417,6 @@
      "held_why": [],
      "out": null,
      "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      },
       {
        "value": "clue:A23",
        "why": "the readings differ (the text's box is loose)",
@@ -1762,7 +1429,6 @@
       }
      ],
      "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
       "clue:A23: the readings differ (the text's box is loose)",
       "no box on the page for 1 clue(s): D8"
      ],
@@ -1797,33 +1463,16 @@
      "pid": "nyht1925-12-15",
      "issue": "1925-12-15",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 2,
@@ -1902,15 +1551,6 @@
      "title": "",
      "state": "held",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
@@ -1954,33 +1594,16 @@
      "pid": "nyht1925-12-18",
      "issue": "1925-12-18",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [
       {
        "value": "clue:D29",
@@ -2020,33 +1643,16 @@
      "pid": "nyht1925-12-19",
      "issue": "1925-12-19",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [
       {
        "value": "clue:A23",
@@ -2131,33 +1737,16 @@
      "pid": "nyht1925-12-22",
      "issue": "1925-12-22",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 2,
@@ -2189,33 +1778,16 @@
      "pid": "nyht1925-12-23",
      "issue": "1925-12-23",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 2,
@@ -2249,15 +1821,6 @@
      "title": "",
      "state": "waiting",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
@@ -2265,11 +1828,6 @@
      "held_why": [],
      "out": null,
      "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      },
       {
        "value": "cell:r4c12",
        "why": "the readings differ (the solution square's box is loose)",
@@ -2282,7 +1840,6 @@
       }
      ],
      "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
       "cell:r4c12: the readings differ (the solution square's box is loose)",
       "clue:A50: reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
      ],
@@ -2497,33 +2054,16 @@
      "pid": "nyht1925-12-30",
      "issue": "1925-12-30",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
-     "rule_proposed": {
-      "rule": "standing_headings",
-      "name": "Daily Cross-Word Puzzle",
-      "said": "Daily Cross-Word Puzzle",
-      "as": "Feature",
-      "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-      "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-      "decided": null
-     },
      "grade": null,
      "xdid": "",
      "shipped_before": false,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "header:Title",
-       "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-       "kind": "rule"
-      }
-     ],
-     "waits": [
-      "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 2,
@@ -2597,35 +2137,10 @@
      }
     }
    ],
-   "line": "27 puzzles: 0 shipped, 13 waiting, 14 held",
+   "line": "27 puzzles: 0 shipped, 3 waiting, 14 held",
    "repeats_out": [],
    "parts_out": [],
-   "rules_proposed": [
-    {
-     "pub": "nyht",
-     "rule": "standing_headings",
-     "name": "Daily Cross-Word Puzzle",
-     "as": "Feature",
-     "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-     "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-     "pids": [
-      "nyht1925-12-01",
-      "nyht1925-12-04",
-      "nyht1925-12-05",
-      "nyht1925-12-07",
-      "nyht1925-12-12",
-      "nyht1925-12-14",
-      "nyht1925-12-15",
-      "nyht1925-12-17",
-      "nyht1925-12-18",
-      "nyht1925-12-19",
-      "nyht1925-12-22",
-      "nyht1925-12-23",
-      "nyht1925-12-24",
-      "nyht1925-12-30"
-     ]
-    }
-   ],
+   "rules_proposed": [],
    "audit": null,
    "stop_rules": [
     {
@@ -2644,10 +2159,10 @@
     },
     {
      "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
-     "value": "13 of 26 = 50%",
+     "value": "3 of 26 = 12%",
      "threshold": "4 in 5 (80%)",
      "met": true,
-     "on": "0 shipped + 13 waiting on at most 3 calls, of 27 counted less 1 held for shape"
+     "on": "0 shipped + 3 waiting on at most 3 calls, of 27 counted less 1 held for shape"
     },
     {
      "rule": "tight boxes under 90% of the clues",
@@ -2675,7 +2190,7 @@
     {
      "pid": "nyht1925-12-18",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "value": "clue:D29",
      "printed": "Metalic",
      "meant": "Metallic",
@@ -2686,7 +2201,7 @@
     {
      "pid": "nyht1925-12-19",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "value": "clue:A23",
      "printed": "Strategem.",
      "meant": "Stratagem.",
@@ -2709,7 +2224,7 @@
    "began": "2026-12-14",
    "puzzles": 27,
    "shipped": 0,
-   "waiting": 13,
+   "waiting": 3,
    "held": 14,
    "tokens": 52954137,
    "dollars": 34.6,
@@ -2725,9 +2240,9 @@
    "counted": 5,
    "located": 4,
    "read": 0,
-   "settled": 0,
+   "settled": 10,
    "shipped": 0,
-   "waiting": 13,
+   "waiting": 3,
    "held": 15,
    "out": 0
   },
@@ -2743,7 +2258,7 @@
    "puzzles": 0,
    "says": "no audit yet"
   },
-  "line": "37 puzzles: 0 shipped, 13 waiting, 15 held",
+  "line": "37 puzzles: 0 shipped, 3 waiting, 15 held",
   "cost": {
    "tokens": 54226843,
    "hours": 1.1,

@@ -4,7 +4,7 @@
  "toolset": "xword-ocr==1.1.0",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
  "request": "trace/4",
- "made": "2026-12-14T20:22:09Z",
+ "made": "2026-12-15T00:43:34Z",
  "readings": [
   1,
   2
@@ -13,7 +13,7 @@
   "readings/1.xd": "sha256:7b5ef5e8b22145fa48558dcbe90f40b4cd2dad6c3f61797f5dd11287e51aa771",
   "readings/2.xd": "sha256:12b8d638942b4f30cc2d2e4d09c80b1c45b95e3f35a695c8e1789ef66222ea11",
   "puzzle.json#pages": "sha256:c9e7347f4d857faa036d842886d5095eac5bf0fe385d65211680b2e9c7226fe4",
-  "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+  "../../rules/run.json": "sha256:f69b620940fd27000a8f1a78f94a50f5ca5d254f3da40a20690aac50f2ce909e"
  },
  "grid_settings": {
   "shaded_blocks": true
@@ -37,7 +37,7 @@
    "solution": "loose"
   }
  },
- "seconds": 6.82,
+ "seconds": 7.67,
  "values": {
   "clue:A1": {
    "status": "high",
