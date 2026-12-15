@@ -81,7 +81,7 @@
   }
  },
  "batches": [],
- "state": "waiting",
+ "state": "settled",
  "log": [
   {
    "at": "2026-12-14T20:02:51Z",
@@ -177,44 +177,49 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-15T16:09:47Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "2 call(s) taken in from supabase:gvvgqyyutekmxkttxhzd: r4c12 reading by Alex (person), A50 reading by Alex (person)"
+  },
+  {
+   "at": "2026-12-15T16:10:00Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T16:10:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
   "version": "decide/7",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "clean",
   "held": [],
-  "waits": [
-   "cell:r4c12: the readings differ (the solution square's box is loose)",
-   "clue:A50: reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
-  ],
+  "waits": [],
   "solved_not_read": [
-   "cell:r4c12",
    "clue:D45",
    "clue:D57"
   ],
   "settled_by_model": [],
-  "called_by_person": [],
+  "called_by_person": [
+   "cell:r4c12",
+   "clue:A50"
+  ],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
-  "misprints_waiting": [
-   {
-    "value": "clue:A50",
-    "printed": "refusal..",
-    "meant": "refusal.",
-    "by": "reading 1",
-    "why": "misprint? two periods printed",
-    "class": "a period",
-    "applies": false,
-    "unconfirmed": false
-   }
-  ],
+  "misprints_waiting": [],
   "key_letters_from_sense": [],
   "marked_wrong": [],
-  "unsettled": [
-   "cell:r4c12"
-  ],
+  "unsettled": [],
   "doubts": [
    {
     "value": "cell:r4c12",
@@ -317,18 +322,7 @@
     "why": "key letter bottom bar lost in an ink blot; reads like F; E from D9 Renown (FAME) and A22 Devour (EAT)"
    }
   ],
-  "waits_on": [
-   {
-    "value": "cell:r4c12",
-    "why": "the readings differ (the solution square's box is loose)",
-    "kind": "differ"
-   },
-   {
-    "value": "clue:A50",
-    "why": "reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
-    "kind": "correction"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -417,7 +411,7 @@
     "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
    }
   ],
-  "transcription": "sha256:cfc9bec97825b835e0d2ae646dca6d58c0c7aaf5b9e25347f8681bff155f975f",
+  "transcription": "sha256:d9c1cf03220804e022101d4ac2a320afc7cb59c56e6828171b5f49cd8c8e584a",
   "inputs": {
    "readings/1.xd": "sha256:d06cf9bf3e9bc77ea351164e68b50dded24833e5d922479b402b6bf70257adee",
    "readings/1.doubts.tsv": "sha256:80c317c0facb189057709c8640e458a8e9ae4ce5405f4ef03842a023ff2688dc",
@@ -425,8 +419,8 @@
    "readings/2.doubts.tsv": "sha256:965500b18849e5cd3ace5f87f62e95cfa4496100250dc91351b05013911a9061",
    "compare.json": "sha256:b5c8e94807239709638e00cc90c2068849616b4fd44fd4711c7fa9c2075a2dfc",
    "trace.json": "sha256:a9597d7aab31bd6c4415faf2d970ca4284014ca9d938801a0d3a2f53e86b4092",
-   "checks.json": "sha256:ed7eedb07310ec4f5406723e73792940f3c6d786a0fb8125b3efcb30373d1242",
-   "calls.jsonl": null,
+   "checks.json": "sha256:20539e999b81aba3a8ad6164f6f969e22c3d6abc176958cbd0e24539fe249a44",
+   "calls.jsonl": "sha256:1204a65325012ebe6b18f2900b402a213b871c5360638a6396f7c2ba65f90087",
    "../../rules/run.json": "sha256:f69b620940fd27000a8f1a78f94a50f5ca5d254f3da40a20690aac50f2ce909e"
   }
  }

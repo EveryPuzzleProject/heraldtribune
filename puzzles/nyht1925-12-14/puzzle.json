@@ -203,6 +203,25 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-15T16:09:47Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from supabase:gvvgqyyutekmxkttxhzd: A23 reading by Alex (person)"
+  },
+  {
+   "at": "2026-12-15T16:09:59Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T16:09:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -211,23 +230,22 @@
   "grade": null,
   "held": [],
   "waits": [
-   "clue:A23: the readings differ (the text's box is loose)",
    "no box on the page for 1 clue(s): D8"
   ],
   "solved_not_read": [],
   "settled_by_model": [
    "clue:A57"
   ],
-  "called_by_person": [],
+  "called_by_person": [
+   "clue:A23"
+  ],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
   "key_letters_from_sense": [],
   "marked_wrong": [],
-  "unsettled": [
-   "clue:A23"
-  ],
+  "unsettled": [],
   "doubts": [
    {
     "value": "clue:A23",
@@ -301,11 +319,6 @@
    }
   ],
   "waits_on": [
-   {
-    "value": "clue:A23",
-    "why": "the readings differ (the text's box is loose)",
-    "kind": "differ"
-   },
    {
     "value": "clue:D8",
     "why": "no box on the page",
@@ -395,7 +408,7 @@
     "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
    }
   ],
-  "transcription": "sha256:a3d33c19cd53f83d482140004dbd4dd590710c6f8fdd7c67b0bac3b5cd077c7a",
+  "transcription": "sha256:a9324d2f6e68ddf3a218390e7784a8571e629e5e1d360426a7867571975a4cb5",
   "inputs": {
    "readings/1.xd": "sha256:a8f87ab1fac5544a9475a2e19af94ba83e65646803fa224c1759c7ae6dd93ae5",
    "readings/1.doubts.tsv": "sha256:53206fa72bf42bd2a6cd4d053d6c9d6c89bfb9cdf8c0a8c4a121d190af8311a9",
@@ -403,8 +416,8 @@
    "readings/2.doubts.tsv": "sha256:6af9b097917bcfbc8410b995e626dff8c7bcfccdfd0e79428444066a17468773",
    "compare.json": "sha256:e2837a6c74fd66e45588dfdcde8474b5c7aa2407615eb5081271e0ed08ae0957",
    "trace.json": "sha256:3537bf7bf5535015956fd8c4cf08bfd02a3a1c628335f7cb63812546d0ca3a87",
-   "checks.json": "sha256:bc077257764ae5ff7fc41c78f106fd1adeaccb180b3905980dc6aad791f036fc",
-   "calls.jsonl": "sha256:970d032a53cff62e08183c1cbad1d0eb413956c79d9d4083cbdb5daf03790c2c",
+   "checks.json": "sha256:a45e318f73c74032870fce92770140af48633790bbbdc41f6e12fc143e92ad07",
+   "calls.jsonl": "sha256:180209b4338665228670530de07f6e55bb2e2a45223e11b0f0ded6547822a2bc",
    "../../rules/run.json": "sha256:f69b620940fd27000a8f1a78f94a50f5ca5d254f3da40a20690aac50f2ce909e"
   }
  }

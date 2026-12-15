@@ -107,7 +107,7 @@
   }
  },
  "batches": [],
- "state": "waiting",
+ "state": "settled",
  "log": [
   {
    "at": "2026-12-14T20:02:51Z",
@@ -203,34 +203,42 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-15T16:09:47Z",
+   "step": "calls",
+   "tool": "blitz 0.1.0",
+   "says": "1 call(s) taken in from supabase:gvvgqyyutekmxkttxhzd: A26 reading by Alex (person)"
+  },
+  {
+   "at": "2026-12-15T16:09:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T16:09:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "checks re-run first: calls.jsonl changed. passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
   "version": "decide/7",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "clean",
   "held": [],
-  "waits": [
-   "clue:A26: reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
-  ],
+  "waits": [],
   "solved_not_read": [],
   "settled_by_model": [],
-  "called_by_person": [],
+  "called_by_person": [
+   "clue:A26"
+  ],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [],
-  "misprints_waiting": [
-   {
-    "value": "clue:A26",
-    "printed": "Wrote the music of \"Rule Brittania.\"",
-    "meant": "Rule Britannia",
-    "by": "reading 1",
-    "why": "misprint? (Brittania as printed)",
-    "class": "a period, a space removed, other: '\"'",
-    "applies": false,
-    "unconfirmed": false
-   }
-  ],
+  "misprints_waiting": [],
   "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
@@ -256,13 +264,7 @@
     "why": "misprint? (Brittania as printed)"
    }
   ],
-  "waits_on": [
-   {
-    "value": "clue:A26",
-    "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
-    "kind": "correction"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -346,7 +348,7 @@
     "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
    }
   ],
-  "transcription": "sha256:a66169c87ad8b289ac06bb995beff6f16a72b0baf8079fcdb93ff0f8c5ba7e6d",
+  "transcription": "sha256:80c49acbaa9d0665484eaba420d0b0874e3f56fb5a9f0ab57624cd0b5d7cdcea",
   "inputs": {
    "readings/1.xd": "sha256:ba595f23850ce39fa9c686ccc038d75a33fe81f8553d943028a3f185eb95c43f",
    "readings/1.doubts.tsv": "sha256:3efcdb20aac7e4c503fd9330551eed8dce5a65860d308f1f73438c18bd09bc3d",
@@ -354,8 +356,8 @@
    "readings/2.doubts.tsv": "sha256:404e75279bae9ab278d7a3122e98b15c8f20865102fbb2411bdba6e575a1aa5a",
    "compare.json": "sha256:8e6de353b15afcccb4cd35d60a710fc0a5275b6edc90c157cfa61132567d840c",
    "trace.json": "sha256:24dd7a040310e9471486c14a064aca0797b5cf7f54c8df7e9fb27e3826bc3b32",
-   "checks.json": "sha256:43e4db866d0d2b698381ac1569d529590251e8ea5df1efca2d2f8661dfc79c14",
-   "calls.jsonl": null,
+   "checks.json": "sha256:b3759d7f7b57225df3dbe746e1c542e8d418c9d4372fbaa01df09115b89b3374",
+   "calls.jsonl": "sha256:f9dfaddb93ec870ac6bb42835744bef6e15fb7c3d6394f5834812fbe1e951687",
    "../../rules/run.json": "sha256:f69b620940fd27000a8f1a78f94a50f5ca5d254f3da40a20690aac50f2ce909e"
   }
  }

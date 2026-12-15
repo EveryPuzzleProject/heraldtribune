@@ -6,7 +6,7 @@ Feature: Daily Cross-Word Puzzle
 PLEDGE#TRAFFIC
 RATIO#TO#TRADE
 OBOE#HOME#OMEN
-TEN#TAMALE#FAT
+TEN#TAMALE#EAT
 EL#NEGATIVE#LE
 C#SAM#NO#ILL#R
 TULIPS##IDIOT#
@@ -29,7 +29,7 @@ A16. Habitat. ~ HOME
 A18. Sign. ~ OMEN
 A19. Twice five. ~ TEN
 A20. Mexican food. ~ TAMALE
-A22. Devour. ~ FAT
+A22. Devour. ~ EAT
 A23. City railroad. ~ EL
 A24. Denying. ~ NEGATIVE
 A26. Football position (abbr.). ~ LE
@@ -66,7 +66,7 @@ D5. Leave. ~ GO
 D6. Love apple. ~ TOMATO
 D7. Place where. ~ AT
 D8. Away from. ~ FRO
-D9. Renown. ~ FAMF
+D9. Renown. ~ FAME
 D10. Perfect. ~ IDEAL
 D11. Middle. ~ CENTER
 D13. Persian coin. ~ TOMAN
@@ -98,6 +98,7 @@ D59. Pronoun. ~ YE
 D61. Mother. ~ MA
 
 
-Solved, not read: r4c12, D45, D57
+Solved, not read: D45, D57
+Called by a person: r4c12 (Alex, reading 2); A50 (Alex, reading 1)
 Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)
 Publication rule: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title: printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature (rules/run.json standing_headings; first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14; decided by owner 2026-12-14)
