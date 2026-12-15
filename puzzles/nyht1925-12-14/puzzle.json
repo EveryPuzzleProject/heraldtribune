@@ -184,6 +184,25 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-15T03:54:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 65, loose 2, page only 1; squares grid tight, solution loose (xword-ocr==1.1.1)"
+  },
+  {
+   "at": "2026-12-15T03:54:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T03:54:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -383,8 +402,8 @@
    "readings/2.xd": "sha256:8b597e0e110317423735413187dcadfd166b114aee578bbae603d931572b0cc1",
    "readings/2.doubts.tsv": "sha256:6af9b097917bcfbc8410b995e626dff8c7bcfccdfd0e79428444066a17468773",
    "compare.json": "sha256:e2837a6c74fd66e45588dfdcde8474b5c7aa2407615eb5081271e0ed08ae0957",
-   "trace.json": "sha256:8bca7853863c40c8f7f6f241647abe6147059d119ea75dab9cceeb6d8112d781",
-   "checks.json": "sha256:9371474535965d4aff11933645ea149e96be24c0fde95ef846815e4a75bc38ec",
+   "trace.json": "sha256:3537bf7bf5535015956fd8c4cf08bfd02a3a1c628335f7cb63812546d0ca3a87",
+   "checks.json": "sha256:bc077257764ae5ff7fc41c78f106fd1adeaccb180b3905980dc6aad791f036fc",
    "calls.jsonl": "sha256:970d032a53cff62e08183c1cbad1d0eb413956c79d9d4083cbdb5daf03790c2c",
    "../../rules/run.json": "sha256:f69b620940fd27000a8f1a78f94a50f5ca5d254f3da40a20690aac50f2ce909e"
   }

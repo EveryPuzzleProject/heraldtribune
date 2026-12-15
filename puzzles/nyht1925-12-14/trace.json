@@ -1,10 +1,10 @@
 {
  "format": "trace/1",
  "tool": "blitz 0.1.0",
- "toolset": "xword-ocr==1.1.0",
- "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "toolset": "xword-ocr==1.1.1",
+ "version": "trace/4 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; a loose match outside the span between its tight neighbours gives way to the span; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
  "request": "trace/4",
- "made": "2026-12-15T00:43:14Z",
+ "made": "2026-12-15T03:54:54Z",
  "readings": [
   1,
   2
@@ -37,7 +37,7 @@
    "solution": "loose"
   }
  },
- "seconds": 6.53,
+ "seconds": 8.75,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -250,25 +250,41 @@
    "tightness": "tight"
   },
   "clue:A23": {
-   "status": "doubtful",
-   "score": 0.7,
-   "margin": 0.167,
+   "status": "none",
+   "score": 0.0,
    "boxes": [
     {
      "page": "herald-tribune-1925-12-14/0",
      "box": [
-      511,
-      6027,
-      768,
-      6081
+      3716,
+      2305,
+      4009,
+      2350
      ],
      "scan": "herald-tribune-1925-12-14",
      "leaf": 0
     }
    ],
-   "ocr": "Alhert | Terms.",
+   "ocr": "",
    "aligned_text": "23 A letter",
-   "tightness": "loose"
+   "tightness": "loose",
+   "rejected": {
+    "why": "outside the span between its nearest tight neighbours",
+    "ocr": "Alhert | Terms.",
+    "score": 0.7,
+    "boxes": [
+     {
+      "page": "herald-tribune-1925-12-14/0",
+      "box": [
+       511,
+       6027,
+       768,
+       6081
+      ]
+     }
+    ]
+   },
+   "loose_from": "the span between its nearest tight neighbours"
   },
   "clue:A24": {
    "status": "high",
