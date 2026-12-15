@@ -10,6 +10,19 @@ The four Sundays (12-06, 12-13, 12-20, 12-27) were harvested and mapped, but not
 7-issue window takes them in, so pair waits until they are mapped. Their puzzle folders are here in state `located`
 or `counted`.
 
+## Update 2026-12-15: the owner's four calls
+
+The owner made four calls on the review site (rows 1-4 of the site's calls table, all by "Alex", all reading
+calls). `blitz puzzle take-calls` took them into the three puzzles' calls.jsonl as his, with their site ids, and
+decide ran again on those three only:
+
+- 12-07, A26: reading 1, which keeps the print "Rule Brittania." (no misprint correction). **Settled, ship.**
+- 12-24, r4c12: reading 2, E (A22 EAT, D9 FAME). A50: reading 1, "Word of refusal.." as printed. **Settled, ship.**
+- 12-14, A23: reading 1, "A letter". The puzzle **still waits**, now only on D8, which has no box on the page (a
+  trace gap, not a call).
+
+Now: **12 settled, ready to ship (not shipped)**, 1 waiting (12-14, D8), 14 held. Nothing was shipped.
+
 ## Update 2026-12-14: the Feature decided
 
 The owner was asked "Is 'Daily Cross-Word Puzzle' the dailies' Feature, leaving them with no Title?" and answered

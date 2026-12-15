@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "nyht",
- "made": "2026-12-15T00:44:39Z",
+ "made": "2026-12-15T16:10:11Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -373,9 +373,9 @@
     "counted": 0,
     "located": 0,
     "read": 0,
-    "settled": 10,
+    "settled": 12,
     "shipped": 0,
-    "waiting": 3,
+    "waiting": 1,
     "held": 14,
     "out": 0
    },
@@ -597,25 +597,6 @@
      "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
     },
     {
-     "pid": "nyht1925-12-07",
-     "title": "",
-     "value": "clue:A26",
-     "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-07",
-      "leaf": 0,
-      "area": [
-       3708,
-       699,
-       4868,
-       1861
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:bc38e2c555db): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-07&v=clue:A26",
-     "ask": "open it and choose the value that matches the scan."
-    },
-    {
      "pid": "nyht1925-12-08",
      "title": "Daily Cross-Word Puzzle",
      "value": "",
@@ -694,25 +675,6 @@
     {
      "pid": "nyht1925-12-14",
      "title": "",
-     "value": "clue:A23",
-     "why": "the readings differ (the text's box is loose)",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-14",
-      "leaf": 0,
-      "area": [
-       3732,
-       776,
-       4902,
-       1966
-      ],
-      "from": "grid page, the grid finder (layout stage, record sha256:840128e6d719): its quad's bounding box, grid s0-L000-g1 13x13"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-14&v=clue:A23",
-     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
-    },
-    {
-     "pid": "nyht1925-12-14",
-     "title": "",
      "value": "clue:D8",
      "why": "no box on the page",
      "thumb": {
@@ -785,44 +747,6 @@
       "from": "grid page, the grid finder (layout stage, record sha256:a8f2867220b2): its quad's bounding box, grid s0-L000-g1 13x13"
      },
      "ask": "held: pages (solution). No printed key was found in the issues searched (contest answers often print a few issues later). If you know where the key ran, add its page: say the issue and page in the puzzle's report."
-    },
-    {
-     "pid": "nyht1925-12-24",
-     "title": "",
-     "value": "cell:r4c12",
-     "why": "the readings differ (the solution square's box is loose)",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-24",
-      "leaf": 0,
-      "area": [
-       3665,
-       786,
-       4842,
-       1945
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:5c6aca07cc51): its quad's bounding box, grid s0-L000-g1 14x14"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-24&v=cell:r4c12",
-     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
-    },
-    {
-     "pid": "nyht1925-12-24",
-     "title": "",
-     "value": "clue:A50",
-     "why": "reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
-     "thumb": {
-      "scan": "herald-tribune-1925-12-24",
-      "leaf": 0,
-      "area": [
-       3665,
-       786,
-       4842,
-       1945
-      ],
-      "from": "grid page, the grid finder (answer-layout stage, record sha256:5c6aca07cc51): its quad's bounding box, grid s0-L000-g1 14x14"
-     },
-     "link": "/review/puzzle/?p=nyht1925-12-24&v=clue:A50",
-     "ask": "open it and choose the value that matches the scan."
     },
     {
      "pid": "nyht1925-12-25",
@@ -1138,7 +1062,7 @@
      "pid": "nyht1925-12-07",
      "issue": "1925-12-07",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
      "grade": null,
      "xdid": "",
@@ -1146,16 +1070,8 @@
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "clue:A26",
-       "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
-       "kind": "correction"
-      }
-     ],
-     "waits": [
-      "clue:A26: reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 2,
@@ -1418,18 +1334,12 @@
      "out": null,
      "waits_on": [
       {
-       "value": "clue:A23",
-       "why": "the readings differ (the text's box is loose)",
-       "kind": "differ"
-      },
-      {
        "value": "clue:D8",
        "why": "no box on the page",
        "kind": "nobox"
       }
      ],
      "waits": [
-      "clue:A23: the readings differ (the text's box is loose)",
       "no box on the page for 1 clue(s): D8"
      ],
      "unconfirmed": [],
@@ -1819,7 +1729,7 @@
      "pid": "nyht1925-12-24",
      "issue": "1925-12-24",
      "title": "",
-     "state": "waiting",
+     "state": "settled",
      "publication": "nyht",
      "grade": null,
      "xdid": "",
@@ -1827,22 +1737,8 @@
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [
-      {
-       "value": "cell:r4c12",
-       "why": "the readings differ (the solution square's box is loose)",
-       "kind": "differ"
-      },
-      {
-       "value": "clue:A50",
-       "why": "reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call",
-       "kind": "correction"
-      }
-     ],
-     "waits": [
-      "cell:r4c12: the readings differ (the solution square's box is loose)",
-      "clue:A50: reading 1 proposes 'refusal..' be corrected to 'refusal.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
-     ],
+     "waits_on": [],
+     "waits": [],
      "unconfirmed": [],
      "model": {
       "readings": 2,
@@ -2137,7 +2033,7 @@
      }
     }
    ],
-   "line": "27 puzzles: 0 shipped, 3 waiting, 14 held",
+   "line": "27 puzzles: 0 shipped, 1 waiting, 14 held",
    "repeats_out": [],
    "parts_out": [],
    "rules_proposed": [],
@@ -2159,10 +2055,10 @@
     },
     {
      "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
-     "value": "3 of 26 = 12%",
+     "value": "1 of 26 = 4%",
      "threshold": "4 in 5 (80%)",
      "met": true,
-     "on": "0 shipped + 3 waiting on at most 3 calls, of 27 counted less 1 held for shape"
+     "on": "0 shipped + 1 waiting on at most 3 calls, of 27 counted less 1 held for shape"
     },
     {
      "rule": "tight boxes under 90% of the clues",
@@ -2224,7 +2120,7 @@
    "began": "2026-12-14",
    "puzzles": 27,
    "shipped": 0,
-   "waiting": 3,
+   "waiting": 1,
    "held": 14,
    "tokens": 52954137,
    "dollars": 34.6,
@@ -2240,9 +2136,9 @@
    "counted": 5,
    "located": 4,
    "read": 0,
-   "settled": 10,
+   "settled": 12,
    "shipped": 0,
-   "waiting": 3,
+   "waiting": 1,
    "held": 15,
    "out": 0
   },
@@ -2258,7 +2154,7 @@
    "puzzles": 0,
    "says": "no audit yet"
   },
-  "line": "37 puzzles: 0 shipped, 3 waiting, 15 held",
+  "line": "37 puzzles: 0 shipped, 1 waiting, 15 held",
   "cost": {
    "tokens": 54226843,
    "hours": 1.1,
