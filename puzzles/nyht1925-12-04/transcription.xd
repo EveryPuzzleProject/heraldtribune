@@ -1,6 +1,6 @@
-Feature: Daily Cross-Word Puzzle
 Author: Walter E. Reynolds
 Byline: By Walter E. Reynolds
+Feature: Daily Cross-Word Puzzle
 
 
 BROODS#POISON
@@ -86,3 +86,4 @@ D56. Note in the scale. ~ MI
 
 
 Publication rule: no Title: the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline (rules/run.json headers_not_printed; first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14)
+Publication rule: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title: printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature (rules/run.json standing_headings; first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14; decided by owner 2026-12-14)

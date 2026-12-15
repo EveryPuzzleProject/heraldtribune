@@ -89,7 +89,7 @@
   }
  },
  "batches": [],
- "state": "waiting",
+ "state": "settled",
  "log": [
   {
    "at": "2026-12-14T20:02:51Z",
@@ -160,16 +160,39 @@
    "step": "count",
    "tool": "blitz 0.1.0",
    "says": "label brought to the latest decision: link confirmed by Claude for the owner 2026-12-14 (was: Claude (Tribune Dec 1925 run, an agent) 2026-12-14)"
+  },
+  {
+   "at": "2026-12-15T00:40:50Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T00:43:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 80, loose 2, page only 0; squares grid loose, solution loose (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-15T00:43:56Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T00:43:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
   "version": "decide/7",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "clean",
   "held": [],
-  "waits": [
-   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes"
-  ],
+  "waits": [],
   "solved_not_read": [
    "clue:D54"
   ],
@@ -265,13 +288,7 @@
     "why": "misprint? key prints A-D-I-M for this slot"
    }
   ],
-  "waits_on": [
-   {
-    "value": "header:Title",
-    "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-    "kind": "rule"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -346,32 +363,38 @@
   },
   "rule_applied": [
    {
+    "rule": "standing_headings",
+    "name": "Daily Cross-Word Puzzle",
+    "said": "Daily Cross-Word Puzzle",
+    "as": "Feature",
+    "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+    "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-14",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Is 'Daily Cross-Word Puzzle' the dailies' Feature, leaving them with no Title?",
+     "words": "that seems right"
+    }
+   },
+   {
     "rule": "headers_not_printed",
     "header": "Title",
     "why": "the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline",
     "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
    }
   ],
-  "rule_proposed": {
-   "rule": "standing_headings",
-   "name": "Daily Cross-Word Puzzle",
-   "said": "Daily Cross-Word Puzzle",
-   "as": "Feature",
-   "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-   "decided": null
-  },
-  "transcription": "sha256:662a9a9650cdf5bf979f952b299453594b1e784e8ecc9077221453603696d199",
+  "transcription": "sha256:a6b3492efa6d5b68b4b91227f80d1707bf76ab537309ce8399642a638def7d17",
   "inputs": {
    "readings/1.xd": "sha256:c7e5d904244715ba16e48331d8ff737aaaab8a64a8e0cda8e7f538402728ec1f",
    "readings/1.doubts.tsv": "sha256:bb29097561b2d31d7c3d2c00bb625ff55313fd386afca9f61120f307dedfa3a1",
    "readings/2.xd": "sha256:c7e5d904244715ba16e48331d8ff737aaaab8a64a8e0cda8e7f538402728ec1f",
    "readings/2.doubts.tsv": "sha256:7b1680342d6051137a013057b00bddd050b8235371318015ddaaf53ba5733767",
    "compare.json": "sha256:91ca0be8496aedab0f34b2e9138c79b71e551955ecd3634a8740c7c14967353b",
-   "trace.json": "sha256:c05ead586379ca93d9854ad2ebd1f62b2c177c064db88ec67f9caf7b9ac7b283",
-   "checks.json": "sha256:dc565712840b389531923e4801cd48539b406a6e08c3a056d356fe29bbfe9ce4",
+   "trace.json": "sha256:3f678fa73adaf357b0e316015a47ec2a1ab0aecd57392d91308132436ba1e81a",
+   "checks.json": "sha256:74eacf8855af37ff351ab96599e15ddc26d26667185977289911f99699e3667c",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+   "../../rules/run.json": "sha256:f69b620940fd27000a8f1a78f94a50f5ca5d254f3da40a20690aac50f2ce909e"
   }
  }
 }

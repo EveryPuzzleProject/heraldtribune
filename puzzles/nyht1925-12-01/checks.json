@@ -2,14 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-14T20:21:25Z",
+ "made": "2026-12-15T00:41:48Z",
  "inputs": {
   "readings/1.xd": "sha256:82de7d1b6401c3348e8a8359154286ab59a8fe3b08a24e96e20105f75ddb72aa",
   "readings/2.xd": "sha256:82de7d1b6401c3348e8a8359154286ab59a8fe3b08a24e96e20105f75ddb72aa",
   "compare.json": "sha256:9e6e0796c6e48c1d644385e7d5a1cb05052b9e357f253818daea1186032ce023",
   "calls.jsonl": null,
   "puzzle.json#pages": "sha256:789fdc2969431b7b281470e6e26e2ea5a8564b698e1e300869a045c98b2a55d9",
-  "trace.json": "sha256:c13d04ddcdf7cc16c9af9cbe710e46a4670457eaa7f743c4dcb3169a0cb4d932"
+  "trace.json": "sha256:d3746963b3956b1ba9a4b4e1c9052b56cd6c101da692bf22ef54ca6614fced2e"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 7,

@@ -178,6 +178,31 @@
    "step": "count",
    "tool": "blitz 0.1.0",
    "says": "label brought to the latest decision: link confirmed by Claude for the owner 2026-12-14 (was: Claude (Tribune Dec 1925 run, an agent) 2026-12-14)"
+  },
+  {
+   "at": "2026-12-15T00:40:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T00:42:44Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 63, loose 1, page only 0; squares grid tight, solution none (xword-ocr==1.1.0)"
+  },
+  {
+   "at": "2026-12-15T00:42:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-15T00:42:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -186,7 +211,6 @@
   "grade": null,
   "held": [],
   "waits": [
-   "header:Title: publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
    "clue:A26: reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
   "solved_not_read": [],
@@ -233,11 +257,6 @@
    }
   ],
   "waits_on": [
-   {
-    "value": "header:Title",
-    "why": "publication rule proposed, not yet decided: “Daily Cross-Word Puzzle” is the paper's standing heading, a Feature, not this puzzle's title (printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature; rules/run.json standing_headings, first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14): it waits for the owner's yes",
-    "kind": "rule"
-   },
    {
     "value": "clue:A26",
     "why": "reading 1 proposes 'Wrote the music of \"Rule Brittania.\"' be corrected to 'Rule Britannia' (a period, a space removed, other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
@@ -306,32 +325,38 @@
   },
   "rule_applied": [
    {
+    "rule": "standing_headings",
+    "name": "Daily Cross-Word Puzzle",
+    "said": "Daily Cross-Word Puzzle",
+    "as": "Feature",
+    "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
+    "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-14",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Is 'Daily Cross-Word Puzzle' the dailies' Feature, leaving them with no Title?",
+     "words": "that seems right"
+    }
+   },
+   {
     "rule": "headers_not_printed",
     "header": "Title",
     "why": "the daily prints only the feature's heading, 'Daily Cross-Word Puzzle', the same every day, and a byline",
     "source": "first look 2026-12-14: the daily pages of 1924-11-10, 1924-11-11, 1925-12-14, 1925-12-15; review: 1924-11-17, 1925-09-14"
    }
   ],
-  "rule_proposed": {
-   "rule": "standing_headings",
-   "name": "Daily Cross-Word Puzzle",
-   "said": "Daily Cross-Word Puzzle",
-   "as": "Feature",
-   "why": "printed over every daily puzzle, the same each day; the first look's readers split it between Title and Feature",
-   "source": "first look 2026-12-14: 1924-11-11 (reading 1 Feature, reading 2 Title), 1925-12-14",
-   "decided": null
-  },
-  "transcription": "sha256:cef24f7f803c6e19e0d3702d909f77e3013ae2a80e9b47b99e25019277284a3f",
+  "transcription": "sha256:a66169c87ad8b289ac06bb995beff6f16a72b0baf8079fcdb93ff0f8c5ba7e6d",
   "inputs": {
    "readings/1.xd": "sha256:ba595f23850ce39fa9c686ccc038d75a33fe81f8553d943028a3f185eb95c43f",
    "readings/1.doubts.tsv": "sha256:3efcdb20aac7e4c503fd9330551eed8dce5a65860d308f1f73438c18bd09bc3d",
    "readings/2.xd": "sha256:ba595f23850ce39fa9c686ccc038d75a33fe81f8553d943028a3f185eb95c43f",
    "readings/2.doubts.tsv": "sha256:404e75279bae9ab278d7a3122e98b15c8f20865102fbb2411bdba6e575a1aa5a",
    "compare.json": "sha256:8e6de353b15afcccb4cd35d60a710fc0a5275b6edc90c157cfa61132567d840c",
-   "trace.json": "sha256:0e68f2eac4b4af711555f4630bc7a2084e3eae9b2d92518343148075eff2d525",
-   "checks.json": "sha256:0967e3d7aafa1cc58dceb225d5c0c5c0b5d0e34650133d7b124d07290f6cde01",
+   "trace.json": "sha256:24dd7a040310e9471486c14a064aca0797b5cf7f54c8df7e9fb27e3826bc3b32",
+   "checks.json": "sha256:43e4db866d0d2b698381ac1569d529590251e8ea5df1efca2d2f8661dfc79c14",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:96b17ffa546fcdbbc27bf99e5c4b8c01af5cc05faa40039cce8c857be31e3317"
+   "../../rules/run.json": "sha256:f69b620940fd27000a8f1a78f94a50f5ca5d254f3da40a20690aac50f2ce909e"
   }
  }
 }
